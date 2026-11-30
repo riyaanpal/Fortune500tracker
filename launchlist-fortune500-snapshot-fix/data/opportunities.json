@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T00:26:32Z",
+  "updated_at": "2026-11-30T08:47:34Z",
   "eligibility_policy": "2029 explicitly allowed, an allowed range reaches 2029, 'or later' includes 2029, or no graduation year is listed; graduate-level Master's/MBA/PhD/doctoral internships are excluded",
   "degree_policy": "Undergraduate-friendly internships only. Excludes postings specifically branded for Master's, MBA, PhD, doctoral, graduate, or postdoctoral candidates.",
   "expanded_role_policy": "Also searches banking, credit, treasury, corporate finance, FP&A, accounting, financial analyst, and risk-management internships.",
@@ -11,10 +11,10 @@
   "directory_warnings": [
     "Fortune contains tied ranks 160, 350; duplicate rank numbers are preserved as separate companies"
   ],
-  "directory_refreshed_at": "2026-11-30T00:22:28Z",
+  "directory_refreshed_at": "2026-11-30T08:43:27Z",
   "companies_scanned_this_run": 50,
   "companies_scanned_last_24h": 176,
-  "companies_failed_last_24h": 47,
+  "companies_failed_last_24h": 41,
   "failed_or_blocked_companies_last_24h": [
     {
       "key": "abbott-laboratories",
@@ -95,6 +95,19 @@
       "error": "Failed request: https://aep.wd1.myworkdayjobs.com/wday/cxs/aep/AEPCareerSite/jobs: 429 Client Error: Too Many Requests for url: https://aep.wd1.myworkdayjobs.com/wday/cxs/aep/AEPCareerSite/jobs"
     },
     {
+      "key": "andersons",
+      "rank": 397,
+      "company": "Andersons",
+      "fortune_500": true,
+      "checked_at": "2026-11-30T08:47:34Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://andersonsinc.wd1.myworkdayjobs.com/wday/cxs/andersonsinc/TheAndersonsCareers/jobs: 429 Client Error: Too Many Requests for url: https://andersonsinc.wd1.myworkdayjobs.com/wday/cxs/andersonsinc/TheAndersonsCareers/jobs"
+    },
+    {
       "key": "assurant",
       "rank": 345,
       "company": "Assurant",
@@ -121,17 +134,17 @@
       "error": "Failed request: https://bakerhughes.wd5.myworkdayjobs.com/wday/cxs/bakerhughes/BakerHughes/jobs: 429 Client Error: Too Many Requests for url: https://bakerhughes.wd5.myworkdayjobs.com/wday/cxs/bakerhughes/BakerHughes/jobs"
     },
     {
-      "key": "bristol-myers-squibb",
-      "rank": 97,
-      "company": "Bristol-Myers Squibb",
+      "key": "baxter-international",
+      "rank": 382,
+      "company": "Baxter International",
       "fortune_500": true,
-      "checked_at": "2026-11-29T01:24:31Z",
+      "checked_at": "2026-11-30T08:47:34Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": null,
-      "error": "Failed request: https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs: 429 Client Error: Too Many Requests for url: https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs"
+      "error": "Failed request: https://baxter.wd1.myworkdayjobs.com/wday/cxs/baxter/baxter/jobs: 429 Client Error: Too Many Requests for url: https://baxter.wd1.myworkdayjobs.com/wday/cxs/baxter/baxter/jobs"
     },
     {
       "key": "carmax",
@@ -147,6 +160,32 @@
       "error": "Failed request: https://carmax.wd1.myworkdayjobs.com/wday/cxs/carmax/External/jobs: 429 Client Error: Too Many Requests for url: https://carmax.wd1.myworkdayjobs.com/wday/cxs/carmax/External/jobs"
     },
     {
+      "key": "carrier-global",
+      "rank": 212,
+      "company": "Carrier Global",
+      "fortune_500": true,
+      "checked_at": "2026-11-30T08:47:34Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://carrier.wd5.myworkdayjobs.com/wday/cxs/carrier/jobs/jobs: 429 Client Error: Too Many Requests for url: https://carrier.wd5.myworkdayjobs.com/wday/cxs/carrier/jobs/jobs"
+    },
+    {
+      "key": "continental-resources",
+      "rank": 493,
+      "company": "Continental Resources",
+      "fortune_500": true,
+      "checked_at": "2026-11-30T08:47:34Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": "https://clr.wd5.myworkdayjobs.com/College_Recruiting",
+      "error": "Failed request: https://clr.wd5.myworkdayjobs.com/wday/cxs/clr/College_Recruiting/jobs: 429 Client Error: Too Many Requests for url: https://clr.wd5.myworkdayjobs.com/wday/cxs/clr/College_Recruiting/jobs"
+    },
+    {
       "key": "crown-holdings",
       "rank": 356,
       "company": "Crown Holdings",
@@ -158,32 +197,6 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://crownholdings.wd501.myworkdayjobs.com/wday/cxs/crownholdings/CrownHoldings/jobs: 429 Client Error: Too Many Requests for url: https://crownholdings.wd501.myworkdayjobs.com/wday/cxs/crownholdings/CrownHoldings/jobs"
-    },
-    {
-      "key": "expedia-group",
-      "rank": 304,
-      "company": "Expedia Group",
-      "fortune_500": true,
-      "checked_at": "2026-11-29T01:24:31Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs: 429 Client Error: Too Many Requests for url: https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
-    },
-    {
-      "key": "fidelity-national-financial",
-      "rank": 311,
-      "company": "Fidelity National Financial",
-      "fortune_500": true,
-      "checked_at": "2026-11-29T01:24:31Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://fntg.wd5.myworkdayjobs.com/wday/cxs/fntg/FNF-Careers/jobs: 429 Client Error: Too Many Requests for url: https://fntg.wd5.myworkdayjobs.com/wday/cxs/fntg/FNF-Careers/jobs"
     },
     {
       "key": "franklin-templeton",
@@ -212,19 +225,6 @@
       "error": "Failed request: https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/Vernova_ExternalSite/jobs: 429 Client Error: Too Many Requests for url: https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/Vernova_ExternalSite/jobs"
     },
     {
-      "key": "gilead-sciences",
-      "rank": 153,
-      "company": "Gilead Sciences",
-      "fortune_500": true,
-      "checked_at": "2026-11-29T01:24:31Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/gileadcareers/jobs: 429 Client Error: Too Many Requests for url: https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/gileadcareers/jobs"
-    },
-    {
       "key": "graybar-electric",
       "rank": 342,
       "company": "Graybar Electric",
@@ -236,19 +236,6 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://graybar.wd1.myworkdayjobs.com/wday/cxs/graybar/Careers/jobs: 429 Client Error: Too Many Requests for url: https://graybar.wd1.myworkdayjobs.com/wday/cxs/graybar/Careers/jobs"
-    },
-    {
-      "key": "guardian-life-ins-co-of-america",
-      "rank": 232,
-      "company": "Guardian Life Ins. Co. of America",
-      "fortune_500": true,
-      "checked_at": "2026-11-29T01:24:31Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": "https://guardianlife.wd5.myworkdayjobs.com/Guardian-Life-Careers",
-      "error": "Failed request: https://guardianlife.wd5.myworkdayjobs.com/wday/cxs/guardianlife/Guardian-Life-Careers/jobs: 429 Client Error: Too Many Requests for url: https://guardianlife.wd5.myworkdayjobs.com/wday/cxs/guardianlife/Guardian-Life-Careers/jobs"
     },
     {
       "key": "hartford-insurance-group",
@@ -277,6 +264,19 @@
       "error": "Failed request: https://henryschein.wd1.myworkdayjobs.com/wday/cxs/henryschein/External_Careers/jobs: 429 Client Error: Too Many Requests for url: https://henryschein.wd1.myworkdayjobs.com/wday/cxs/henryschein/External_Careers/jobs"
     },
     {
+      "key": "international-paper",
+      "rank": 176,
+      "company": "International Paper",
+      "fortune_500": true,
+      "checked_at": "2026-11-30T08:47:34Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://dssmith.wd3.myworkdayjobs.com/wday/cxs/dssmith/careers/jobs: 429 Client Error: Too Many Requests for url: https://dssmith.wd3.myworkdayjobs.com/wday/cxs/dssmith/careers/jobs"
+    },
+    {
       "key": "j-b-hunt-transport-services",
       "rank": 371,
       "company": "J.B. Hunt Transport Services",
@@ -294,26 +294,13 @@
       "rank": 456,
       "company": "J.M. Smucker",
       "fortune_500": true,
-      "checked_at": "2026-11-30T00:26:32Z",
+      "checked_at": "2026-11-30T08:47:34Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://smucker.wd5.myworkdayjobs.com/wday/cxs/smucker/US_External_Careers/jobs: 429 Client Error: Too Many Requests for url: https://smucker.wd5.myworkdayjobs.com/wday/cxs/smucker/US_External_Careers/jobs"
-    },
-    {
-      "key": "jabil",
-      "rank": 151,
-      "company": "Jabil",
-      "fortune_500": true,
-      "checked_at": "2026-11-29T01:24:31Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://jabil.wd5.myworkdayjobs.com/wday/cxs/jabil/Jabil_Careers/jobs: 429 Client Error: Too Many Requests for url: https://jabil.wd5.myworkdayjobs.com/wday/cxs/jabil/Jabil_Careers/jobs"
     },
     {
       "key": "jones-lang-lasalle",
@@ -327,32 +314,6 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs: 429 Client Error: Too Many Requests for url: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs"
-    },
-    {
-      "key": "kenvue",
-      "rank": 299,
-      "company": "Kenvue",
-      "fortune_500": true,
-      "checked_at": "2026-11-29T01:24:31Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://kenvue.wd5.myworkdayjobs.com/wday/cxs/kenvue/kenvue/jobs: 429 Client Error: Too Many Requests for url: https://kenvue.wd5.myworkdayjobs.com/wday/cxs/kenvue/kenvue/jobs"
-    },
-    {
-      "key": "kyndryl-holdings",
-      "rank": 300,
-      "company": "Kyndryl Holdings",
-      "fortune_500": true,
-      "checked_at": "2026-11-29T01:24:31Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylEarlyCareers/jobs: 429 Client Error: Too Many Requests for url: https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylEarlyCareers/jobs"
     },
     {
       "key": "labcorp-holdings",
@@ -459,19 +420,6 @@
       "error": "Failed request: https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_External_Site/jobs: 429 Client Error: Too Many Requests for url: https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_External_Site/jobs"
     },
     {
-      "key": "northern-trust",
-      "rank": 317,
-      "company": "Northern Trust",
-      "fortune_500": true,
-      "checked_at": "2026-11-29T01:24:31Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://ntrs.wd1.myworkdayjobs.com/wday/cxs/ntrs/northerntrust/jobs: 429 Client Error: Too Many Requests for url: https://ntrs.wd1.myworkdayjobs.com/wday/cxs/ntrs/northerntrust/jobs"
-    },
-    {
       "key": "occidental-petroleum",
       "rank": 173,
       "company": "Occidental Petroleum",
@@ -485,17 +433,17 @@
       "error": "Failed request: https://oxy.wd5.myworkdayjobs.com/wday/cxs/oxy/Corporate/jobs: 429 Client Error: Too Many Requests for url: https://oxy.wd5.myworkdayjobs.com/wday/cxs/oxy/Corporate/jobs"
     },
     {
-      "key": "pbf-energy",
-      "rank": 154,
-      "company": "PBF Energy",
+      "key": "primoris-services",
+      "rank": 497,
+      "company": "Primoris Services",
       "fortune_500": true,
-      "checked_at": "2026-11-29T01:24:31Z",
+      "checked_at": "2026-11-30T08:47:34Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://pbfenergy.wd1.myworkdayjobs.com/wday/cxs/pbfenergy/PBF/jobs: 429 Client Error: Too Many Requests for url: https://pbfenergy.wd1.myworkdayjobs.com/wday/cxs/pbfenergy/PBF/jobs"
+      "careers_url": "https://prim.wd108.myworkdayjobs.com/Primoris?locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+      "error": "Failed request: https://prim.wd108.myworkdayjobs.com/wday/cxs/prim/Primoris/jobs: 429 Client Error: Too Many Requests for url: https://prim.wd108.myworkdayjobs.com/wday/cxs/prim/Primoris/jobs"
     },
     {
       "key": "pultegroup",
@@ -528,7 +476,7 @@
       "rank": 35,
       "company": "Somnigroup International",
       "fortune_500": true,
-      "checked_at": "2026-11-30T00:26:32Z",
+      "checked_at": "2026-11-30T08:47:34Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
@@ -563,19 +511,6 @@
       "error": "Failed request: https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs: 429 Client Error: Too Many Requests for url: https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs"
     },
     {
-      "key": "travelers",
-      "rank": 96,
-      "company": "Travelers",
-      "fortune_500": true,
-      "checked_at": "2026-11-29T01:24:31Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://travelers.wd5.myworkdayjobs.com/wday/cxs/travelers/External/jobs: 429 Client Error: Too Many Requests for url: https://travelers.wd5.myworkdayjobs.com/wday/cxs/travelers/External/jobs"
-    },
-    {
       "key": "unum-group",
       "rank": 338,
       "company": "Unum Group",
@@ -589,17 +524,17 @@
       "error": "Failed request: https://unum.wd1.myworkdayjobs.com/wday/cxs/unum/External/jobs: 429 Client Error: Too Many Requests for url: https://unum.wd1.myworkdayjobs.com/wday/cxs/unum/External/jobs"
     },
     {
-      "key": "viatris",
-      "rank": 318,
-      "company": "Viatris",
+      "key": "ups",
+      "rank": 48,
+      "company": "UPS",
       "fortune_500": true,
-      "checked_at": "2026-11-29T01:24:31Z",
-      "status": "error",
-      "issue_type": "Rate limited",
+      "checked_at": "2026-11-30T08:47:34Z",
+      "status": "no-career-source",
+      "issue_type": "No careers source found",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": null,
-      "error": "Failed request: https://viatris.wd5.myworkdayjobs.com/wday/cxs/viatris/External/jobs: 429 Client Error: Too Many Requests for url: https://viatris.wd5.myworkdayjobs.com/wday/cxs/viatris/External/jobs"
+      "error": null
     },
     {
       "key": "visa",
@@ -613,24 +548,11 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
-    },
-    {
-      "key": "xcel-energy",
-      "rank": 306,
-      "company": "Xcel Energy",
-      "fortune_500": true,
-      "checked_at": "2026-11-29T01:24:31Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://xcelenergy.wd1.myworkdayjobs.com/wday/cxs/xcelenergy/External/jobs: 429 Client Error: Too Many Requests for url: https://xcelenergy.wd1.myworkdayjobs.com/wday/cxs/xcelenergy/External/jobs"
     }
   ],
-  "companies_with_eligible_jobs": 14,
+  "companies_with_eligible_jobs": 15,
   "estimated_full_cycle_hours": 10.2,
-  "opportunity_count": 32,
+  "opportunity_count": 46,
   "opportunities": [
     {
       "id": "bitgo-holdings-637a8c97d5a9",
@@ -658,6 +580,66 @@
       "match_score": 85
     },
     {
+      "id": "toll-brothers-dd7bbab9b14f",
+      "source_key": "toll-brothers",
+      "fortune_rank": 399,
+      "fortune_500": true,
+      "company": "Toll Brothers",
+      "title": "2027 Internship Program: Sales Intern",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [
+        "Product",
+        "Operations",
+        "Finance",
+        "Accounting"
+      ],
+      "summary": "Since 1967, Toll Brothers has been building luxury homes and communities in the best locations in the U.S. Today, we’re a Fortune 500 company operating in over 60 markets. We’re the country’s premier luxury builder with the widest range of product offerings and price points in…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://www.tollcareercenter.com/jobs/2027-internship-program-sales-intern/25979/",
+      "external_id": null,
+      "verified_at": "2026-11-30T08:44:30Z",
+      "match_score": 85
+    },
+    {
+      "id": "toll-brothers-580448bf148e",
+      "source_key": "toll-brothers",
+      "fortune_rank": 399,
+      "fortune_500": true,
+      "company": "Toll Brothers",
+      "title": "2027 Internship Program: Land Acquisition Intern",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [
+        "Product",
+        "Operations",
+        "Finance",
+        "Accounting"
+      ],
+      "summary": "Since 1967, Toll Brothers has been building luxury homes and communities in the best locations in the U.S. Today, we’re a Fortune 500 company operating in over 60 markets. We’re the country’s premier luxury builder with the widest range of product offerings and price points in…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://www.tollcareercenter.com/jobs/2027-internship-program-land-acquisition-intern/25795/",
+      "external_id": null,
+      "verified_at": "2026-11-30T08:44:30Z",
+      "match_score": 85
+    },
+    {
       "id": "mondelez-international-2ce83e181602",
       "source_key": "mondelez-international",
       "fortune_rank": 122,
@@ -682,7 +664,7 @@
       "deadline": null,
       "url": "https://www.mondelezinternational.com/news/careers-meet-olya-zinovieva/",
       "external_id": null,
-      "verified_at": "2026-11-30T00:22:31Z",
+      "verified_at": "2026-11-30T08:43:33Z",
       "match_score": 85
     },
     {
@@ -712,66 +694,6 @@
       "url": "https://www.micron.com/about/careers/apprenticeship",
       "external_id": null,
       "verified_at": "2026-11-29T17:55:26Z",
-      "match_score": 85
-    },
-    {
-      "id": "keurig-dr-pepper-d056ee9dd227",
-      "source_key": "keurig-dr-pepper",
-      "fortune_rank": 268,
-      "fortune_500": true,
-      "company": "Keurig Dr Pepper",
-      "title": "Winter 2027 Co-op – Maintenance & Reliability",
-      "location": "Location",
-      "region": "Global",
-      "opportunity_type": "Co-op",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Power BI",
-        "AI / ML",
-        "Product"
-      ],
-      "summary": "You will be working in a fast-paced, highly technical manufacturing environment that produces some of KDP’s most popular beverages. Each co-op will lead high-impact projects and will be provided with opportunities to grow professionally",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://careers.keurigdrpepper.com/en/job/frisco/winter-2027-co-op-maintenance-and-reliability/42849/99852986272",
-      "external_id": null,
-      "verified_at": "2026-11-28T11:54:47Z",
-      "match_score": 85
-    },
-    {
-      "id": "keurig-dr-pepper-f62f0dedad0f",
-      "source_key": "keurig-dr-pepper",
-      "fortune_rank": 268,
-      "fortune_500": true,
-      "company": "Keurig Dr Pepper",
-      "title": "Summer 2027 Intern - Quality Data Analytics",
-      "location": "Location",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Data analyst",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "SQL",
-        "Excel",
-        "Power BI",
-        "AI / ML"
-      ],
-      "summary": "You will be working in a fast-paced, highly technical environment that produces some of KDP’s most popular beverages. Each co-op will lead high-impact projects and will be provided with opportunities to grow professionally. Come learn what it takes to succeed at an…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://careers.keurigdrpepper.com/en/job/frisco/summer-2027-intern-quality-data-analytics/42849/103782792704",
-      "external_id": null,
-      "verified_at": "2026-11-28T11:54:47Z",
       "match_score": 85
     },
     {
@@ -1357,6 +1279,429 @@
       "url": "https://enterpriseproducts.com/careers/early-careers/",
       "external_id": null,
       "verified_at": "2026-11-28T20:11:32Z",
+      "match_score": 85
+    },
+    {
+      "id": "ey-5e53dba96129",
+      "source_key": "ey",
+      "fortune_rank": null,
+      "fortune_500": false,
+      "company": "EY",
+      "title": "Intern - Tax, Transfer Pricing (Summer 2027)",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [
+        "AI / ML",
+        "Strategy"
+      ],
+      "summary": "Show More Intern - Tax, Transfer Pricing (Summer 2027) 1760782 SGP-Singapore apply ________ At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://eyglobal.yello.co/jobs/FZCZV8f-l0qBZbgqtBi22A?job_board_id=c1riT--B2O-KySgYWsZO1Q",
+      "external_id": null,
+      "verified_at": "2026-11-30T08:43:43Z",
+      "match_score": 85
+    },
+    {
+      "id": "ey-c686c59a71e3",
+      "source_key": "ey",
+      "fortune_rank": null,
+      "fortune_500": false,
+      "company": "EY",
+      "title": "Intern - Tax, Tax Technology and Transformation (Summer 2027)",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Data analyst",
+        "Asset-based lending"
+      ],
+      "tags": [
+        "SQL",
+        "Tableau",
+        "Power BI",
+        "AI / ML",
+        "Strategy"
+      ],
+      "summary": "Show More Intern - Tax, Tax Technology and Transformation (Summer 2027) 1760794 SGP-Singapore apply ________ At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://eyglobal.yello.co/jobs/2XtqiUscqccRJD3K8Y_nUg?job_board_id=c1riT--B2O-KySgYWsZO1Q",
+      "external_id": null,
+      "verified_at": "2026-11-30T08:43:43Z",
+      "match_score": 85
+    },
+    {
+      "id": "ey-0adb65517aa0",
+      "source_key": "ey",
+      "fortune_rank": null,
+      "fortune_500": false,
+      "company": "EY",
+      "title": "Intern - Tax, Private Client Services (Summer 2027)",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [
+        "AI / ML",
+        "Strategy",
+        "Finance"
+      ],
+      "summary": "Show More Intern - Tax, Private Client Services (Summer 2027) 1760789 SGP-Singapore apply ________ At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://eyglobal.yello.co/jobs/kSbjKegg58m3wVnqhzONOg?job_board_id=c1riT--B2O-KySgYWsZO1Q",
+      "external_id": null,
+      "verified_at": "2026-11-30T08:43:42Z",
+      "match_score": 85
+    },
+    {
+      "id": "ey-b38593fa20ce",
+      "source_key": "ey",
+      "fortune_rank": null,
+      "fortune_500": false,
+      "company": "EY",
+      "title": "Intern - Tax, People Advisory Services (Mobility) (Summer 2027)",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Tech consulting",
+        "Asset-based lending"
+      ],
+      "tags": [
+        "AI / ML",
+        "Strategy",
+        "Risk"
+      ],
+      "summary": "Show More Intern - Tax, People Advisory Services (Mobility) (Summer 2027) 1760786 SGP-Singapore apply ________ At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://eyglobal.yello.co/jobs/qQVKxMBzaZ6Gt9VyRC-urQ?job_board_id=c1riT--B2O-KySgYWsZO1Q",
+      "external_id": null,
+      "verified_at": "2026-11-30T08:43:43Z",
+      "match_score": 85
+    },
+    {
+      "id": "ey-4913bb97ed7d",
+      "source_key": "ey",
+      "fortune_rank": null,
+      "fortune_500": false,
+      "company": "EY",
+      "title": "Intern - Tax, International Tax and Transaction Services (Summer 2027)",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Risk management",
+        "IT analyst",
+        "Asset-based lending"
+      ],
+      "tags": [
+        "AI / ML",
+        "Strategy",
+        "Risk"
+      ],
+      "summary": "Show More Intern - Tax, International Tax and Transaction Services (Summer 2027) 1760780 SGP-Singapore apply ________ At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://eyglobal.yello.co/jobs/iQ-rmLO49Ln38mXEgn2UUw?job_board_id=c1riT--B2O-KySgYWsZO1Q",
+      "external_id": null,
+      "verified_at": "2026-11-30T08:43:42Z",
+      "match_score": 85
+    },
+    {
+      "id": "ey-2959ce369b23",
+      "source_key": "ey",
+      "fortune_rank": null,
+      "fortune_500": false,
+      "company": "EY",
+      "title": "Intern - Tax, Indirect Tax (Summer 2027)",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [
+        "AI / ML",
+        "Strategy",
+        "Finance",
+        "Risk",
+        "Accounting"
+      ],
+      "summary": "Show More Intern - Tax, Indirect Tax (Summer 2027) 1760785 SGP-Singapore apply ________ At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://eyglobal.yello.co/jobs/9rDc3M9y57vcHiULQ8JKYQ?job_board_id=c1riT--B2O-KySgYWsZO1Q",
+      "external_id": null,
+      "verified_at": "2026-11-30T08:43:43Z",
+      "match_score": 85
+    },
+    {
+      "id": "ey-06e581f3d430",
+      "source_key": "ey",
+      "fortune_rank": null,
+      "fortune_500": false,
+      "company": "EY",
+      "title": "Intern - Tax, Global Compliance and Reporting (Application Development) (Summer/Offcycle)",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [
+        "SQL",
+        "Excel",
+        "AI / ML",
+        "Strategy"
+      ],
+      "summary": "Show More Intern - Tax, Global Compliance and Reporting (Application Development) (Summer/Offcycle) 1765392 SGP-Singapore apply ________ At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://eyglobal.yello.co/jobs/yeFfElbVpZdTe_3cJyu1DQ?job_board_id=c1riT--B2O-KySgYWsZO1Q",
+      "external_id": null,
+      "verified_at": "2026-11-30T08:43:42Z",
+      "match_score": 85
+    },
+    {
+      "id": "ey-583e48f4db9e",
+      "source_key": "ey",
+      "fortune_rank": null,
+      "fortune_500": false,
+      "company": "EY",
+      "title": "Intern - Tax, Financial Services (Transfer Pricing) (Summer 2027)",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [
+        "AI / ML",
+        "Strategy",
+        "Finance"
+      ],
+      "summary": "Show More Intern - Tax, Financial Services (Transfer Pricing) (Summer 2027) 1760807 SGP-Singapore apply ________ At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://eyglobal.yello.co/jobs/Lnl6_GTKr811fwBms_9Iew?job_board_id=c1riT--B2O-KySgYWsZO1Q",
+      "external_id": null,
+      "verified_at": "2026-11-30T08:43:42Z",
+      "match_score": 85
+    },
+    {
+      "id": "ey-c00333049869",
+      "source_key": "ey",
+      "fortune_rank": null,
+      "fortune_500": false,
+      "company": "EY",
+      "title": "Intern - Tax, Financial Services (Indirect Tax) (Summer 2027)",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Wealth management",
+        "Asset-based lending"
+      ],
+      "tags": [
+        "AI / ML",
+        "Strategy",
+        "Risk",
+        "Accounting"
+      ],
+      "summary": "Show More Intern - Tax, Financial Services (Indirect Tax) (Summer 2027) 1760808 SGP-Singapore apply ________ At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://eyglobal.yello.co/jobs/wliQhjcj1Guktfsuu3KoXQ?job_board_id=c1riT--B2O-KySgYWsZO1Q",
+      "external_id": null,
+      "verified_at": "2026-11-30T08:43:43Z",
+      "match_score": 85
+    },
+    {
+      "id": "ey-134f5483c04e",
+      "source_key": "ey",
+      "fortune_rank": null,
+      "fortune_500": false,
+      "company": "EY",
+      "title": "Intern - Tax, Financial Services (Global Compliance & Reporting) (Summer 2027)",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Wealth management",
+        "Asset-based lending"
+      ],
+      "tags": [
+        "AI / ML",
+        "Strategy",
+        "Finance"
+      ],
+      "summary": "Show More Intern - Tax, Financial Services (Global Compliance & Reporting) (Summer 2027) 1760798 SGP-Singapore apply ________ At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://eyglobal.yello.co/jobs/ij7EAKjyhwk1r9YAY3Xsdw?job_board_id=c1riT--B2O-KySgYWsZO1Q",
+      "external_id": null,
+      "verified_at": "2026-11-30T08:43:42Z",
+      "match_score": 85
+    },
+    {
+      "id": "ey-7e31331aa328",
+      "source_key": "ey",
+      "fortune_rank": null,
+      "fortune_500": false,
+      "company": "EY",
+      "title": "Intern - Tax, Financial Services (FATCA / CRS) (Summer 2027)",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Wealth management",
+        "Asset-based lending"
+      ],
+      "tags": [
+        "AI / ML",
+        "Strategy",
+        "Finance"
+      ],
+      "summary": "Show More Intern - Tax, Financial Services (FATCA / CRS) (Summer 2027) 1760804 SGP-Singapore apply ________ At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://eyglobal.yello.co/jobs/Z_LOPRzlnKioNKuYrm1VtA?job_board_id=c1riT--B2O-KySgYWsZO1Q",
+      "external_id": null,
+      "verified_at": "2026-11-30T08:43:42Z",
+      "match_score": 85
+    },
+    {
+      "id": "ey-e913cdd39a75",
+      "source_key": "ey",
+      "fortune_rank": null,
+      "fortune_500": false,
+      "company": "EY",
+      "title": "Intern - Tax, Corporate Tax (Summer 2027)",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [
+        "AI / ML",
+        "Strategy",
+        "Finance",
+        "Risk",
+        "Accounting"
+      ],
+      "summary": "Show More Intern - Tax, Corporate Tax (Summer 2027) 1760776 SGP-Singapore apply ________ At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://eyglobal.yello.co/jobs/jlgwsVwNXNxNxKmt_hSnlg?job_board_id=c1riT--B2O-KySgYWsZO1Q",
+      "external_id": null,
+      "verified_at": "2026-11-30T08:43:42Z",
+      "match_score": 85
+    },
+    {
+      "id": "ey-a3dde88051d6",
+      "source_key": "ey",
+      "fortune_rank": null,
+      "fortune_500": false,
+      "company": "EY",
+      "title": "Intern - Tax, Accounting Compliance & Reporting (Summer 2027)",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [
+        "Excel",
+        "AI / ML",
+        "Strategy",
+        "Finance",
+        "Accounting"
+      ],
+      "summary": "Show More Intern - Tax, Accounting Compliance & Reporting (Summer 2027) 1760791 SGP-Singapore apply ________ At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://eyglobal.yello.co/jobs/h1vaUaxuJcJhnBhUf_dNww?job_board_id=c1riT--B2O-KySgYWsZO1Q",
+      "external_id": null,
+      "verified_at": "2026-11-30T08:43:42Z",
+      "match_score": 85
+    },
+    {
+      "id": "ey-24eee27a2ae8",
+      "source_key": "ey",
+      "fortune_rank": null,
+      "fortune_500": false,
+      "company": "EY",
+      "title": "Intern - Assurance, Audit (Summer 2027)",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [
+        "AI / ML",
+        "Strategy",
+        "Operations",
+        "Accounting"
+      ],
+      "summary": "Show More Intern - Assurance, Audit (Summer 2027) 1742839 SGP-Singapore apply ________ At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://eyglobal.yello.co/jobs/QE6JCNuCuLlh6qBpiX_kgg?job_board_id=c1riT--B2O-KySgYWsZO1Q",
+      "external_id": null,
+      "verified_at": "2026-11-30T08:43:43Z",
       "match_score": 85
     },
     {
