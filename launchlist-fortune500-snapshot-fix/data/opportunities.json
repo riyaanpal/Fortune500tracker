@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T13:35:31Z",
+  "updated_at": "2026-12-04T08:42:39Z",
   "eligibility_policy": "2029 explicitly allowed, an allowed range reaches 2029, 'or later' includes 2029, or no graduation year is listed; graduate-level Master's/MBA/PhD/doctoral internships are excluded",
   "degree_policy": "Undergraduate-friendly internships only. Excludes postings specifically branded for Master's, MBA, PhD, doctoral, graduate, or postdoctoral candidates.",
   "expanded_role_policy": "Also searches banking, credit, treasury, corporate finance, FP&A, accounting, financial analyst, and risk-management internships.",
@@ -11,11 +11,24 @@
   "directory_warnings": [
     "Fortune contains tied ranks 160, 350; duplicate rank numbers are preserved as separate companies"
   ],
-  "directory_refreshed_at": "2026-12-03T13:31:25Z",
+  "directory_refreshed_at": "2026-12-04T08:38:32Z",
   "companies_scanned_this_run": 50,
-  "companies_scanned_last_24h": 50,
-  "companies_failed_last_24h": 6,
+  "companies_scanned_last_24h": 92,
+  "companies_failed_last_24h": 15,
   "failed_or_blocked_companies_last_24h": [
+    {
+      "key": "allstate",
+      "rank": 64,
+      "company": "Allstate",
+      "fortune_500": true,
+      "checked_at": "2026-12-04T08:42:39Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://allstate.wd5.myworkdayjobs.com/wday/cxs/allstate/allstate_careers/jobs: 429 Client Error: Too Many Requests for url: https://allstate.wd5.myworkdayjobs.com/wday/cxs/allstate/allstate_careers/jobs"
+    },
     {
       "key": "auto-owners-insurance",
       "rank": 241,
@@ -30,17 +43,95 @@
       "error": "Failed request: https://aoins.wd5.myworkdayjobs.com/wday/cxs/aoins/AutoOwners/jobs: 429 Client Error: Too Many Requests for url: https://aoins.wd5.myworkdayjobs.com/wday/cxs/aoins/AutoOwners/jobs"
     },
     {
+      "key": "capital-one-financial",
+      "rank": 63,
+      "company": "Capital One Financial",
+      "fortune_500": true,
+      "checked_at": "2026-12-04T08:42:39Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": "https://www.capitalonecareers.com/search-jobs",
+      "error": "Failed request: https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs: 429 Client Error: Too Many Requests for url: https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs"
+    },
+    {
+      "key": "comfort-systems-usa",
+      "rank": 440,
+      "company": "Comfort Systems USA",
+      "fortune_500": true,
+      "checked_at": "2026-12-04T08:42:39Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": "https://comfortsystemsusa.com/careers/",
+      "error": "Failed request: https://comfortsystemsusa.wd1.myworkdayjobs.com/wday/cxs/comfortsystemsusa/Corpcareers/jobs: 429 Client Error: Too Many Requests for url: https://comfortsystemsusa.wd1.myworkdayjobs.com/wday/cxs/comfortsystemsusa/Corpcareers/jobs"
+    },
+    {
+      "key": "dick-s-sporting-goods",
+      "rank": 258,
+      "company": "Dick's Sporting Goods",
+      "fortune_500": true,
+      "checked_at": "2026-12-04T08:42:39Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://dickssportinggoods.wd1.myworkdayjobs.com/wday/cxs/dickssportinggoods/DSG/jobs: 429 Client Error: Too Many Requests for url: https://dickssportinggoods.wd1.myworkdayjobs.com/wday/cxs/dickssportinggoods/DSG/jobs"
+    },
+    {
+      "key": "fidelity-national-information-fis",
+      "rank": 406,
+      "company": "Fidelity National Information (FIS)",
+      "fortune_500": true,
+      "checked_at": "2026-12-04T08:42:39Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": "https://careers.fisglobal.com/us/en/search-results",
+      "error": "Failed request: https://fis.wd5.myworkdayjobs.com/wday/cxs/fis/SearchJobs/jobs: 429 Client Error: Too Many Requests for url: https://fis.wd5.myworkdayjobs.com/wday/cxs/fis/SearchJobs/jobs"
+    },
+    {
+      "key": "international-business-machines",
+      "rank": 66,
+      "company": "International Business Machines",
+      "fortune_500": true,
+      "checked_at": "2026-12-04T08:42:39Z",
+      "status": "no-career-source",
+      "issue_type": "No careers source found",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": null
+    },
+    {
       "key": "smucker",
       "rank": 456,
       "company": "J.M. Smucker",
       "fortune_500": true,
-      "checked_at": "2026-12-03T13:35:31Z",
+      "checked_at": "2026-12-04T08:42:39Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://smucker.wd5.myworkdayjobs.com/wday/cxs/smucker/US_External_Careers/jobs: 429 Client Error: Too Many Requests for url: https://smucker.wd5.myworkdayjobs.com/wday/cxs/smucker/US_External_Careers/jobs"
+    },
+    {
+      "key": "msd",
+      "rank": 68,
+      "company": "MSD",
+      "fortune_500": true,
+      "checked_at": "2026-12-04T08:42:39Z",
+      "status": "no-career-source",
+      "issue_type": "No careers source found",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": null
     },
     {
       "key": "securian-financial-group",
@@ -73,13 +164,39 @@
       "rank": 35,
       "company": "Somnigroup International",
       "fortune_500": true,
-      "checked_at": "2026-12-03T13:35:31Z",
+      "checked_at": "2026-12-04T08:42:39Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": "https://mattressfirm.wd1.myworkdayjobs.com/MattressFirmCareers",
       "error": "Failed request: https://mattressfirm.wd1.myworkdayjobs.com/wday/cxs/mattressfirm/MattressFirmCareers/jobs: 429 Client Error: Too Many Requests for url: https://mattressfirm.wd1.myworkdayjobs.com/wday/cxs/mattressfirm/MattressFirmCareers/jobs"
+    },
+    {
+      "key": "taylor-morrison-home",
+      "rank": 483,
+      "company": "Taylor Morrison Home",
+      "fortune_500": true,
+      "checked_at": "2026-12-04T08:42:39Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://taylormorrison.wd1.myworkdayjobs.com/wday/cxs/taylormorrison/TaylorMorrisonCareers/jobs: 429 Client Error: Too Many Requests for url: https://taylormorrison.wd1.myworkdayjobs.com/wday/cxs/taylormorrison/TaylorMorrisonCareers/jobs"
+    },
+    {
+      "key": "vistra",
+      "rank": 251,
+      "company": "Vistra",
+      "fortune_500": true,
+      "checked_at": "2026-12-04T08:42:39Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://vst.wd5.myworkdayjobs.com/wday/cxs/vst/vistra_careers/jobs: 429 Client Error: Too Many Requests for url: https://vst.wd5.myworkdayjobs.com/wday/cxs/vst/vistra_careers/jobs"
     },
     {
       "key": "voya-financial",
@@ -95,43 +212,10 @@
       "error": "Failed request: https://godirect.wd5.myworkdayjobs.com/wday/cxs/godirect/voya_jobs/jobs: 429 Client Error: Too Many Requests for url: https://godirect.wd5.myworkdayjobs.com/wday/cxs/godirect/voya_jobs/jobs"
     }
   ],
-  "companies_with_eligible_jobs": 4,
+  "companies_with_eligible_jobs": 1,
   "estimated_full_cycle_hours": 10.2,
-  "opportunity_count": 4,
+  "opportunity_count": 1,
   "opportunities": [
-    {
-      "id": "valero-energy-ac21abc6c4fd",
-      "source_key": "valero-energy",
-      "fortune_rank": 40,
-      "fortune_500": true,
-      "company": "Valero Energy",
-      "title": "Intern Programs",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Risk management",
-        "Business analyst",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "SQL",
-        "Excel",
-        "Product",
-        "Operations",
-        "Finance"
-      ],
-      "summary": "Intern Programs Internships at Valero Fueling Valero’s Talent Pipeline Join the Legacy. Turn what you’re learning in the classroom into meaningful, real-world experience at Valero. Contribute to important projects, learn from industry professionals and build skills that can…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.valero.com/careers/university-recruiting/intern-programs",
-      "external_id": null,
-      "verified_at": "2026-12-02T10:56:37Z",
-      "match_score": 85
-    },
     {
       "id": "mondelez-international-2ce83e181602",
       "source_key": "mondelez-international",
@@ -157,63 +241,7 @@
       "deadline": null,
       "url": "https://www.mondelezinternational.com/news/careers-meet-olya-zinovieva/",
       "external_id": null,
-      "verified_at": "2026-12-03T13:31:31Z",
-      "match_score": 85
-    },
-    {
-      "id": "equinix-26b20c29d201",
-      "source_key": "equinix",
-      "fortune_rank": 436,
-      "fortune_500": true,
-      "company": "Equinix",
-      "title": "Intern to impact – Haley Wynne",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Technical Solutions",
-        "Solutions Architect",
-        "Sales Engineer"
-      ],
-      "tags": [
-        "Strategy"
-      ],
-      "summary": "Kiosk mode Intern to impact – Haley Wynne Oct 14 2025 What if your internship could be the launchpad for your entire tech career? For Haley Wynne, it was exactly that. In 2023, Haley joined Equinix as an intern on our Global Technical Solutions Team (GTST) Public Sector team",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://careers.equinix.com/blogs/life-at-equinix-blogs/intern-to-impact-hayley-wynne",
-      "external_id": null,
-      "verified_at": "2026-12-02T10:57:14Z",
-      "match_score": 85
-    },
-    {
-      "id": "avery-dennison-4c9323a46392",
-      "source_key": "avery-dennison",
-      "fortune_rank": 448,
-      "fortune_500": true,
-      "company": "Avery Dennison",
-      "title": "Join the Avery Dennison Internship Community",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "AI / ML"
-      ],
-      "summary": "Profile Background Are you looking for an Internship opportunity where you can bring your unique skills and talents to work every day? Do you thrive on ideas and making a visible impact? Do you want to work with colleagues who are as excited about what they do as you are, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://join.smartrecruiters.com/AveryDennison/eed4fbc6-ff4b-4f23-8d4b-0ff5fd2e0a1f-internship-community",
-      "external_id": null,
-      "verified_at": "2026-12-02T10:57:23Z",
+      "verified_at": "2026-12-04T08:38:39Z",
       "match_score": 85
     }
   ]
