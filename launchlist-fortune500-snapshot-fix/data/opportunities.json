@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T08:42:39Z",
+  "updated_at": "2026-12-04T18:07:43Z",
   "eligibility_policy": "2029 explicitly allowed, an allowed range reaches 2029, 'or later' includes 2029, or no graduation year is listed; graduate-level Master's/MBA/PhD/doctoral internships are excluded",
   "degree_policy": "Undergraduate-friendly internships only. Excludes postings specifically branded for Master's, MBA, PhD, doctoral, graduate, or postdoctoral candidates.",
   "expanded_role_policy": "Also searches banking, credit, treasury, corporate finance, FP&A, accounting, financial analyst, and risk-management internships.",
@@ -11,10 +11,10 @@
   "directory_warnings": [
     "Fortune contains tied ranks 160, 350; duplicate rank numbers are preserved as separate companies"
   ],
-  "directory_refreshed_at": "2026-12-04T08:38:32Z",
+  "directory_refreshed_at": "2026-12-04T18:03:38Z",
   "companies_scanned_this_run": 50,
   "companies_scanned_last_24h": 92,
-  "companies_failed_last_24h": 15,
+  "companies_failed_last_24h": 18,
   "failed_or_blocked_companies_last_24h": [
     {
       "key": "allstate",
@@ -28,19 +28,6 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://allstate.wd5.myworkdayjobs.com/wday/cxs/allstate/allstate_careers/jobs: 429 Client Error: Too Many Requests for url: https://allstate.wd5.myworkdayjobs.com/wday/cxs/allstate/allstate_careers/jobs"
-    },
-    {
-      "key": "auto-owners-insurance",
-      "rank": 241,
-      "company": "Auto-Owners Insurance",
-      "fortune_500": true,
-      "checked_at": "2026-12-03T13:35:31Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://aoins.wd5.myworkdayjobs.com/wday/cxs/aoins/AutoOwners/jobs: 429 Client Error: Too Many Requests for url: https://aoins.wd5.myworkdayjobs.com/wday/cxs/aoins/AutoOwners/jobs"
     },
     {
       "key": "capital-one-financial",
@@ -69,6 +56,32 @@
       "error": "Failed request: https://comfortsystemsusa.wd1.myworkdayjobs.com/wday/cxs/comfortsystemsusa/Corpcareers/jobs: 429 Client Error: Too Many Requests for url: https://comfortsystemsusa.wd1.myworkdayjobs.com/wday/cxs/comfortsystemsusa/Corpcareers/jobs"
     },
     {
+      "key": "conocophillips",
+      "rank": 75,
+      "company": "ConocoPhillips",
+      "fortune_500": true,
+      "checked_at": "2026-12-04T18:07:43Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs: 429 Client Error: Too Many Requests for url: https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs"
+    },
+    {
+      "key": "coterra-energy",
+      "rank": 496,
+      "company": "Coterra Energy",
+      "fortune_500": true,
+      "checked_at": "2026-12-04T18:07:43Z",
+      "status": "no-career-source",
+      "issue_type": "No careers source found",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": null
+    },
+    {
       "key": "dick-s-sporting-goods",
       "rank": 258,
       "company": "Dick's Sporting Goods",
@@ -82,6 +95,19 @@
       "error": "Failed request: https://dickssportinggoods.wd1.myworkdayjobs.com/wday/cxs/dickssportinggoods/DSG/jobs: 429 Client Error: Too Many Requests for url: https://dickssportinggoods.wd1.myworkdayjobs.com/wday/cxs/dickssportinggoods/DSG/jobs"
     },
     {
+      "key": "duke-energy",
+      "rank": 145,
+      "company": "Duke Energy",
+      "fortune_500": true,
+      "checked_at": "2026-12-04T18:07:43Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/search/jobs: 429 Client Error: Too Many Requests for url: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/search/jobs"
+    },
+    {
       "key": "fidelity-national-information-fis",
       "rank": 406,
       "company": "Fidelity National Information (FIS)",
@@ -93,6 +119,19 @@
       "adapter": "discovery",
       "careers_url": "https://careers.fisglobal.com/us/en/search-results",
       "error": "Failed request: https://fis.wd5.myworkdayjobs.com/wday/cxs/fis/SearchJobs/jobs: 429 Client Error: Too Many Requests for url: https://fis.wd5.myworkdayjobs.com/wday/cxs/fis/SearchJobs/jobs"
+    },
+    {
+      "key": "ingram-micro-holding",
+      "rank": 90,
+      "company": "Ingram Micro Holding",
+      "fortune_500": true,
+      "checked_at": "2026-12-04T18:07:43Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": "https://careers.ingrammicro.com/en/jobs/",
+      "error": "Failed request: https://ingrammicro.wd5.myworkdayjobs.com/wday/cxs/ingrammicro/IngramMicro/jobs: 429 Client Error: Too Many Requests for url: https://ingrammicro.wd5.myworkdayjobs.com/wday/cxs/ingrammicro/IngramMicro/jobs"
     },
     {
       "key": "international-business-machines",
@@ -112,13 +151,26 @@
       "rank": 456,
       "company": "J.M. Smucker",
       "fortune_500": true,
-      "checked_at": "2026-12-04T08:42:39Z",
+      "checked_at": "2026-12-04T18:07:43Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://smucker.wd5.myworkdayjobs.com/wday/cxs/smucker/US_External_Careers/jobs: 429 Client Error: Too Many Requests for url: https://smucker.wd5.myworkdayjobs.com/wday/cxs/smucker/US_External_Careers/jobs"
+    },
+    {
+      "key": "land-o-lakes",
+      "rank": 273,
+      "company": "Land O'Lakes",
+      "fortune_500": true,
+      "checked_at": "2026-12-04T18:07:43Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://landolakes.wd1.myworkdayjobs.com/wday/cxs/landolakes/LandOLakes/jobs: 429 Client Error: Too Many Requests for url: https://landolakes.wd1.myworkdayjobs.com/wday/cxs/landolakes/LandOLakes/jobs"
     },
     {
       "key": "msd",
@@ -134,37 +186,37 @@
       "error": null
     },
     {
-      "key": "securian-financial-group",
-      "rank": 457,
-      "company": "Securian Financial Group",
+      "key": "oneok",
+      "rank": 138,
+      "company": "Oneok",
       "fortune_500": true,
-      "checked_at": "2026-12-03T13:35:31Z",
+      "checked_at": "2026-12-04T18:07:43Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": null,
-      "error": "Failed request: https://hq.wd12.myworkdayjobs.com/wday/cxs/hq/Securian_External/jobs: 429 Client Error: Too Many Requests for url: https://hq.wd12.myworkdayjobs.com/wday/cxs/hq/Securian_External/jobs"
+      "error": "Failed request: https://oneok.wd1.myworkdayjobs.com/wday/cxs/oneok/ONEOK/jobs: 429 Client Error: Too Many Requests for url: https://oneok.wd1.myworkdayjobs.com/wday/cxs/oneok/ONEOK/jobs"
     },
     {
-      "key": "solventum",
-      "rank": 468,
-      "company": "Solventum",
+      "key": "roper-technologies",
+      "rank": 487,
+      "company": "Roper Technologies",
       "fortune_500": true,
-      "checked_at": "2026-12-03T13:35:31Z",
-      "status": "error",
-      "issue_type": "Rate limited",
+      "checked_at": "2026-12-04T18:07:43Z",
+      "status": "no-career-source",
+      "issue_type": "No careers source found",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": null,
-      "error": "Failed request: https://healthcare.wd1.myworkdayjobs.com/wday/cxs/healthcare/Search/jobs: 429 Client Error: Too Many Requests for url: https://healthcare.wd1.myworkdayjobs.com/wday/cxs/healthcare/Search/jobs"
+      "error": null
     },
     {
       "key": "somnigroup-international",
       "rank": 35,
       "company": "Somnigroup International",
       "fortune_500": true,
-      "checked_at": "2026-12-04T08:42:39Z",
+      "checked_at": "2026-12-04T18:07:43Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
@@ -197,19 +249,6 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://vst.wd5.myworkdayjobs.com/wday/cxs/vst/vistra_careers/jobs: 429 Client Error: Too Many Requests for url: https://vst.wd5.myworkdayjobs.com/wday/cxs/vst/vistra_careers/jobs"
-    },
-    {
-      "key": "voya-financial",
-      "rank": 477,
-      "company": "Voya Financial",
-      "fortune_500": true,
-      "checked_at": "2026-12-03T13:35:31Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://godirect.wd5.myworkdayjobs.com/wday/cxs/godirect/voya_jobs/jobs: 429 Client Error: Too Many Requests for url: https://godirect.wd5.myworkdayjobs.com/wday/cxs/godirect/voya_jobs/jobs"
     }
   ],
   "companies_with_eligible_jobs": 1,
@@ -241,7 +280,7 @@
       "deadline": null,
       "url": "https://www.mondelezinternational.com/news/careers-meet-olya-zinovieva/",
       "external_id": null,
-      "verified_at": "2026-12-04T08:38:39Z",
+      "verified_at": "2026-12-04T18:03:42Z",
       "match_score": 85
     }
   ]
