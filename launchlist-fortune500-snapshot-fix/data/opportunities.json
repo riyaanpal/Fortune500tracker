@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T22:02:40Z",
+  "updated_at": "2026-12-08T07:48:37Z",
   "eligibility_policy": "2029 explicitly allowed, an allowed range reaches 2029, 'or later' includes 2029, or no graduation year is listed; graduate-level Master's/MBA/PhD/doctoral internships are excluded",
   "degree_policy": "Undergraduate-friendly internships only. Excludes postings specifically branded for Master's, MBA, PhD, doctoral, graduate, or postdoctoral candidates.",
   "expanded_role_policy": "Also searches banking, credit, treasury, corporate finance, FP&A, accounting, financial analyst, and risk-management internships.",
@@ -11,24 +11,11 @@
   "directory_warnings": [
     "Fortune contains tied ranks 160, 350; duplicate rank numbers are preserved as separate companies"
   ],
-  "directory_refreshed_at": "2026-12-07T21:58:36Z",
+  "directory_refreshed_at": "2026-12-08T07:44:30Z",
   "companies_scanned_this_run": 50,
   "companies_scanned_last_24h": 134,
-  "companies_failed_last_24h": 28,
+  "companies_failed_last_24h": 25,
   "failed_or_blocked_companies_last_24h": [
-    {
-      "key": "accendra-health",
-      "rank": 407,
-      "company": "Accendra Health",
-      "fortune_500": true,
-      "checked_at": "2026-12-06T23:28:54Z",
-      "status": "no-career-source",
-      "issue_type": "No careers source found",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": null
-    },
     {
       "key": "amgen",
       "rank": 129,
@@ -41,6 +28,19 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs: 429 Client Error: Too Many Requests for url: https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs"
+    },
+    {
+      "key": "auto-owners-insurance",
+      "rank": 241,
+      "company": "Auto-Owners Insurance",
+      "fortune_500": true,
+      "checked_at": "2026-12-08T07:48:37Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://aoins.wd5.myworkdayjobs.com/wday/cxs/aoins/AutoOwners/jobs: 429 Client Error: Too Many Requests for url: https://aoins.wd5.myworkdayjobs.com/wday/cxs/aoins/AutoOwners/jobs"
     },
     {
       "key": "bank-of-america",
@@ -82,45 +82,6 @@
       "error": "Failed request: https://boeing.wd1.myworkdayjobs.com/wday/cxs/boeing/EXTERNAL_CAREERS/jobs: 429 Client Error: Too Many Requests for url: https://boeing.wd1.myworkdayjobs.com/wday/cxs/boeing/EXTERNAL_CAREERS/jobs"
     },
     {
-      "key": "campbell-s",
-      "rank": 413,
-      "company": "Campbell's",
-      "fortune_500": true,
-      "checked_at": "2026-12-06T23:28:54Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://campbellsoup.wd5.myworkdayjobs.com/wday/cxs/campbellsoup/ExternalCareers_GlobalSite/jobs: 429 Client Error: Too Many Requests for url: https://campbellsoup.wd5.myworkdayjobs.com/wday/cxs/campbellsoup/ExternalCareers_GlobalSite/jobs"
-    },
-    {
-      "key": "centene",
-      "rank": 19,
-      "company": "Centene",
-      "fortune_500": true,
-      "checked_at": "2026-12-06T23:28:54Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://centene.wd5.myworkdayjobs.com/wday/cxs/centene/centene_external/jobs: 429 Client Error: Too Many Requests for url: https://centene.wd5.myworkdayjobs.com/wday/cxs/centene/centene_external/jobs"
-    },
-    {
-      "key": "cigna-group",
-      "rank": 14,
-      "company": "Cigna Group",
-      "fortune_500": true,
-      "checked_at": "2026-12-06T23:28:54Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://cigna.wd5.myworkdayjobs.com/wday/cxs/cigna/cignacareers/jobs: 429 Client Error: Too Many Requests for url: https://cigna.wd5.myworkdayjobs.com/wday/cxs/cigna/cignacareers/jobs"
-    },
-    {
       "key": "citigroup",
       "rank": 24,
       "company": "Citigroup",
@@ -134,17 +95,17 @@
       "error": "Failed request: https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs: 429 Client Error: Too Many Requests for url: https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs"
     },
     {
-      "key": "constellation-brands",
-      "rank": 416,
-      "company": "Constellation Brands",
+      "key": "comfort-systems-usa",
+      "rank": 440,
+      "company": "Comfort Systems USA",
       "fortune_500": true,
-      "checked_at": "2026-12-06T23:28:54Z",
+      "checked_at": "2026-12-08T07:48:37Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://cbrands.wd5.myworkdayjobs.com/wday/cxs/cbrands/CBI_External_Careers/jobs: 429 Client Error: Too Many Requests for url: https://cbrands.wd5.myworkdayjobs.com/wday/cxs/cbrands/CBI_External_Careers/jobs"
+      "careers_url": "https://comfortsystemsusa.com/careers/",
+      "error": "Failed request: https://comfortsystemsusa.wd1.myworkdayjobs.com/wday/cxs/comfortsystemsusa/Corpcareers/jobs: 429 Client Error: Too Many Requests for url: https://comfortsystemsusa.wd1.myworkdayjobs.com/wday/cxs/comfortsystemsusa/Corpcareers/jobs"
     },
     {
       "key": "corebridge-financial",
@@ -160,30 +121,17 @@
       "error": "Failed request: https://corebridgefinancial.wd1.myworkdayjobs.com/wday/cxs/corebridgefinancial/CorebridgeFinancial/jobs: 429 Client Error: Too Many Requests for url: https://corebridgefinancial.wd1.myworkdayjobs.com/wday/cxs/corebridgefinancial/CorebridgeFinancial/jobs"
     },
     {
-      "key": "elevance-health",
-      "rank": 18,
-      "company": "Elevance Health",
+      "key": "fidelity-national-information-fis",
+      "rank": 406,
+      "company": "Fidelity National Information (FIS)",
       "fortune_500": true,
-      "checked_at": "2026-12-06T23:28:54Z",
+      "checked_at": "2026-12-08T07:48:37Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://elevancehealth.wd1.myworkdayjobs.com/wday/cxs/elevancehealth/ANT/jobs: 429 Client Error: Too Many Requests for url: https://elevancehealth.wd1.myworkdayjobs.com/wday/cxs/elevancehealth/ANT/jobs"
-    },
-    {
-      "key": "fannie-mae",
-      "rank": 26,
-      "company": "Fannie Mae",
-      "fortune_500": true,
-      "checked_at": "2026-12-06T23:28:54Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://fanniemae.wd1.myworkdayjobs.com/wday/cxs/fanniemae/FannieMaeCareers/jobs: 429 Client Error: Too Many Requests for url: https://fanniemae.wd1.myworkdayjobs.com/wday/cxs/fanniemae/FannieMaeCareers/jobs"
+      "careers_url": "https://careers.fisglobal.com/us/en/search-results",
+      "error": "Failed request: https://fis.wd5.myworkdayjobs.com/wday/cxs/fis/SearchJobs/jobs: 429 Client Error: Too Many Requests for url: https://fis.wd5.myworkdayjobs.com/wday/cxs/fis/SearchJobs/jobs"
     },
     {
       "key": "ge-aerospace",
@@ -225,24 +173,11 @@
       "error": "Failed request: https://genmills.wd1.myworkdayjobs.com/wday/cxs/genmills/GMI_External_Careers/jobs: 429 Client Error: Too Many Requests for url: https://genmills.wd1.myworkdayjobs.com/wday/cxs/genmills/GMI_External_Careers/jobs"
     },
     {
-      "key": "home-depot",
-      "rank": 25,
-      "company": "Home Depot",
-      "fortune_500": true,
-      "checked_at": "2026-12-06T23:28:54Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://homedepot.wd5.myworkdayjobs.com/wday/cxs/homedepot/CareerDepot/jobs: 429 Client Error: Too Many Requests for url: https://homedepot.wd5.myworkdayjobs.com/wday/cxs/homedepot/CareerDepot/jobs"
-    },
-    {
       "key": "smucker",
       "rank": 456,
       "company": "J.M. Smucker",
       "fortune_500": true,
-      "checked_at": "2026-12-07T22:02:40Z",
+      "checked_at": "2026-12-08T07:48:37Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
@@ -316,11 +251,24 @@
       "error": "Failed request: https://qvc.wd5.myworkdayjobs.com/wday/cxs/qvc/QRG/jobs: 429 Client Error: Too Many Requests for url: https://qvc.wd5.myworkdayjobs.com/wday/cxs/qvc/QRG/jobs"
     },
     {
+      "key": "solventum",
+      "rank": 468,
+      "company": "Solventum",
+      "fortune_500": true,
+      "checked_at": "2026-12-08T07:48:37Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://healthcare.wd1.myworkdayjobs.com/wday/cxs/healthcare/Search/jobs: 429 Client Error: Too Many Requests for url: https://healthcare.wd1.myworkdayjobs.com/wday/cxs/healthcare/Search/jobs"
+    },
+    {
       "key": "somnigroup-international",
       "rank": 35,
       "company": "Somnigroup International",
       "fortune_500": true,
-      "checked_at": "2026-12-07T22:02:40Z",
+      "checked_at": "2026-12-08T07:48:37Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
@@ -355,6 +303,19 @@
       "error": "Failed request: https://vfc.wd5.myworkdayjobs.com/wday/cxs/vfc/vfc_careers/jobs: 429 Client Error: Too Many Requests for url: https://vfc.wd5.myworkdayjobs.com/wday/cxs/vfc/vfc_careers/jobs"
     },
     {
+      "key": "voya-financial",
+      "rank": 477,
+      "company": "Voya Financial",
+      "fortune_500": true,
+      "checked_at": "2026-12-08T07:48:37Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://godirect.wd5.myworkdayjobs.com/wday/cxs/godirect/voya_jobs/jobs: 429 Client Error: Too Many Requests for url: https://godirect.wd5.myworkdayjobs.com/wday/cxs/godirect/voya_jobs/jobs"
+    },
+    {
       "key": "xylem",
       "rank": 443,
       "company": "Xylem",
@@ -381,62 +342,40 @@
       "error": "Failed request: https://zoetis.wd5.myworkdayjobs.com/wday/cxs/zoetis/zoetis/jobs: 429 Client Error: Too Many Requests for url: https://zoetis.wd5.myworkdayjobs.com/wday/cxs/zoetis/zoetis/jobs"
     }
   ],
-  "companies_with_eligible_jobs": 11,
+  "companies_with_eligible_jobs": 9,
   "estimated_full_cycle_hours": 10.2,
-  "opportunity_count": 48,
+  "opportunity_count": 14,
   "opportunities": [
     {
-      "id": "primoris-services-bcb1ee7c51c5",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
+      "id": "capital-one-financial-b86a71714d4c",
+      "source_key": "capital-one-financial",
+      "fortune_rank": 63,
       "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All Level Lineman, Apprentice, & Foreman-Robin Radney",
-      "location": "Texas",
+      "company": "Capital One Financial",
+      "title": "Intern, Financial Analyst - Summer 2027 (4 Month)",
+      "location": "Toronto, ON",
       "region": "Global",
       "opportunity_type": "Internship",
       "categories": [
+        "Accounting / financial analyst",
         "Asset-based lending"
       ],
       "tags": [
-        "Operations"
+        "Python",
+        "AI / ML",
+        "Product",
+        "Strategy",
+        "Finance"
       ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
+      "summary": "161 Bay Street (93021), Canada, Toronto,Toronto, Ontario, Intern, Financial Analyst - Summer 2027 (4 Month) MUST INCLUDE YOUR RESUME AND UNOFFICIAL TRANSCRIPT IN ONE PDF DOCUMENT IN THE ATTACHMENT SECTION WHEN YOU CREATE YOUR PROFILE TO APPLY",
       "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
       "freshman_friendly": false,
-      "posted_date": "2026-11-26",
+      "posted_date": "2026-12-04",
       "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Lineman--Apprentice----Foreman-Robin-Radney_JR103433",
-      "external_id": "JR103433",
-      "verified_at": "2026-12-06T07:43:06Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-60410a63511c",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All Level Lineman, Apprentice, & Foreman - Michael Roberson",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-11-18",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Lineman--Apprentice----Foreman---Michael-Roberson_JR100853-1",
-      "external_id": "JR100853",
-      "verified_at": "2026-12-06T07:43:06Z",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Financial-Analyst---Summer-2027--4-Month-_R1006509",
+      "external_id": "R1006509",
+      "verified_at": "2026-12-08T07:46:07Z",
       "match_score": 85
     },
     {
@@ -467,550 +406,6 @@
       "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Denmark---Copenhagen/Internship--Sales-or-Solution-Engineering-Paths-Copenhagen_JR335115",
       "external_id": "JR335115",
       "verified_at": "2026-12-07T21:59:58Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-e7af3cd47962",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "Field Engineer Intern",
-      "location": "Nationwide",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Risk management",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Excel",
-        "Operations",
-        "Risk",
-        "Accounting"
-      ],
-      "summary": "Job Overview: JOB OVERVIEW: Primoris Renewable Energy is currently seeking Field Engineer Interns to join our team. This position will be a site-based role. Administers daily operations of project site under supervision of Trade Superintendent, Project Engineer, Project Manager…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Nationwide/Field-Engineer-Intern_JR102285",
-      "external_id": "JR102285",
-      "verified_at": "2026-12-06T07:43:05Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-90e5b871604a",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman-Shannon H",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman-Shannon-H_JR101398",
-      "external_id": "JR101398",
-      "verified_at": "2026-12-06T07:43:06Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-5b96d55b75a7",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman-Royce Mccrary",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman-Royce-Mccrary_JR100538",
-      "external_id": "JR100538",
-      "verified_at": "2026-12-06T07:43:07Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-817e1513ed42",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman-Marcus M",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman-Marcus-M_JR101454",
-      "external_id": "JR101454",
-      "verified_at": "2026-12-06T07:43:06Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-d8de10c32719",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman-Jeff Jarrell",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman-Jeff-Jarrell_JR100805",
-      "external_id": "JR100805",
-      "verified_at": "2026-12-06T07:43:06Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-262f1e709681",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman-Danny M",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman-Danny-M_JR101685",
-      "external_id": "JR101685",
-      "verified_at": "2026-12-06T07:43:06Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-b6c76d1798ac",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman-Billy Pratt",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman-Billy-Pratt_JR101169",
-      "external_id": "JR101169",
-      "verified_at": "2026-12-06T07:43:06Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-6a02c253aaa2",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman-Angel",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman-Angel_JR101612",
-      "external_id": "JR101612",
-      "verified_at": "2026-12-06T07:43:06Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-eb46f3493541",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman, Groundman, & Operator Opportunities-Brad J",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman--Groundman----Operator-Opportunities-Brad-J_JR100835",
-      "external_id": "JR100835",
-      "verified_at": "2026-12-06T07:43:06Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-6e1d9f771275",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman, Groundman, & Operator Opportunities-Brad J",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman--Groundman----Operator-Opportunities-Brad-J_JR102587",
-      "external_id": "JR102587",
-      "verified_at": "2026-12-06T07:43:06Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-46890c28a5d9",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman, Groundman, & Operator Opportunities-Alex G",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman--Groundman----Operator-Opportunities-Alex-G_JR100834",
-      "external_id": "JR100834",
-      "verified_at": "2026-12-06T07:43:06Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-6803167d6526",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman, Groundman, & Operator Opportunities [Drivers] 6151/6152/6250/5550 TX-Power Delivery",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman--Groundman----Operator-Opportunities--Drivers--6151-6152-6250-5550-TX-Power-Delivery_",
-      "external_id": "JR100468",
-      "verified_at": "2026-12-06T07:43:06Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-f3c9ea93bb91",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman, Groundman, & Operator Opportunities Transmission/Substation [Drivers] 8055/8056/8057/8155 TX-Power Delivery",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman--Groundman----Operator-Opportunities-Transmission-Substation--Drivers--8055-8056-8057-8155-TX-Power-Delivery_JR100256",
-      "external_id": "JR100256",
-      "verified_at": "2026-12-06T07:43:06Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-2e9a03c8be56",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All Level Lineman, Apprentice, & Foreman-Chris Cullars",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Lineman--Apprentice----Foreman_-1",
-      "external_id": "JR100322",
-      "verified_at": "2026-12-06T07:43:06Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-df1bcb367b3d",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All Level Lineman, Apprentice, & Foreman - Jacky Head",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Lineman--Apprentice----Foreman---Jacky-Head_JR100646-1",
-      "external_id": "JR100646",
-      "verified_at": "2026-12-06T07:43:07Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-f845917cc525",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All Level Lineman, Apprentice, & Foreman - David Crounse",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Lineman--Apprentice----Foreman---David-Crounse_JR100647",
-      "external_id": "JR100647",
-      "verified_at": "2026-12-06T07:43:07Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-62f2363594bf",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All Level Lineman, Apprentice, & Foreman - Chris Pavlicek",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Lineman--Apprentice----Foreman---Chris-Pavlicek_JR100942",
-      "external_id": "JR100942",
-      "verified_at": "2026-12-06T07:43:06Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-de94cff484f2",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All Level Lineman, Apprentice, & Foreman - Charles Marsh",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Lineman--Apprentice----Foreman---Charles-Marsh_JR100619-1",
-      "external_id": "JR100619",
-      "verified_at": "2026-12-06T07:43:07Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-d896f8768478",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All Level Apprentice/Journeyman,Foreman, Groundman & Operator Opportunities-Transmission/Substation [Non-Driver] 8055/8056/8057/8155-TX-Power Delivery",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman-Foreman--Groundman---Operator-Opportunities-Transmission-Substation--Non-Driver--8055-8056-8057-8155-TX-Power-Delivery_JR100257-1",
-      "external_id": "JR100257",
-      "verified_at": "2026-12-06T07:43:06Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-170740105f35",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All Level Apprentice, Journeyman, Foreman-Mike Erwin",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice--Journeyman--Foreman-Mike-Erwin_JR100536-1",
-      "external_id": "JR100536",
-      "verified_at": "2026-12-06T07:43:07Z",
       "match_score": 85
     },
     {
@@ -1165,394 +560,7 @@
       "deadline": null,
       "url": "https://www.mondelezinternational.com/news/careers-meet-olya-zinovieva/",
       "external_id": null,
-      "verified_at": "2026-12-07T21:58:39Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-6979850c34dd",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Supply Chain Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Operations analyst",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "Preferred major(s): Supply Chain Management Preferred GPA: Minimum 2.7 cumulative, preferred 3.0 cumulative Length of program: 3-month summer internship Need Something Else? More Internship Opportunities Questions View All FAQs Go Contact Us Go",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/supply-chain-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-06T07:42:18Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-ce3807904c98",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "R&D Product Development Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Product management",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product",
-        "Operations",
-        "Accounting"
-      ],
-      "summary": "Preferred major(s): Food Science or another related field Preferred GPA: Minimum 3.0 cumulative Length of program: 3-month summer internship Need Something Else? More Internship Opportunities Questions View All FAQs Go Contact Us Go",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/rd-product-development-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-06T07:42:18Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-def3a6809eb0",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "R&D Packaging Engineering Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "Preferred major(s): Packaging Engineering Preferred GPA: Minimum 3.0 cumulative Length of program: 3-month summer internship or 6-month co-op Need Something Else? More Internship Opportunities Questions View All FAQs Go Contact Us Go",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/rd-packaging-engineering-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-06T07:42:16Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-fcc911fdbecc",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Production Management Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product",
-        "Operations"
-      ],
-      "summary": "< Ask & Answer Internship Opportunities Explore This Section Behind the Label Company & General Charitable Giving & Donations Coupons, Samples & Recipes Food Prep, Safety & Storage Product Availability Social Responsibility Internship Opportunities Production Management…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/production-management-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-06T07:42:16Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-45f0af090889",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Marketing Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "< Ask & Answer Internship Opportunities Explore This Section Behind the Label Company & General Charitable Giving & Donations Coupons, Samples & Recipes Food Prep, Safety & Storage Product Availability Social Responsibility Internship Opportunities Marketing Internship Tags…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/marketing-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-06T07:42:15Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-d3ffbfeee034",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Maintenance Engineering Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "Preferred major(s): Mechanical Engineering, Electrical Engineering, Civil Engineering, or a related engineering field Preferred GPA: Minimum 2.7 cumulative Length of program: 3-month summer internship or 6-month co-op Need Something Else?",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/maintenance-engineering-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-06T07:42:16Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-440dfc2ff788",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Live Production Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "< Ask & Answer Internship Opportunities Explore This Section Behind the Label Company & General Charitable Giving & Donations Coupons, Samples & Recipes Food Prep, Safety & Storage Product Availability Social Responsibility Internship Opportunities Live Production Internship…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/live-production-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-06T07:42:17Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-f4c280645704",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Internship Opportunities",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product",
-        "Strategy",
-        "Operations",
-        "Accounting"
-      ],
-      "summary": "< Working at Hormel Foods Internship Opportunities Apply Now Explore This Section Our Culture Employee Resource Groups Military Recruitment History with U.S. Military Our Hometown Working at Hormel Foods Internship Opportunities Our Locations World Headquarters – Austin, MN…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/careers/career-center/internship-opportunities/",
-      "external_id": null,
-      "verified_at": "2026-12-06T07:42:12Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-00c20d33c5c0",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Insights & Analytics Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Data analyst",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "Will gain exposure to and understanding of consumer and customer research components of category and brand thought leadership initiatives, analyzing various data/information sources to develop recommendations for brand growth opportunities",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/insights-analytics-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-06T07:42:18Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-48ff69caea2f",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Information Technology Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "IT analyst",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "Preferred major(s): Management of Information Systems (MIS) or related field Preferred GPA: Minimum 3.0 cumulative Length of program: 3-month summer internship Need Something Else? More Internship Opportunities Questions View All FAQs Go Contact Us Go",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/information-technology-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-06T07:42:18Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-62dcb4e134fc",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Industrial Engineering Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product",
-        "Operations"
-      ],
-      "summary": "Identify improvements to work methods by reviewing the methods and analyzing potential method/design changes. Analyze operations and create AutoCAD layouts. Evaluate downtimes and methods to increase efficiency. Evaluate, recommend and install new equipment and layouts",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/industrial-engineering-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-06T07:42:15Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-1ac843a64258",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Hormel Foods Recognized for Having One of the Nation’s Top Internship Programs",
-      "location": "Austin , Minn.",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [],
-      "summary": "< Press Releases Company Explore This Section Press Releases Awards & Recognition Brands Company Responsibility Events Performance Innovation News Awards & Recognition Brands Company Responsibility Events Performance Innovation Media Resources Hormel Foods Recognized for Having…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/newsroom/press-releases/hormel-foods-recognized-for-having-one-of-the-nations-top-internship-programs/",
-      "external_id": null,
-      "verified_at": "2026-12-06T07:42:12Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-788d5e3f503c",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Foodservice Sales Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "Preferred major(s): Marketing, Professional Selling, Agribusiness, Business Administration, Hospitality or Hotel/Restaurant Management or relevant degree program Preferred GPA: Minimum 3.0 cumulative Length of program: 3-month summer internship Need Something Else?",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/foodservice-sales-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-06T07:42:15Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-cd84bb756d5a",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Food Safety & Quality Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "This includes supporting management in the implementation of food safety and food quality processes and procedures. Preferred major(s): Food Science, Animal Science, Agricultural Business, Management, or related field Preferred GPA: Minimum 2.7 cumulative Length of program:…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/food-safety-quality-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-06T07:42:17Z",
+      "verified_at": "2026-12-08T07:44:36Z",
       "match_score": 85
     },
     {
@@ -1648,6 +656,72 @@
       "match_score": 85
     },
     {
+      "id": "capital-one-financial-42c9917ee8c3",
+      "source_key": "capital-one-financial",
+      "fortune_rank": 63,
+      "fortune_500": true,
+      "company": "Capital One Financial",
+      "title": "Internship Programs",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Commercial banking",
+        "Business analyst",
+        "Risk management"
+      ],
+      "tags": [
+        "AI / ML",
+        "Product",
+        "Strategy",
+        "Operations",
+        "Finance"
+      ],
+      "summary": "You’re located near You’re interested in Find Jobs Internship Programs This is the start of something great. Marlina External Affairs Manager How will you shape the future? In our 10-week internship programs, you’re paid to dig into challenging projects with real business impact",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://www.capitalonecareers.com/internship-programs",
+      "external_id": null,
+      "verified_at": "2026-12-08T07:46:49Z",
+      "match_score": 85
+    },
+    {
+      "id": "capital-one-financial-5cb1bacbbd24",
+      "source_key": "capital-one-financial",
+      "fortune_rank": 63,
+      "fortune_500": true,
+      "company": "Capital One Financial",
+      "title": "Early Internship Program",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Commercial banking",
+        "Risk management",
+        "Business analyst"
+      ],
+      "tags": [
+        "SQL",
+        "AI / ML",
+        "Product",
+        "Strategy",
+        "Operations"
+      ],
+      "summary": "You’re located near You’re interested in Find Jobs Early Internship Program Give your career a head start. Facebook LinkedIn Instagram YouTube Glassdoor Kickstart your career with the Early Internship Program Capital One’s Early Internship Program gives current college students…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
+      "freshman_friendly": true,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://www.capitalonecareers.com/early-internships-program",
+      "external_id": null,
+      "verified_at": "2026-12-08T07:46:49Z",
+      "match_score": 85
+    },
+    {
       "id": "chs-dc7aa3be24e3",
       "source_key": "chs",
       "fortune_rank": 130,
@@ -1675,39 +749,6 @@
       "url": "https://jobs.chsinc.com/category/internship-jobs/34006/8429904/1",
       "external_id": null,
       "verified_at": "2026-12-07T08:23:19Z",
-      "match_score": 85
-    },
-    {
-      "id": "boston-consulting-group-bcg-8e598938abbf",
-      "source_key": "bcg",
-      "fortune_rank": null,
-      "fortune_500": false,
-      "company": "Boston Consulting Group (BCG)",
-      "title": "Internship Opportunities",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Tech consulting",
-        "Risk management",
-        "Product management"
-      ],
-      "tags": [
-        "Product",
-        "Operations",
-        "Finance",
-        "Treasury",
-        "Risk"
-      ],
-      "summary": "Internship Opportunities As a consulting intern, you’ll collaborate with a diverse team to solve our clients’ problems, benefitting from our world-class learning and development programs. You can also build a solid foundation from which to apply for a full-time consulting role…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://careers.bcg.com/global/en/internship-opportunities",
-      "external_id": null,
-      "verified_at": "2026-12-06T07:42:46Z",
       "match_score": 85
     },
     {
