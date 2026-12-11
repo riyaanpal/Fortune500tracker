@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T09:48:14Z",
+  "updated_at": "2026-12-11T03:37:32Z",
   "eligibility_policy": "2029 explicitly allowed, an allowed range reaches 2029, 'or later' includes 2029, or no graduation year is listed; graduate-level Master's/MBA/PhD/doctoral internships are excluded",
   "degree_policy": "Undergraduate-friendly internships only. Excludes postings specifically branded for Master's, MBA, PhD, doctoral, graduate, or postdoctoral candidates.",
   "expanded_role_policy": "Also searches banking, credit, treasury, corporate finance, FP&A, accounting, financial analyst, and risk-management internships.",
@@ -11,11 +11,37 @@
   "directory_warnings": [
     "Fortune contains tied ranks 160, 350; duplicate rank numbers are preserved as separate companies"
   ],
-  "directory_refreshed_at": "2026-12-10T09:44:09Z",
+  "directory_refreshed_at": "2026-12-11T03:33:24Z",
   "companies_scanned_this_run": 50,
   "companies_scanned_last_24h": 92,
-  "companies_failed_last_24h": 19,
+  "companies_failed_last_24h": 26,
   "failed_or_blocked_companies_last_24h": [
+    {
+      "key": "abbott-laboratories",
+      "rank": 107,
+      "company": "Abbott Laboratories",
+      "fortune_500": true,
+      "checked_at": "2026-12-11T03:37:32Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs: 429 Client Error: Too Many Requests for url: https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs"
+    },
+    {
+      "key": "aig",
+      "rank": 172,
+      "company": "AIG",
+      "fortune_500": true,
+      "checked_at": "2026-12-11T03:37:32Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": "https://aig.wd1.myworkdayjobs.com/early_careers",
+      "error": "Failed request: https://aig.wd1.myworkdayjobs.com/wday/cxs/aig/early_careers/jobs: 429 Client Error: Too Many Requests for url: https://aig.wd1.myworkdayjobs.com/wday/cxs/aig/early_careers/jobs"
+    },
     {
       "key": "bristol-myers-squibb",
       "rank": 97,
@@ -30,30 +56,17 @@
       "error": "Failed request: https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs: 429 Client Error: Too Many Requests for url: https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs"
     },
     {
-      "key": "c-h-robinson-worldwide",
-      "rank": 277,
-      "company": "C.H. Robinson Worldwide",
+      "key": "carmax",
+      "rank": 162,
+      "company": "CarMax",
       "fortune_500": true,
-      "checked_at": "2026-12-09T21:15:01Z",
+      "checked_at": "2026-12-11T03:37:32Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": null,
-      "error": "Failed request: https://chrobinson.wd5.myworkdayjobs.com/wday/cxs/chrobinson/CHRobinson/jobs: 429 Client Error: Too Many Requests for url: https://chrobinson.wd5.myworkdayjobs.com/wday/cxs/chrobinson/CHRobinson/jobs"
-    },
-    {
-      "key": "ferguson-enterprises",
-      "rank": 147,
-      "company": "Ferguson Enterprises",
-      "fortune_500": true,
-      "checked_at": "2026-12-09T21:15:01Z",
-      "status": "no-career-source",
-      "issue_type": "No careers source found",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": null
+      "error": "Failed request: https://carmax.wd1.myworkdayjobs.com/wday/cxs/carmax/External/jobs: 429 Client Error: Too Many Requests for url: https://carmax.wd1.myworkdayjobs.com/wday/cxs/carmax/External/jobs"
     },
     {
       "key": "fidelity-national-financial",
@@ -69,6 +82,19 @@
       "error": "Failed request: https://fntg.wd5.myworkdayjobs.com/wday/cxs/fntg/FNF-Careers/jobs: 429 Client Error: Too Many Requests for url: https://fntg.wd5.myworkdayjobs.com/wday/cxs/fntg/FNF-Careers/jobs"
     },
     {
+      "key": "franklin-templeton",
+      "rank": 452,
+      "company": "Franklin Templeton",
+      "fortune_500": true,
+      "checked_at": "2026-12-11T03:37:32Z",
+      "status": "no-career-source",
+      "issue_type": "No careers source found",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": null
+    },
+    {
       "key": "gilead-sciences",
       "rank": 153,
       "company": "Gilead Sciences",
@@ -82,11 +108,50 @@
       "error": "Failed request: https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/gileadcareers/jobs: 429 Client Error: Too Many Requests for url: https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/gileadcareers/jobs"
     },
     {
+      "key": "graybar-electric",
+      "rank": 342,
+      "company": "Graybar Electric",
+      "fortune_500": true,
+      "checked_at": "2026-12-11T03:37:32Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://graybar.wd1.myworkdayjobs.com/wday/cxs/graybar/Careers/jobs: 429 Client Error: Too Many Requests for url: https://graybar.wd1.myworkdayjobs.com/wday/cxs/graybar/Careers/jobs"
+    },
+    {
+      "key": "hartford-insurance-group",
+      "rank": 160,
+      "company": "Hartford Insurance Group",
+      "fortune_500": true,
+      "checked_at": "2026-12-11T03:37:32Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://thehartford.wd5.myworkdayjobs.com/wday/cxs/thehartford/Careers_External/jobs: 429 Client Error: Too Many Requests for url: https://thehartford.wd5.myworkdayjobs.com/wday/cxs/thehartford/Careers_External/jobs"
+    },
+    {
+      "key": "henry-schein",
+      "rank": 335,
+      "company": "Henry Schein",
+      "fortune_500": true,
+      "checked_at": "2026-12-11T03:37:32Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://henryschein.wd1.myworkdayjobs.com/wday/cxs/henryschein/External_Careers/jobs: 429 Client Error: Too Many Requests for url: https://henryschein.wd1.myworkdayjobs.com/wday/cxs/henryschein/External_Careers/jobs"
+    },
+    {
       "key": "smucker",
       "rank": 456,
       "company": "J.M. Smucker",
       "fortune_500": true,
-      "checked_at": "2026-12-10T09:48:14Z",
+      "checked_at": "2026-12-11T03:37:32Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
@@ -134,6 +199,45 @@
       "error": "Failed request: https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylEarlyCareers/jobs: 429 Client Error: Too Many Requests for url: https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylEarlyCareers/jobs"
     },
     {
+      "key": "labcorp-holdings",
+      "rank": 326,
+      "company": "Labcorp Holdings",
+      "fortune_500": true,
+      "checked_at": "2026-12-11T03:37:32Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://labcorp.wd1.myworkdayjobs.com/wday/cxs/labcorp/External/jobs: 429 Client Error: Too Many Requests for url: https://labcorp.wd1.myworkdayjobs.com/wday/cxs/labcorp/External/jobs"
+    },
+    {
+      "key": "lkq",
+      "rank": 325,
+      "company": "LKQ",
+      "fortune_500": true,
+      "checked_at": "2026-12-11T03:37:32Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://lkqcorp.wd5.myworkdayjobs.com/wday/cxs/lkqcorp/ExternalCareerSite-LKQ/jobs: 429 Client Error: Too Many Requests for url: https://lkqcorp.wd5.myworkdayjobs.com/wday/cxs/lkqcorp/ExternalCareerSite-LKQ/jobs"
+    },
+    {
+      "key": "m-t-bank",
+      "rank": 334,
+      "company": "M&T Bank",
+      "fortune_500": true,
+      "checked_at": "2026-12-11T03:37:32Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://mtb.wd5.myworkdayjobs.com/wday/cxs/mtb/MTB/jobs: 429 Client Error: Too Many Requests for url: https://mtb.wd5.myworkdayjobs.com/wday/cxs/mtb/MTB/jobs"
+    },
+    {
       "key": "medline",
       "rank": 159,
       "company": "Medline",
@@ -173,24 +277,11 @@
       "error": "Failed request: https://pbfenergy.wd1.myworkdayjobs.com/wday/cxs/pbfenergy/PBF/jobs: 429 Client Error: Too Many Requests for url: https://pbfenergy.wd1.myworkdayjobs.com/wday/cxs/pbfenergy/PBF/jobs"
     },
     {
-      "key": "pultegroup",
-      "rank": 256,
-      "company": "PulteGroup",
-      "fortune_500": true,
-      "checked_at": "2026-12-09T21:15:01Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": "https://pultegroup.wd1.myworkdayjobs.com/PGI",
-      "error": "Failed request: https://pultegroup.wd1.myworkdayjobs.com/wday/cxs/pultegroup/PGI/jobs: 429 Client Error: Too Many Requests for url: https://pultegroup.wd1.myworkdayjobs.com/wday/cxs/pultegroup/PGI/jobs"
-    },
-    {
       "key": "somnigroup-international",
       "rank": 35,
       "company": "Somnigroup International",
       "fortune_500": true,
-      "checked_at": "2026-12-10T09:48:14Z",
+      "checked_at": "2026-12-11T03:37:32Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
@@ -212,30 +303,17 @@
       "error": "Failed request: https://travelers.wd5.myworkdayjobs.com/wday/cxs/travelers/External/jobs: 429 Client Error: Too Many Requests for url: https://travelers.wd5.myworkdayjobs.com/wday/cxs/travelers/External/jobs"
     },
     {
-      "key": "tyson-foods",
-      "rank": 87,
-      "company": "Tyson Foods",
+      "key": "unum-group",
+      "rank": 338,
+      "company": "Unum Group",
       "fortune_500": true,
-      "checked_at": "2026-12-09T21:15:01Z",
+      "checked_at": "2026-12-11T03:37:32Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": null,
-      "error": "Failed request: https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN/jobs: 429 Client Error: Too Many Requests for url: https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN/jobs"
-    },
-    {
-      "key": "united-services-automobile-assn",
-      "rank": 93,
-      "company": "United Services Automobile Assn.",
-      "fortune_500": true,
-      "checked_at": "2026-12-09T21:15:01Z",
-      "status": "no-career-source",
-      "issue_type": "No careers source found",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": null
+      "error": "Failed request: https://unum.wd1.myworkdayjobs.com/wday/cxs/unum/External/jobs: 429 Client Error: Too Many Requests for url: https://unum.wd1.myworkdayjobs.com/wday/cxs/unum/External/jobs"
     },
     {
       "key": "viatris",
@@ -251,6 +329,19 @@
       "error": "Failed request: https://viatris.wd5.myworkdayjobs.com/wday/cxs/viatris/External/jobs: 429 Client Error: Too Many Requests for url: https://viatris.wd5.myworkdayjobs.com/wday/cxs/viatris/External/jobs"
     },
     {
+      "key": "visa",
+      "rank": 119,
+      "company": "Visa",
+      "fortune_500": true,
+      "checked_at": "2026-12-11T03:37:32Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+    },
+    {
       "key": "xcel-energy",
       "rank": 306,
       "company": "Xcel Energy",
@@ -264,9 +355,9 @@
       "error": "Failed request: https://xcelenergy.wd1.myworkdayjobs.com/wday/cxs/xcelenergy/External/jobs: 429 Client Error: Too Many Requests for url: https://xcelenergy.wd1.myworkdayjobs.com/wday/cxs/xcelenergy/External/jobs"
     }
   ],
-  "companies_with_eligible_jobs": 4,
+  "companies_with_eligible_jobs": 7,
   "estimated_full_cycle_hours": 10.2,
-  "opportunity_count": 6,
+  "opportunity_count": 9,
   "opportunities": [
     {
       "id": "bitgo-holdings-637a8c97d5a9",
@@ -318,7 +409,7 @@
       "deadline": null,
       "url": "https://www.mondelezinternational.com/news/careers-meet-olya-zinovieva/",
       "external_id": null,
-      "verified_at": "2026-12-10T09:44:13Z",
+      "verified_at": "2026-12-11T03:33:31Z",
       "match_score": 85
     },
     {
@@ -372,6 +463,39 @@
       "match_score": 85
     },
     {
+      "id": "expand-energy-153a519f86b3",
+      "source_key": "expand-energy",
+      "fortune_rank": 362,
+      "fortune_500": true,
+      "company": "Expand Energy",
+      "title": "Intern - Accounting",
+      "location": "Search by Location",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Data analyst",
+        "Business analyst",
+        "Asset-based lending"
+      ],
+      "tags": [
+        "Python",
+        "SQL",
+        "Power BI",
+        "AI / ML",
+        "Operations"
+      ],
+      "summary": "We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://jobs.expandenergy.com/job/Oklahoma-City-Intern-Accounting-OK-73118/1429773700/",
+      "external_id": null,
+      "verified_at": "2026-12-11T03:34:39Z",
+      "match_score": 85
+    },
+    {
       "id": "enterprise-products-partners-2c9f6af1610b",
       "source_key": "enterprise-products-partners",
       "fortune_rank": 89,
@@ -402,6 +526,31 @@
       "match_score": 85
     },
     {
+      "id": "brightspring-health-services-8ab26e506f03",
+      "source_key": "brightspring-health-services",
+      "fortune_rank": 323,
+      "fortune_500": true,
+      "company": "BrightSpring Health Services",
+      "title": "Internship Opportunities - BrightSpring Health Services",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [],
+      "summary": "CAMPUS OPPORTUNITIES Internship Opportunities Home / Campus Opportunities / Internship Opportunities Build Your Future with Our Internship Program Our internship program offers the opportunity to engage in meaningful work that makes a positive impact on both your community and…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": true,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://www.brightspringhealth.com/campus-opportunities/internship-opportunities/",
+      "external_id": null,
+      "verified_at": "2026-12-11T03:33:58Z",
+      "match_score": 85
+    },
+    {
       "id": "bitgo-holdings-be99e792c802",
       "source_key": "bitgo-holdings",
       "fortune_rank": 278,
@@ -424,6 +573,37 @@
       "url": "http://job-boards.greenhouse.io/bitgo/jobs/8944293002",
       "external_id": null,
       "verified_at": "2026-12-10T09:45:06Z",
+      "match_score": 85
+    },
+    {
+      "id": "amentum-holdings-92ad7b7d1457",
+      "source_key": "amentum-holdings",
+      "fortune_rank": 313,
+      "fortune_500": true,
+      "company": "Amentum Holdings",
+      "title": "Intern - Operations Systems Engineering Spring Intern",
+      "location": "Huntsville, Alabama, United States",
+      "region": "United States",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [
+        "Python",
+        "Excel",
+        "Power BI",
+        "Cloud",
+        "Operations"
+      ],
+      "summary": "Kiosk mode Search by job title, location, department, category, etc. Search Jobs near me Intern - Operations Systems Engineering Spring Intern R0177659 On Site Huntsville, Alabama, United States Part time No Clearance Do you have a passion for space?",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://www.amentumcareers.com/jobs/intern-operations-systems-engineering-spring-intern-huntsville-alabama-united-states",
+      "external_id": null,
+      "verified_at": "2026-12-11T03:34:31Z",
       "match_score": 85
     }
   ]
