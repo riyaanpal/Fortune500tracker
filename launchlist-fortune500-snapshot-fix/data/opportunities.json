@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:32:48Z",
+  "updated_at": "2026-12-16T21:50:59Z",
   "eligibility_policy": "2029 explicitly allowed, an allowed range reaches 2029, 'or later' includes 2029, or no graduation year is listed; graduate-level Master's/MBA/PhD/doctoral internships are excluded",
   "degree_policy": "Undergraduate-friendly internships only. Excludes postings specifically branded for Master's, MBA, PhD, doctoral, graduate, or postdoctoral candidates.",
   "expanded_role_policy": "Also searches banking, credit, treasury, corporate finance, FP&A, accounting, financial analyst, and risk-management internships.",
@@ -11,10 +11,10 @@
   "directory_warnings": [
     "Fortune contains tied ranks 160, 350; duplicate rank numbers are preserved as separate companies"
   ],
-  "directory_refreshed_at": "2026-12-16T12:28:42Z",
+  "directory_refreshed_at": "2026-12-16T21:46:55Z",
   "companies_scanned_this_run": 50,
-  "companies_scanned_last_24h": 92,
-  "companies_failed_last_24h": 13,
+  "companies_scanned_last_24h": 134,
+  "companies_failed_last_24h": 21,
   "failed_or_blocked_companies_last_24h": [
     {
       "key": "allstate",
@@ -43,6 +43,32 @@
       "error": "Failed request: https://aoins.wd5.myworkdayjobs.com/wday/cxs/aoins/AutoOwners/jobs: 429 Client Error: Too Many Requests for url: https://aoins.wd5.myworkdayjobs.com/wday/cxs/aoins/AutoOwners/jobs"
     },
     {
+      "key": "conocophillips",
+      "rank": 75,
+      "company": "ConocoPhillips",
+      "fortune_500": true,
+      "checked_at": "2026-12-16T21:50:59Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs: 429 Client Error: Too Many Requests for url: https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs"
+    },
+    {
+      "key": "coterra-energy",
+      "rank": 496,
+      "company": "Coterra Energy",
+      "fortune_500": true,
+      "checked_at": "2026-12-16T21:50:59Z",
+      "status": "no-career-source",
+      "issue_type": "No careers source found",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": null
+    },
+    {
       "key": "dick-s-sporting-goods",
       "rank": 258,
       "company": "Dick's Sporting Goods",
@@ -54,6 +80,19 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://dickssportinggoods.wd1.myworkdayjobs.com/wday/cxs/dickssportinggoods/DSG/jobs: 429 Client Error: Too Many Requests for url: https://dickssportinggoods.wd1.myworkdayjobs.com/wday/cxs/dickssportinggoods/DSG/jobs"
+    },
+    {
+      "key": "duke-energy",
+      "rank": 145,
+      "company": "Duke Energy",
+      "fortune_500": true,
+      "checked_at": "2026-12-16T21:50:59Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/search/jobs: 429 Client Error: Too Many Requests for url: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/search/jobs"
     },
     {
       "key": "guardian-life-ins-co-of-america",
@@ -99,7 +138,7 @@
       "rank": 456,
       "company": "J.M. Smucker",
       "fortune_500": true,
-      "checked_at": "2026-12-16T12:32:47Z",
+      "checked_at": "2026-12-16T21:50:59Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
@@ -108,11 +147,76 @@
       "error": "Failed request: https://smucker.wd5.myworkdayjobs.com/wday/cxs/smucker/US_External_Careers/jobs: 429 Client Error: Too Many Requests for url: https://smucker.wd5.myworkdayjobs.com/wday/cxs/smucker/US_External_Careers/jobs"
     },
     {
+      "key": "land-o-lakes",
+      "rank": 273,
+      "company": "Land O'Lakes",
+      "fortune_500": true,
+      "checked_at": "2026-12-16T21:50:59Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://landolakes.wd1.myworkdayjobs.com/wday/cxs/landolakes/LandOLakes/jobs: 429 Client Error: Too Many Requests for url: https://landolakes.wd1.myworkdayjobs.com/wday/cxs/landolakes/LandOLakes/jobs"
+    },
+    {
       "key": "msd",
       "rank": 68,
       "company": "MSD",
       "fortune_500": true,
       "checked_at": "2026-12-16T12:32:47Z",
+      "status": "no-career-source",
+      "issue_type": "No careers source found",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": null
+    },
+    {
+      "key": "oneok",
+      "rank": 138,
+      "company": "Oneok",
+      "fortune_500": true,
+      "checked_at": "2026-12-16T21:50:59Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://oneok.wd1.myworkdayjobs.com/wday/cxs/oneok/ONEOK/jobs: 429 Client Error: Too Many Requests for url: https://oneok.wd1.myworkdayjobs.com/wday/cxs/oneok/ONEOK/jobs"
+    },
+    {
+      "key": "prudential-financial",
+      "rank": 78,
+      "company": "Prudential Financial",
+      "fortune_500": true,
+      "checked_at": "2026-12-16T21:50:59Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://pru.wd5.myworkdayjobs.com/wday/cxs/pru/Careers/jobs: 429 Client Error: Too Many Requests for url: https://pru.wd5.myworkdayjobs.com/wday/cxs/pru/Careers/jobs"
+    },
+    {
+      "key": "pultegroup",
+      "rank": 256,
+      "company": "PulteGroup",
+      "fortune_500": true,
+      "checked_at": "2026-12-16T21:50:59Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": "https://pultegroup.wd1.myworkdayjobs.com/PGI",
+      "error": "Failed request: https://pultegroup.wd1.myworkdayjobs.com/wday/cxs/pultegroup/PGI/jobs: 429 Client Error: Too Many Requests for url: https://pultegroup.wd1.myworkdayjobs.com/wday/cxs/pultegroup/PGI/jobs"
+    },
+    {
+      "key": "roper-technologies",
+      "rank": 487,
+      "company": "Roper Technologies",
+      "fortune_500": true,
+      "checked_at": "2026-12-16T21:50:59Z",
       "status": "no-career-source",
       "issue_type": "No careers source found",
       "eligible_jobs": 0,
@@ -138,7 +242,7 @@
       "rank": 35,
       "company": "Somnigroup International",
       "fortune_500": true,
-      "checked_at": "2026-12-16T12:32:47Z",
+      "checked_at": "2026-12-16T21:50:59Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
@@ -186,164 +290,10 @@
       "error": "Failed request: https://godirect.wd5.myworkdayjobs.com/wday/cxs/godirect/voya_jobs/jobs: 429 Client Error: Too Many Requests for url: https://godirect.wd5.myworkdayjobs.com/wday/cxs/godirect/voya_jobs/jobs"
     }
   ],
-  "companies_with_eligible_jobs": 5,
+  "companies_with_eligible_jobs": 2,
   "estimated_full_cycle_hours": 10.2,
-  "opportunity_count": 17,
+  "opportunity_count": 9,
   "opportunities": [
-    {
-      "id": "capital-one-financial-a7af7a7120d1",
-      "source_key": "capital-one-financial",
-      "fortune_rank": 63,
-      "fortune_500": true,
-      "company": "Capital One Financial",
-      "title": "Sr. Associate- Students and Grads Analyst Program - Talent Development",
-      "location": "McLean, VA",
-      "region": "United States",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Excel",
-        "Strategy"
-      ],
-      "summary": "Associate- Students and Grads Analyst Program - Talent Development The Students & Grads team builds Capital One’s pipeline of top junior talent by delivering a program that communicates our innovation and impact while developing outstanding associates at the start of their…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-12-12",
-      "deadline": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Sr-Associate--Students-and-Grads-Analyst-Program---Talent-Development_R1007531",
-      "external_id": "R1007531",
-      "verified_at": "2026-12-15T05:17:00Z",
-      "match_score": 85
-    },
-    {
-      "id": "capital-one-financial-a172bacaf306",
-      "source_key": "capital-one-financial",
-      "fortune_rank": 63,
-      "fortune_500": true,
-      "company": "Capital One Financial",
-      "title": "Intern, Data Scientist - Summer 2027",
-      "location": "Toronto, ON",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Python",
-        "SQL",
-        "AI / ML",
-        "Credit",
-        "Risk"
-      ],
-      "summary": "161 Bay Street (93021), Canada, Toronto,Toronto, Ontario, Intern, Data Scientist - Summer 2027 MUST INCLUDE YOUR RESUME AND UNOFFICIAL TRANSCRIPT IN ONE PDF DOCUMENT IN THE ATTACHMENT SECTION WHEN YOU CREATE YOUR PROFILE TO APPLY. About Capital One Canada For 30 years, we’ve…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-12-11",
-      "deadline": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1",
-      "external_id": "R1002165",
-      "verified_at": "2026-12-15T05:17:04Z",
-      "match_score": 85
-    },
-    {
-      "id": "capital-one-financial-918c38e7b74c",
-      "source_key": "capital-one-financial",
-      "fortune_rank": 63,
-      "fortune_500": true,
-      "company": "Capital One Financial",
-      "title": "Intern, Data Analytics Engineering - Summer 2027",
-      "location": "Toronto, ON",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Data analyst",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Python",
-        "SQL",
-        "AI / ML"
-      ],
-      "summary": "161 Bay Street (93021), Canada, Toronto,Toronto, Ontario, Intern, Data Analytics Engineering - Summer 2027 MUST INCLUDE YOUR RESUME AND UNOFFICIAL TRANSCRIPT IN ONE PDF DOCUMENT IN THE ATTACHMENT SECTION WHEN YOU CREATE YOUR PROFILE TO APPLY",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-12-11",
-      "deadline": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Analytics-Engineering---Summer-2027_R1006563-1",
-      "external_id": "R1006563",
-      "verified_at": "2026-12-15T05:17:04Z",
-      "match_score": 85
-    },
-    {
-      "id": "capital-one-financial-b86a71714d4c",
-      "source_key": "capital-one-financial",
-      "fortune_rank": 63,
-      "fortune_500": true,
-      "company": "Capital One Financial",
-      "title": "Intern, Financial Analyst - Summer 2027 (4 Month)",
-      "location": "Toronto, ON",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Accounting / financial analyst",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Python",
-        "AI / ML",
-        "Product",
-        "Strategy",
-        "Finance"
-      ],
-      "summary": "161 Bay Street (93021), Canada, Toronto,Toronto, Ontario, Intern, Financial Analyst - Summer 2027 (4 Month) MUST INCLUDE YOUR RESUME AND UNOFFICIAL TRANSCRIPT IN ONE PDF DOCUMENT IN THE ATTACHMENT SECTION WHEN YOU CREATE YOUR PROFILE TO APPLY",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
-      "freshman_friendly": false,
-      "posted_date": "2026-12-04",
-      "deadline": null,
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Financial-Analyst---Summer-2027--4-Month-_R1006509",
-      "external_id": "R1006509",
-      "verified_at": "2026-12-15T05:17:12Z",
-      "match_score": 85
-    },
-    {
-      "id": "valero-energy-ac21abc6c4fd",
-      "source_key": "valero-energy",
-      "fortune_rank": 40,
-      "fortune_500": true,
-      "company": "Valero Energy",
-      "title": "Intern Programs",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Risk management",
-        "Business analyst",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "SQL",
-        "Excel",
-        "Product",
-        "Operations",
-        "Finance"
-      ],
-      "summary": "Intern Programs Internships at Valero Fueling Valero’s Talent Pipeline Join the Legacy. Turn what you’re learning in the classroom into meaningful, real-world experience at Valero. Contribute to important projects, learn from industry professionals and build skills that can…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.valero.com/careers/university-recruiting/intern-programs",
-      "external_id": null,
-      "verified_at": "2026-12-15T05:15:27Z",
-      "match_score": 85
-    },
     {
       "id": "mondelez-international-2ce83e181602",
       "source_key": "mondelez-international",
@@ -370,7 +320,7 @@
       "deadline": null,
       "url": "https://www.mondelezinternational.com/news/careers-meet-olya-zinovieva/",
       "external_id": null,
-      "verified_at": "2026-12-16T12:28:47Z",
+      "verified_at": "2026-12-16T21:46:58Z",
       "match_score": 85
     },
     {
@@ -599,99 +549,6 @@
       "url": "https://www.leidos.com/insights/leidos-airborne-solutions-welcomes-its-very-first-apprentice-aircraft-maintenance",
       "external_id": null,
       "verified_at": "2026-12-16T12:29:22Z",
-      "match_score": 85
-    },
-    {
-      "id": "global-partners-124a0568c99a",
-      "source_key": "global-partners",
-      "fortune_rank": 234,
-      "fortune_500": true,
-      "company": "Global Partners",
-      "title": "Category Management Intern",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Excel"
-      ],
-      "summary": "Category Management Intern Manual Application Chat to Apply The Category Management Internship is a great opportunity to gain hands-on merchandising experience while working side by side with professionals from all levels in our Newton, MA office",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://careers.globalp.com/category-management-intern/job/P1-7946560-0",
-      "external_id": null,
-      "verified_at": "2026-12-15T05:16:03Z",
-      "match_score": 85
-    },
-    {
-      "id": "capital-one-financial-42c9917ee8c3",
-      "source_key": "capital-one-financial",
-      "fortune_rank": 63,
-      "fortune_500": true,
-      "company": "Capital One Financial",
-      "title": "Internship Programs",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Commercial banking",
-        "Business analyst",
-        "Risk management"
-      ],
-      "tags": [
-        "AI / ML",
-        "Product",
-        "Strategy",
-        "Operations",
-        "Finance"
-      ],
-      "summary": "You’re located near You’re interested in Find Jobs Internship Programs This is the start of something great. Marlina External Affairs Manager How will you shape the future? In our 10-week internship programs, you’re paid to dig into challenging projects with real business impact",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.capitalonecareers.com/internship-programs",
-      "external_id": null,
-      "verified_at": "2026-12-15T05:17:56Z",
-      "match_score": 85
-    },
-    {
-      "id": "capital-one-financial-5cb1bacbbd24",
-      "source_key": "capital-one-financial",
-      "fortune_rank": 63,
-      "fortune_500": true,
-      "company": "Capital One Financial",
-      "title": "Early Internship Program",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Commercial banking",
-        "Risk management",
-        "Business analyst"
-      ],
-      "tags": [
-        "SQL",
-        "AI / ML",
-        "Product",
-        "Strategy",
-        "Operations"
-      ],
-      "summary": "You’re located near You’re interested in Find Jobs Early Internship Program Give your career a head start. Facebook LinkedIn Instagram YouTube Glassdoor Kickstart your career with the Early Internship Program Capital One’s Early Internship Program gives current college students…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
-      "freshman_friendly": true,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.capitalonecareers.com/early-internships-program",
-      "external_id": null,
-      "verified_at": "2026-12-15T05:17:56Z",
       "match_score": 85
     }
   ]
