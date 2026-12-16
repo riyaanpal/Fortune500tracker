@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:20:34Z",
+  "updated_at": "2026-12-16T12:32:48Z",
   "eligibility_policy": "2029 explicitly allowed, an allowed range reaches 2029, 'or later' includes 2029, or no graduation year is listed; graduate-level Master's/MBA/PhD/doctoral internships are excluded",
   "degree_policy": "Undergraduate-friendly internships only. Excludes postings specifically branded for Master's, MBA, PhD, doctoral, graduate, or postdoctoral candidates.",
   "expanded_role_policy": "Also searches banking, credit, treasury, corporate finance, FP&A, accounting, financial analyst, and risk-management internships.",
@@ -11,11 +11,24 @@
   "directory_warnings": [
     "Fortune contains tied ranks 160, 350; duplicate rank numbers are preserved as separate companies"
   ],
-  "directory_refreshed_at": "2026-12-16T01:16:29Z",
+  "directory_refreshed_at": "2026-12-16T12:28:42Z",
   "companies_scanned_this_run": 50,
   "companies_scanned_last_24h": 92,
-  "companies_failed_last_24h": 17,
+  "companies_failed_last_24h": 13,
   "failed_or_blocked_companies_last_24h": [
+    {
+      "key": "allstate",
+      "rank": 64,
+      "company": "Allstate",
+      "fortune_500": true,
+      "checked_at": "2026-12-16T12:32:47Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://allstate.wd5.myworkdayjobs.com/wday/cxs/allstate/allstate_careers/jobs: 429 Client Error: Too Many Requests for url: https://allstate.wd5.myworkdayjobs.com/wday/cxs/allstate/allstate_careers/jobs"
+    },
     {
       "key": "auto-owners-insurance",
       "rank": 241,
@@ -30,69 +43,30 @@
       "error": "Failed request: https://aoins.wd5.myworkdayjobs.com/wday/cxs/aoins/AutoOwners/jobs: 429 Client Error: Too Many Requests for url: https://aoins.wd5.myworkdayjobs.com/wday/cxs/aoins/AutoOwners/jobs"
     },
     {
-      "key": "boeing",
-      "rank": 47,
-      "company": "Boeing",
+      "key": "dick-s-sporting-goods",
+      "rank": 258,
+      "company": "Dick's Sporting Goods",
       "fortune_500": true,
-      "checked_at": "2026-12-15T05:19:28Z",
+      "checked_at": "2026-12-16T12:32:47Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": null,
-      "error": "Failed request: https://boeing.wd1.myworkdayjobs.com/wday/cxs/boeing/EXTERNAL_CAREERS/jobs: 429 Client Error: Too Many Requests for url: https://boeing.wd1.myworkdayjobs.com/wday/cxs/boeing/EXTERNAL_CAREERS/jobs"
+      "error": "Failed request: https://dickssportinggoods.wd1.myworkdayjobs.com/wday/cxs/dickssportinggoods/DSG/jobs: 429 Client Error: Too Many Requests for url: https://dickssportinggoods.wd1.myworkdayjobs.com/wday/cxs/dickssportinggoods/DSG/jobs"
     },
     {
-      "key": "comfort-systems-usa",
-      "rank": 440,
-      "company": "Comfort Systems USA",
+      "key": "guardian-life-ins-co-of-america",
+      "rank": 232,
+      "company": "Guardian Life Ins. Co. of America",
       "fortune_500": true,
-      "checked_at": "2026-12-15T05:19:28Z",
+      "checked_at": "2026-12-16T12:32:47Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
-      "careers_url": "https://comfortsystemsusa.com/careers/",
-      "error": "Failed request: https://comfortsystemsusa.wd1.myworkdayjobs.com/wday/cxs/comfortsystemsusa/Corpcareers/jobs: 429 Client Error: Too Many Requests for url: https://comfortsystemsusa.wd1.myworkdayjobs.com/wday/cxs/comfortsystemsusa/Corpcareers/jobs"
-    },
-    {
-      "key": "corebridge-financial",
-      "rank": 236,
-      "company": "Corebridge Financial",
-      "fortune_500": true,
-      "checked_at": "2026-12-15T05:19:28Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://corebridgefinancial.wd1.myworkdayjobs.com/wday/cxs/corebridgefinancial/CorebridgeFinancial/jobs: 429 Client Error: Too Many Requests for url: https://corebridgefinancial.wd1.myworkdayjobs.com/wday/cxs/corebridgefinancial/CorebridgeFinancial/jobs"
-    },
-    {
-      "key": "equinix",
-      "rank": 436,
-      "company": "Equinix",
-      "fortune_500": true,
-      "checked_at": "2026-12-15T05:19:28Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://equinix.wd1.myworkdayjobs.com/wday/cxs/equinix/External/jobs: 429 Client Error: Too Many Requests for url: https://equinix.wd1.myworkdayjobs.com/wday/cxs/equinix/External/jobs"
-    },
-    {
-      "key": "fidelity-national-information-fis",
-      "rank": 406,
-      "company": "Fidelity National Information (FIS)",
-      "fortune_500": true,
-      "checked_at": "2026-12-15T05:19:28Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": "https://careers.fisglobal.com/us/en/search-results",
-      "error": "Failed request: https://fis.wd5.myworkdayjobs.com/wday/cxs/fis/SearchJobs/jobs: 429 Client Error: Too Many Requests for url: https://fis.wd5.myworkdayjobs.com/wday/cxs/fis/SearchJobs/jobs"
+      "careers_url": "https://guardianlife.wd5.myworkdayjobs.com/Guardian-Life-Careers",
+      "error": "Failed request: https://guardianlife.wd5.myworkdayjobs.com/wday/cxs/guardianlife/Guardian-Life-Careers/jobs: 429 Client Error: Too Many Requests for url: https://guardianlife.wd5.myworkdayjobs.com/wday/cxs/guardianlife/Guardian-Life-Careers/jobs"
     },
     {
       "key": "ingram-micro-holding",
@@ -108,11 +82,24 @@
       "error": "Failed request: https://ingrammicro.wd5.myworkdayjobs.com/wday/cxs/ingrammicro/IngramMicro/jobs: 429 Client Error: Too Many Requests for url: https://ingrammicro.wd5.myworkdayjobs.com/wday/cxs/ingrammicro/IngramMicro/jobs"
     },
     {
+      "key": "international-business-machines",
+      "rank": 66,
+      "company": "International Business Machines",
+      "fortune_500": true,
+      "checked_at": "2026-12-16T12:32:47Z",
+      "status": "no-career-source",
+      "issue_type": "No careers source found",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": null
+    },
+    {
       "key": "smucker",
       "rank": 456,
       "company": "J.M. Smucker",
       "fortune_500": true,
-      "checked_at": "2026-12-16T01:20:34Z",
+      "checked_at": "2026-12-16T12:32:47Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
@@ -121,56 +108,17 @@
       "error": "Failed request: https://smucker.wd5.myworkdayjobs.com/wday/cxs/smucker/US_External_Careers/jobs: 429 Client Error: Too Many Requests for url: https://smucker.wd5.myworkdayjobs.com/wday/cxs/smucker/US_External_Careers/jobs"
     },
     {
-      "key": "loews",
-      "rank": 237,
-      "company": "Loews",
+      "key": "msd",
+      "rank": 68,
+      "company": "MSD",
       "fortune_500": true,
-      "checked_at": "2026-12-15T05:19:28Z",
-      "status": "error",
-      "issue_type": "Rate limited",
+      "checked_at": "2026-12-16T12:32:47Z",
+      "status": "no-career-source",
+      "issue_type": "No careers source found",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": null,
-      "error": "Failed request: https://loewscorp.wd1.myworkdayjobs.com/wday/cxs/loewscorp/loewscorp/jobs: 429 Client Error: Too Many Requests for url: https://loewscorp.wd1.myworkdayjobs.com/wday/cxs/loewscorp/loewscorp/jobs"
-    },
-    {
-      "key": "ovintiv",
-      "rank": 447,
-      "company": "Ovintiv",
-      "fortune_500": true,
-      "checked_at": "2026-12-15T05:19:28Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://ovintiv.wd3.myworkdayjobs.com/wday/cxs/ovintiv/ovintivcareers/jobs: 429 Client Error: Too Many Requests for url: https://ovintiv.wd3.myworkdayjobs.com/wday/cxs/ovintiv/ovintivcareers/jobs"
-    },
-    {
-      "key": "palo-alto-networks",
-      "rank": 437,
-      "company": "Palo Alto Networks",
-      "fortune_500": true,
-      "checked_at": "2026-12-15T05:19:28Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/panwexternalcareers/jobs: 429 Client Error: Too Many Requests for url: https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/panwexternalcareers/jobs"
-    },
-    {
-      "key": "prologis",
-      "rank": 451,
-      "company": "Prologis",
-      "fortune_500": true,
-      "checked_at": "2026-12-15T05:19:28Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://prologis.wd5.myworkdayjobs.com/wday/cxs/prologis/Prologis_External_Careers/jobs: 429 Client Error: Too Many Requests for url: https://prologis.wd5.myworkdayjobs.com/wday/cxs/prologis/Prologis_External_Careers/jobs"
+      "error": null
     },
     {
       "key": "solventum",
@@ -190,7 +138,7 @@
       "rank": 35,
       "company": "Somnigroup International",
       "fortune_500": true,
-      "checked_at": "2026-12-16T01:20:34Z",
+      "checked_at": "2026-12-16T12:32:47Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
@@ -199,17 +147,30 @@
       "error": "Failed request: https://mattressfirm.wd1.myworkdayjobs.com/wday/cxs/mattressfirm/MattressFirmCareers/jobs: 429 Client Error: Too Many Requests for url: https://mattressfirm.wd1.myworkdayjobs.com/wday/cxs/mattressfirm/MattressFirmCareers/jobs"
     },
     {
-      "key": "target",
-      "rank": 42,
-      "company": "Target",
+      "key": "taylor-morrison-home",
+      "rank": 483,
+      "company": "Taylor Morrison Home",
       "fortune_500": true,
-      "checked_at": "2026-12-15T05:19:28Z",
+      "checked_at": "2026-12-16T12:32:47Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": null,
-      "error": "Failed request: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+      "error": "Failed request: https://taylormorrison.wd1.myworkdayjobs.com/wday/cxs/taylormorrison/TaylorMorrisonCareers/jobs: 429 Client Error: Too Many Requests for url: https://taylormorrison.wd1.myworkdayjobs.com/wday/cxs/taylormorrison/TaylorMorrisonCareers/jobs"
+    },
+    {
+      "key": "vistra",
+      "rank": 251,
+      "company": "Vistra",
+      "fortune_500": true,
+      "checked_at": "2026-12-16T12:32:47Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://vst.wd5.myworkdayjobs.com/wday/cxs/vst/vistra_careers/jobs: 429 Client Error: Too Many Requests for url: https://vst.wd5.myworkdayjobs.com/wday/cxs/vst/vistra_careers/jobs"
     },
     {
       "key": "voya-financial",
@@ -223,24 +184,11 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://godirect.wd5.myworkdayjobs.com/wday/cxs/godirect/voya_jobs/jobs: 429 Client Error: Too Many Requests for url: https://godirect.wd5.myworkdayjobs.com/wday/cxs/godirect/voya_jobs/jobs"
-    },
-    {
-      "key": "xylem",
-      "rank": 443,
-      "company": "Xylem",
-      "fortune_500": true,
-      "checked_at": "2026-12-15T05:19:28Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://xylem.wd5.myworkdayjobs.com/wday/cxs/xylem/xylem-careers/jobs: 429 Client Error: Too Many Requests for url: https://xylem.wd5.myworkdayjobs.com/wday/cxs/xylem/xylem-careers/jobs"
     }
   ],
-  "companies_with_eligible_jobs": 4,
+  "companies_with_eligible_jobs": 5,
   "estimated_full_cycle_hours": 10.2,
-  "opportunity_count": 9,
+  "opportunity_count": 17,
   "opportunities": [
     {
       "id": "capital-one-financial-a7af7a7120d1",
@@ -422,7 +370,235 @@
       "deadline": null,
       "url": "https://www.mondelezinternational.com/news/careers-meet-olya-zinovieva/",
       "external_id": null,
-      "verified_at": "2026-12-16T01:16:33Z",
+      "verified_at": "2026-12-16T12:28:47Z",
+      "match_score": 85
+    },
+    {
+      "id": "leidos-holdings-3e1ae447e98b",
+      "source_key": "leidos-holdings",
+      "fortune_rank": 260,
+      "fortune_500": true,
+      "company": "Leidos Holdings",
+      "title": "Running code and running track: This intern is also one of the country's top collegiate athletes",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [
+        "AI / ML",
+        "Product",
+        "Credit"
+      ],
+      "summary": "He puts mile after mile on his well-loved shoes, totaling nearly 80 miles every week. Derek Johnson is training for his fourth year as a Division I track and field athlete at the University of Virginia (UVA). This summer—before his final year of college—Johnson joined Leidos as…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://www.leidos.com/insights/running-code-and-running-track-intern-also-one-countrys-top-collegiate-athletes",
+      "external_id": null,
+      "verified_at": "2026-12-16T12:29:23Z",
+      "match_score": 85
+    },
+    {
+      "id": "leidos-holdings-ca8ef20e5f20",
+      "source_key": "leidos-holdings",
+      "fortune_rank": 260,
+      "fortune_500": true,
+      "company": "Leidos Holdings",
+      "title": "Meet a Leidos Summer Intern: Nathan",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [
+        "AI / ML",
+        "Product"
+      ],
+      "summary": "Our interns brought fresh insights and innovative solutions, helping current employees and the clients we support. Great internships can also be the start of a lifelong professional journey. At Leidos, over 60% of interns are hired as full-time employees",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://www.leidos.com/insights/meet-leidos-summer-intern-nathan",
+      "external_id": null,
+      "verified_at": "2026-12-16T12:29:21Z",
+      "match_score": 85
+    },
+    {
+      "id": "leidos-holdings-de93943231ea",
+      "source_key": "leidos-holdings",
+      "fortune_rank": 260,
+      "fortune_500": true,
+      "company": "Leidos Holdings",
+      "title": "Meet a Leidos Summer Intern: Madeline",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [
+        "AI / ML",
+        "Product"
+      ],
+      "summary": "Last summer she was an instructor at Code Ninjas, teaching children how to computer program in languages such as JavaScript, HTML, and CSS. This summer she brings her experience as an instructor, as well as her knowledge and passion gained from being a member of Duke…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": true,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://www.leidos.com/insights/meet-leidos-summer-intern-madeline",
+      "external_id": null,
+      "verified_at": "2026-12-16T12:29:22Z",
+      "match_score": 85
+    },
+    {
+      "id": "leidos-holdings-b7ff642e2e35",
+      "source_key": "leidos-holdings",
+      "fortune_rank": 260,
+      "fortune_500": true,
+      "company": "Leidos Holdings",
+      "title": "Meet a Leidos Summer Intern: Liam",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [
+        "AI / ML",
+        "Product"
+      ],
+      "summary": "Throughout the year, almost 900 interns will be given a taste of the workplace experience and a chance to explore different career opportunities . They will put their educational skills to use while also providing valuable support to our current employees and sharing fresh…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://www.leidos.com/insights/meet-leidos-summer-intern-liam",
+      "external_id": null,
+      "verified_at": "2026-12-16T12:29:22Z",
+      "match_score": 85
+    },
+    {
+      "id": "leidos-holdings-9871403d3e1f",
+      "source_key": "leidos-holdings",
+      "fortune_rank": 260,
+      "fortune_500": true,
+      "company": "Leidos Holdings",
+      "title": "Meet a Leidos Summer Intern: Julia",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [
+        "AI / ML",
+        "Product"
+      ],
+      "summary": "\"Julia really jumped right in and became an integral part of the team,\" said Catherine Anderson, a Leidos Communications Director. \"She's enthusiastic and a true team player and I can't imagine Leidos life without her. We really don't think of her as an intern, rather a key…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://www.leidos.com/insights/meet-leidos-summer-intern-julia",
+      "external_id": null,
+      "verified_at": "2026-12-16T12:29:22Z",
+      "match_score": 85
+    },
+    {
+      "id": "leidos-holdings-147d45b3b99c",
+      "source_key": "leidos-holdings",
+      "fortune_rank": 260,
+      "fortune_500": true,
+      "company": "Leidos Holdings",
+      "title": "Meet a Leidos Summer Intern: Grant",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Wealth management",
+        "Asset-based lending"
+      ],
+      "tags": [
+        "AI / ML",
+        "Product",
+        "Operations"
+      ],
+      "summary": "“Grant has been a great help to the team, providing support as we document and automate processes,” said Andrea Quinn, a Leidos IT Asset Manager. “He’s been a great team player, jumping in to help with everything from reducing a backlog of operational attestation tickets, to…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://www.leidos.com/insights/meet-leidos-summer-intern-grant",
+      "external_id": null,
+      "verified_at": "2026-12-16T12:29:22Z",
+      "match_score": 85
+    },
+    {
+      "id": "leidos-holdings-a77905aa5edd",
+      "source_key": "leidos-holdings",
+      "fortune_rank": 260,
+      "fortune_500": true,
+      "company": "Leidos Holdings",
+      "title": "Meet a Leidos Summer Intern Turned Employee: Clare Clever",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [
+        "AI / ML",
+        "Product"
+      ],
+      "summary": "Today, he is an essential member of the team and a reminder of how dedication and a desire to learn can lead to a thriving career. \"The most positive surprise during my transition from intern to full-time employee was the immediate trust and increased responsibility I was…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://www.leidos.com/insights/meet-leidos-summer-intern-turned-employee-clare-clever",
+      "external_id": null,
+      "verified_at": "2026-12-16T12:29:21Z",
+      "match_score": 85
+    },
+    {
+      "id": "leidos-holdings-9ff8cb98fb79",
+      "source_key": "leidos-holdings",
+      "fortune_rank": 260,
+      "fortune_500": true,
+      "company": "Leidos Holdings",
+      "title": "Leidos Airborne Solutions welcomes its very first Apprentice Aircraft Maintenance Engineers",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [
+        "AI / ML",
+        "Product",
+        "Operations"
+      ],
+      "summary": "The two apprentices will be located at Leidos’ Cairns base for the duration of their four-year apprenticeship, at the end of which one should emerge with a Certificate IV in Aeroskills (Avionics) and the other with a Certificate IV in Aeroskills (Mechanical), with both…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://www.leidos.com/insights/leidos-airborne-solutions-welcomes-its-very-first-apprentice-aircraft-maintenance",
+      "external_id": null,
+      "verified_at": "2026-12-16T12:29:22Z",
       "match_score": 85
     },
     {
