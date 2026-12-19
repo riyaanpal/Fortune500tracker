@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:20:47Z",
+  "updated_at": "2026-12-19T18:33:27Z",
   "eligibility_policy": "2029 explicitly allowed, an allowed range reaches 2029, 'or later' includes 2029, or no graduation year is listed; graduate-level Master's/MBA/PhD/doctoral internships are excluded",
   "degree_policy": "Undergraduate-friendly internships only. Excludes postings specifically branded for Master's, MBA, PhD, doctoral, graduate, or postdoctoral candidates.",
   "expanded_role_policy": "Also searches banking, credit, treasury, corporate finance, FP&A, accounting, financial analyst, and risk-management internships.",
@@ -11,11 +11,24 @@
   "directory_warnings": [
     "Fortune contains tied ranks 160, 350; duplicate rank numbers are preserved as separate companies"
   ],
-  "directory_refreshed_at": "2026-12-19T14:15:25Z",
+  "directory_refreshed_at": "2026-12-19T18:29:20Z",
   "companies_scanned_this_run": 50,
-  "companies_scanned_last_24h": 218,
-  "companies_failed_last_24h": 40,
+  "companies_scanned_last_24h": 260,
+  "companies_failed_last_24h": 45,
   "failed_or_blocked_companies_last_24h": [
+    {
+      "key": "aig",
+      "rank": 172,
+      "company": "AIG",
+      "fortune_500": true,
+      "checked_at": "2026-12-19T18:33:27Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": "https://aig.wd1.myworkdayjobs.com/early_careers",
+      "error": "Failed request: https://aig.wd1.myworkdayjobs.com/wday/cxs/aig/early_careers/jobs: 429 Client Error: Too Many Requests for url: https://aig.wd1.myworkdayjobs.com/wday/cxs/aig/early_careers/jobs"
+    },
     {
       "key": "allstate",
       "rank": 64,
@@ -80,6 +93,19 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://boeing.wd1.myworkdayjobs.com/wday/cxs/boeing/EXTERNAL_CAREERS/jobs: 429 Client Error: Too Many Requests for url: https://boeing.wd1.myworkdayjobs.com/wday/cxs/boeing/EXTERNAL_CAREERS/jobs"
+    },
+    {
+      "key": "c-h-robinson-worldwide",
+      "rank": 277,
+      "company": "C.H. Robinson Worldwide",
+      "fortune_500": true,
+      "checked_at": "2026-12-19T18:33:27Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://chrobinson.wd5.myworkdayjobs.com/wday/cxs/chrobinson/CHRobinson/jobs: 429 Client Error: Too Many Requests for url: https://chrobinson.wd5.myworkdayjobs.com/wday/cxs/chrobinson/CHRobinson/jobs"
     },
     {
       "key": "comfort-systems-usa",
@@ -173,6 +199,19 @@
       "error": "Failed request: https://equinix.wd1.myworkdayjobs.com/wday/cxs/equinix/External/jobs: 429 Client Error: Too Many Requests for url: https://equinix.wd1.myworkdayjobs.com/wday/cxs/equinix/External/jobs"
     },
     {
+      "key": "ferguson-enterprises",
+      "rank": 147,
+      "company": "Ferguson Enterprises",
+      "fortune_500": true,
+      "checked_at": "2026-12-19T18:33:27Z",
+      "status": "no-career-source",
+      "issue_type": "No careers source found",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": null
+    },
+    {
       "key": "fidelity-national-information-fis",
       "rank": 406,
       "company": "Fidelity National Information (FIS)",
@@ -255,7 +294,7 @@
       "rank": 456,
       "company": "J.M. Smucker",
       "fortune_500": true,
-      "checked_at": "2026-12-19T14:20:47Z",
+      "checked_at": "2026-12-19T18:33:27Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
@@ -437,7 +476,7 @@
       "rank": 35,
       "company": "Somnigroup International",
       "fortune_500": true,
-      "checked_at": "2026-12-19T14:20:47Z",
+      "checked_at": "2026-12-19T18:33:27Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
@@ -470,6 +509,32 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://taylormorrison.wd1.myworkdayjobs.com/wday/cxs/taylormorrison/TaylorMorrisonCareers/jobs: 429 Client Error: Too Many Requests for url: https://taylormorrison.wd1.myworkdayjobs.com/wday/cxs/taylormorrison/TaylorMorrisonCareers/jobs"
+    },
+    {
+      "key": "tyson-foods",
+      "rank": 87,
+      "company": "Tyson Foods",
+      "fortune_500": true,
+      "checked_at": "2026-12-19T18:33:27Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN/jobs: 429 Client Error: Too Many Requests for url: https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN/jobs"
+    },
+    {
+      "key": "united-services-automobile-assn",
+      "rank": 93,
+      "company": "United Services Automobile Assn.",
+      "fortune_500": true,
+      "checked_at": "2026-12-19T18:33:27Z",
+      "status": "no-career-source",
+      "issue_type": "No careers source found",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": null
     },
     {
       "key": "vf",
@@ -537,9 +602,9 @@
       "error": "Failed request: https://zoetis.wd5.myworkdayjobs.com/wday/cxs/zoetis/zoetis/jobs: 429 Client Error: Too Many Requests for url: https://zoetis.wd5.myworkdayjobs.com/wday/cxs/zoetis/zoetis/jobs"
     }
   ],
-  "companies_with_eligible_jobs": 14,
+  "companies_with_eligible_jobs": 13,
   "estimated_full_cycle_hours": 10.2,
-  "opportunity_count": 44,
+  "opportunity_count": 30,
   "opportunities": [
     {
       "id": "salesforce-a42debff868d",
@@ -904,7 +969,7 @@
       "deadline": null,
       "url": "https://www.mondelezinternational.com/news/careers-meet-olya-zinovieva/",
       "external_id": null,
-      "verified_at": "2026-12-19T14:15:31Z",
+      "verified_at": "2026-12-19T18:29:27Z",
       "match_score": 85
     },
     {
@@ -1167,393 +1232,6 @@
       "match_score": 85
     },
     {
-      "id": "hormel-foods-6979850c34dd",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Supply Chain Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Operations analyst",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "Preferred major(s): Supply Chain Management Preferred GPA: Minimum 2.7 cumulative, preferred 3.0 cumulative Length of program: 3-month summer internship Need Something Else? More Internship Opportunities Questions View All FAQs Go Contact Us Go",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/supply-chain-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-18T00:41:36Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-ce3807904c98",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "R&D Product Development Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Product management",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product",
-        "Operations",
-        "Accounting"
-      ],
-      "summary": "Preferred major(s): Food Science or another related field Preferred GPA: Minimum 3.0 cumulative Length of program: 3-month summer internship Need Something Else? More Internship Opportunities Questions View All FAQs Go Contact Us Go",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/rd-product-development-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-18T00:41:36Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-def3a6809eb0",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "R&D Packaging Engineering Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "Preferred major(s): Packaging Engineering Preferred GPA: Minimum 3.0 cumulative Length of program: 3-month summer internship or 6-month co-op Need Something Else? More Internship Opportunities Questions View All FAQs Go Contact Us Go",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/rd-packaging-engineering-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-18T00:41:36Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-fcc911fdbecc",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Production Management Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product",
-        "Operations"
-      ],
-      "summary": "< Ask & Answer Internship Opportunities Explore This Section Behind the Label Company & General Charitable Giving & Donations Coupons, Samples & Recipes Food Prep, Safety & Storage Product Availability Social Responsibility Internship Opportunities Production Management…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/production-management-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-18T00:41:32Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-45f0af090889",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Marketing Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "< Ask & Answer Internship Opportunities Explore This Section Behind the Label Company & General Charitable Giving & Donations Coupons, Samples & Recipes Food Prep, Safety & Storage Product Availability Social Responsibility Internship Opportunities Marketing Internship Tags…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/marketing-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-18T00:41:27Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-d3ffbfeee034",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Maintenance Engineering Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "Preferred major(s): Mechanical Engineering, Electrical Engineering, Civil Engineering, or a related engineering field Preferred GPA: Minimum 2.7 cumulative Length of program: 3-month summer internship or 6-month co-op Need Something Else?",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/maintenance-engineering-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-18T00:41:27Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-440dfc2ff788",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Live Production Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "< Ask & Answer Internship Opportunities Explore This Section Behind the Label Company & General Charitable Giving & Donations Coupons, Samples & Recipes Food Prep, Safety & Storage Product Availability Social Responsibility Internship Opportunities Live Production Internship…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/live-production-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-18T00:41:33Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-f4c280645704",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Internship Opportunities",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product",
-        "Strategy",
-        "Operations",
-        "Accounting"
-      ],
-      "summary": "< Working at Hormel Foods Internship Opportunities Apply Now Explore This Section Our Culture Employee Resource Groups Military Recruitment History with U.S. Military Our Hometown Working at Hormel Foods Internship Opportunities Our Locations World Headquarters – Austin, MN…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/careers/career-center/internship-opportunities/",
-      "external_id": null,
-      "verified_at": "2026-12-18T00:41:27Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-00c20d33c5c0",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Insights & Analytics Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Data analyst",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "Will gain exposure to and understanding of consumer and customer research components of category and brand thought leadership initiatives, analyzing various data/information sources to develop recommendations for brand growth opportunities",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/insights-analytics-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-18T00:41:37Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-48ff69caea2f",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Information Technology Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "IT analyst",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "Preferred major(s): Management of Information Systems (MIS) or related field Preferred GPA: Minimum 3.0 cumulative Length of program: 3-month summer internship Need Something Else? More Internship Opportunities Questions View All FAQs Go Contact Us Go",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/information-technology-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-18T00:41:37Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-62dcb4e134fc",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Industrial Engineering Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product",
-        "Operations"
-      ],
-      "summary": "Identify improvements to work methods by reviewing the methods and analyzing potential method/design changes. Analyze operations and create AutoCAD layouts. Evaluate downtimes and methods to increase efficiency. Evaluate, recommend and install new equipment and layouts",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/industrial-engineering-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-18T00:41:31Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-1ac843a64258",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Hormel Foods Recognized for Having One of the Nation’s Top Internship Programs",
-      "location": "Austin , Minn.",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [],
-      "summary": "< Press Releases Company Explore This Section Press Releases Awards & Recognition Brands Company Responsibility Events Performance Innovation News Awards & Recognition Brands Company Responsibility Events Performance Innovation Media Resources Hormel Foods Recognized for Having…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/newsroom/press-releases/hormel-foods-recognized-for-having-one-of-the-nations-top-internship-programs/",
-      "external_id": null,
-      "verified_at": "2026-12-18T00:41:27Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-788d5e3f503c",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Foodservice Sales Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "Preferred major(s): Marketing, Professional Selling, Agribusiness, Business Administration, Hospitality or Hotel/Restaurant Management or relevant degree program Preferred GPA: Minimum 3.0 cumulative Length of program: 3-month summer internship Need Something Else?",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/foodservice-sales-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-18T00:41:31Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-cd84bb756d5a",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Food Safety & Quality Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "This includes supporting management in the implementation of food safety and food quality processes and procedures. Preferred major(s): Food Science, Animal Science, Agricultural Business, Management, or related field Preferred GPA: Minimum 2.7 cumulative Length of program:…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/food-safety-quality-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-18T00:41:34Z",
-      "match_score": 85
-    },
-    {
       "id": "goldman-sachs-group-f3a13325d141",
       "source_key": "goldman-sachs-group",
       "fortune_rank": 36,
@@ -1610,33 +1288,62 @@
       "match_score": 85
     },
     {
-      "id": "ey-2576a38e6e91",
-      "source_key": "ey",
-      "fortune_rank": null,
-      "fortune_500": false,
-      "company": "EY",
-      "title": "Internship Transaction Diligence | EY-Parthenon | Stockholm & Gothenburg",
+      "id": "expand-energy-ff8e5e9f1c9b",
+      "source_key": "expand-energy",
+      "fortune_rank": 362,
+      "fortune_500": true,
+      "company": "Expand Energy",
+      "title": "Intern - Supply Chain",
+      "location": "Search by Location",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Operations analyst",
+        "Asset-based lending"
+      ],
+      "tags": [
+        "Operations",
+        "Risk"
+      ],
+      "summary": "We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept…",
+      "grad_status": "2029 eligible",
+      "grad_evidence": "alifications Previous industry experience, preferred Previous internship experience, preferred Must graduate on or after December 2027 Expand Energy takes necessary action…",
+      "freshman_friendly": true,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://jobs.expandenergy.com/job/Oklahoma-City-Intern-Supply-Chain-OK-73118/1430442400/",
+      "external_id": null,
+      "verified_at": "2026-12-19T18:30:32Z",
+      "match_score": 90
+    },
+    {
+      "id": "enterprise-products-partners-2c9f6af1610b",
+      "source_key": "enterprise-products-partners",
+      "fortune_rank": 89,
+      "fortune_500": true,
+      "company": "Enterprise Products Partners",
+      "title": "Internship Program",
       "location": "Location not listed",
       "region": "Global",
       "opportunity_type": "Internship",
       "categories": [
-        "Asset-based lending"
+        "Wealth management",
+        "Risk management"
       ],
       "tags": [
-        "AI / ML",
-        "Strategy",
-        "Finance",
+        "Operations",
+        "Risk",
         "Accounting"
       ],
-      "summary": "Show More Internship Transaction Diligence | EY-Parthenon | Stockholm & Gothenburg 1770578 SWE-Göteborg, SWE-Stockholm apply ________ At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take…",
+      "summary": "Hands-on internship work related to wealth management, risk management",
       "grad_status": "No graduation year listed",
       "grad_evidence": "The posting does not state a graduation-year requirement.",
       "freshman_friendly": false,
       "posted_date": null,
       "deadline": null,
-      "url": "https://eyglobal.yello.co/jobs/sOwqdYs4r0soL1wMOwZkvw?job_board_id=c1riT--B2O-KySgYWsZO1Q",
+      "url": "https://enterpriseproducts.com/careers/early-careers/",
       "external_id": null,
-      "verified_at": "2026-12-18T00:40:56Z",
+      "verified_at": "2026-12-19T18:29:38Z",
       "match_score": 85
     },
     {
@@ -1733,39 +1440,6 @@
       "url": "https://jobs.chsinc.com/category/internship-jobs/34006/8429904/1",
       "external_id": null,
       "verified_at": "2026-12-18T18:58:37Z",
-      "match_score": 85
-    },
-    {
-      "id": "boston-consulting-group-bcg-8e598938abbf",
-      "source_key": "bcg",
-      "fortune_rank": null,
-      "fortune_500": false,
-      "company": "Boston Consulting Group (BCG)",
-      "title": "Internship Opportunities",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Tech consulting",
-        "Risk management",
-        "Product management"
-      ],
-      "tags": [
-        "Product",
-        "Operations",
-        "Finance",
-        "Treasury",
-        "Risk"
-      ],
-      "summary": "Internship Opportunities As a consulting intern, you’ll collaborate with a diverse team to solve our clients’ problems, benefitting from our world-class learning and development programs. You can also build a solid foundation from which to apply for a full-time consulting role…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://careers.bcg.com/global/en/internship-opportunities",
-      "external_id": null,
-      "verified_at": "2026-12-18T00:42:01Z",
       "match_score": 85
     },
     {
