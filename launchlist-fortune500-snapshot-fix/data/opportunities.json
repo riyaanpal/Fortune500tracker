@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T22:54:42Z",
+  "updated_at": "2026-12-19T02:19:43Z",
   "eligibility_policy": "2029 explicitly allowed, an allowed range reaches 2029, 'or later' includes 2029, or no graduation year is listed; graduate-level Master's/MBA/PhD/doctoral internships are excluded",
   "degree_policy": "Undergraduate-friendly internships only. Excludes postings specifically branded for Master's, MBA, PhD, doctoral, graduate, or postdoctoral candidates.",
   "expanded_role_policy": "Also searches banking, credit, treasury, corporate finance, FP&A, accounting, financial analyst, and risk-management internships.",
@@ -11,10 +11,10 @@
   "directory_warnings": [
     "Fortune contains tied ranks 160, 350; duplicate rank numbers are preserved as separate companies"
   ],
-  "directory_refreshed_at": "2026-12-18T22:50:38Z",
+  "directory_refreshed_at": "2026-12-19T02:15:37Z",
   "companies_scanned_this_run": 50,
   "companies_scanned_last_24h": 218,
-  "companies_failed_last_24h": 42,
+  "companies_failed_last_24h": 39,
   "failed_or_blocked_companies_last_24h": [
     {
       "key": "accendra-health",
@@ -28,32 +28,6 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": null
-    },
-    {
-      "key": "alphabet",
-      "rank": 5,
-      "company": "Alphabet",
-      "fortune_500": true,
-      "checked_at": "2026-12-18T00:44:51Z",
-      "status": "no-career-source",
-      "issue_type": "No careers source found",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": null
-    },
-    {
-      "key": "american-electric-power",
-      "rank": 209,
-      "company": "American Electric Power",
-      "fortune_500": true,
-      "checked_at": "2026-12-18T00:44:51Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://aep.wd1.myworkdayjobs.com/wday/cxs/aep/AEPCareerSite/jobs: 429 Client Error: Too Many Requests for url: https://aep.wd1.myworkdayjobs.com/wday/cxs/aep/AEPCareerSite/jobs"
     },
     {
       "key": "amgen",
@@ -80,6 +54,19 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://andersonsinc.wd1.myworkdayjobs.com/wday/cxs/andersonsinc/TheAndersonsCareers/jobs: 429 Client Error: Too Many Requests for url: https://andersonsinc.wd1.myworkdayjobs.com/wday/cxs/andersonsinc/TheAndersonsCareers/jobs"
+    },
+    {
+      "key": "auto-owners-insurance",
+      "rank": 241,
+      "company": "Auto-Owners Insurance",
+      "fortune_500": true,
+      "checked_at": "2026-12-19T02:19:43Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://aoins.wd5.myworkdayjobs.com/wday/cxs/aoins/AutoOwners/jobs: 429 Client Error: Too Many Requests for url: https://aoins.wd5.myworkdayjobs.com/wday/cxs/aoins/AutoOwners/jobs"
     },
     {
       "key": "bank-of-america",
@@ -264,19 +251,6 @@
       "error": "Failed request: https://equinix.wd1.myworkdayjobs.com/wday/cxs/equinix/External/jobs: 429 Client Error: Too Many Requests for url: https://equinix.wd1.myworkdayjobs.com/wday/cxs/equinix/External/jobs"
     },
     {
-      "key": "fannie-mae",
-      "rank": 26,
-      "company": "Fannie Mae",
-      "fortune_500": true,
-      "checked_at": "2026-12-18T00:44:51Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://fanniemae.wd1.myworkdayjobs.com/wday/cxs/fanniemae/FannieMaeCareers/jobs: 429 Client Error: Too Many Requests for url: https://fanniemae.wd1.myworkdayjobs.com/wday/cxs/fanniemae/FannieMaeCareers/jobs"
-    },
-    {
       "key": "fidelity-national-information-fis",
       "rank": 406,
       "company": "Fidelity National Information (FIS)",
@@ -329,6 +303,19 @@
       "error": "Failed request: https://genmills.wd1.myworkdayjobs.com/wday/cxs/genmills/GMI_External_Careers/jobs: 429 Client Error: Too Many Requests for url: https://genmills.wd1.myworkdayjobs.com/wday/cxs/genmills/GMI_External_Careers/jobs"
     },
     {
+      "key": "guardian-life-ins-co-of-america",
+      "rank": 232,
+      "company": "Guardian Life Ins. Co. of America",
+      "fortune_500": true,
+      "checked_at": "2026-12-19T02:19:43Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": "https://guardianlife.wd5.myworkdayjobs.com/Guardian-Life-Careers",
+      "error": "Failed request: https://guardianlife.wd5.myworkdayjobs.com/wday/cxs/guardianlife/Guardian-Life-Careers/jobs: 429 Client Error: Too Many Requests for url: https://guardianlife.wd5.myworkdayjobs.com/wday/cxs/guardianlife/Guardian-Life-Careers/jobs"
+    },
+    {
       "key": "home-depot",
       "rank": 25,
       "company": "Home Depot",
@@ -355,43 +342,17 @@
       "error": "Failed request: https://ingrammicro.wd5.myworkdayjobs.com/wday/cxs/ingrammicro/IngramMicro/jobs: 429 Client Error: Too Many Requests for url: https://ingrammicro.wd5.myworkdayjobs.com/wday/cxs/ingrammicro/IngramMicro/jobs"
     },
     {
-      "key": "j-b-hunt-transport-services",
-      "rank": 371,
-      "company": "J.B. Hunt Transport Services",
-      "fortune_500": true,
-      "checked_at": "2026-12-18T00:44:51Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://jbhunt.wd501.myworkdayjobs.com/wday/cxs/jbhunt/Careers/jobs: 429 Client Error: Too Many Requests for url: https://jbhunt.wd501.myworkdayjobs.com/wday/cxs/jbhunt/Careers/jobs"
-    },
-    {
       "key": "smucker",
       "rank": 456,
       "company": "J.M. Smucker",
       "fortune_500": true,
-      "checked_at": "2026-12-18T22:54:42Z",
+      "checked_at": "2026-12-19T02:19:43Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://smucker.wd5.myworkdayjobs.com/wday/cxs/smucker/US_External_Careers/jobs: 429 Client Error: Too Many Requests for url: https://smucker.wd5.myworkdayjobs.com/wday/cxs/smucker/US_External_Careers/jobs"
-    },
-    {
-      "key": "jones-lang-lasalle",
-      "rank": 175,
-      "company": "Jones Lang LaSalle",
-      "fortune_500": true,
-      "checked_at": "2026-12-18T00:44:51Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs: 429 Client Error: Too Many Requests for url: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs"
     },
     {
       "key": "loews",
@@ -405,32 +366,6 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://loewscorp.wd1.myworkdayjobs.com/wday/cxs/loewscorp/loewscorp/jobs: 429 Client Error: Too Many Requests for url: https://loewscorp.wd1.myworkdayjobs.com/wday/cxs/loewscorp/loewscorp/jobs"
-    },
-    {
-      "key": "mosaic",
-      "rank": 366,
-      "company": "Mosaic",
-      "fortune_500": true,
-      "checked_at": "2026-12-18T00:44:51Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
-    {
-      "key": "motorola-solutions",
-      "rank": 378,
-      "company": "Motorola Solutions",
-      "fortune_500": true,
-      "checked_at": "2026-12-18T00:44:51Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs: 429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs"
     },
     {
       "key": "ovintiv",
@@ -485,11 +420,24 @@
       "error": "Failed request: https://qvc.wd5.myworkdayjobs.com/wday/cxs/qvc/QRG/jobs: 429 Client Error: Too Many Requests for url: https://qvc.wd5.myworkdayjobs.com/wday/cxs/qvc/QRG/jobs"
     },
     {
+      "key": "solventum",
+      "rank": 468,
+      "company": "Solventum",
+      "fortune_500": true,
+      "checked_at": "2026-12-19T02:19:43Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://healthcare.wd1.myworkdayjobs.com/wday/cxs/healthcare/Search/jobs: 429 Client Error: Too Many Requests for url: https://healthcare.wd1.myworkdayjobs.com/wday/cxs/healthcare/Search/jobs"
+    },
+    {
       "key": "somnigroup-international",
       "rank": 35,
       "company": "Somnigroup International",
       "fortune_500": true,
-      "checked_at": "2026-12-18T22:54:42Z",
+      "checked_at": "2026-12-19T02:19:43Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
@@ -537,6 +485,19 @@
       "error": "Failed request: https://vfc.wd5.myworkdayjobs.com/wday/cxs/vfc/vfc_careers/jobs: 429 Client Error: Too Many Requests for url: https://vfc.wd5.myworkdayjobs.com/wday/cxs/vfc/vfc_careers/jobs"
     },
     {
+      "key": "voya-financial",
+      "rank": 477,
+      "company": "Voya Financial",
+      "fortune_500": true,
+      "checked_at": "2026-12-19T02:19:43Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://godirect.wd5.myworkdayjobs.com/wday/cxs/godirect/voya_jobs/jobs: 429 Client Error: Too Many Requests for url: https://godirect.wd5.myworkdayjobs.com/wday/cxs/godirect/voya_jobs/jobs"
+    },
+    {
       "key": "xylem",
       "rank": 443,
       "company": "Xylem",
@@ -563,9 +524,9 @@
       "error": "Failed request: https://zoetis.wd5.myworkdayjobs.com/wday/cxs/zoetis/zoetis/jobs: 429 Client Error: Too Many Requests for url: https://zoetis.wd5.myworkdayjobs.com/wday/cxs/zoetis/zoetis/jobs"
     }
   ],
-  "companies_with_eligible_jobs": 19,
+  "companies_with_eligible_jobs": 18,
   "estimated_full_cycle_hours": 10.2,
-  "opportunity_count": 67,
+  "opportunity_count": 64,
   "opportunities": [
     {
       "id": "primoris-services-32b6f3592da0",
@@ -1529,6 +1490,34 @@
       "match_score": 85
     },
     {
+      "id": "steel-dynamics-848b11a65b82",
+      "source_key": "steel-dynamics",
+      "fortune_rank": 244,
+      "fortune_500": true,
+      "company": "Steel Dynamics",
+      "title": "Driver Apprentice",
+      "location": "Division/Location: Northern Indiana Division - Fort Wayne IN",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [
+        "Product",
+        "Operations"
+      ],
+      "summary": "At the conclusion of the program, the employee will have completed the requirements for a CDL Class A license and demonstrated on-the-job training experience. Job Duties & Responsibilities: • The apprenticeship program will combine on-the-job training and academic instruction",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://www.steeldynamics.com/jobs/driver-apprentice-2/",
+      "external_id": null,
+      "verified_at": "2026-12-19T02:16:19Z",
+      "match_score": 85
+    },
+    {
       "id": "moody-s-e0c436fa03c0",
       "source_key": "moody-s",
       "fortune_rank": 492,
@@ -1586,7 +1575,7 @@
       "deadline": null,
       "url": "https://www.mondelezinternational.com/news/careers-meet-olya-zinovieva/",
       "external_id": null,
-      "verified_at": "2026-12-18T22:50:41Z",
+      "verified_at": "2026-12-19T02:15:41Z",
       "match_score": 85
     },
     {
@@ -2058,118 +2047,6 @@
       "url": "https://careers.globalp.com/terminal-intern/job/P1-7975730-0",
       "external_id": null,
       "verified_at": "2026-12-18T22:51:16Z",
-      "match_score": 85
-    },
-    {
-      "id": "firstenergy-8d1179ffac5f",
-      "source_key": "firstenergy",
-      "fortune_rank": 307,
-      "fortune_500": true,
-      "company": "FirstEnergy",
-      "title": "Co-op & Intern Program",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Co-op",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [],
-      "summary": "close It is taking longer than expected for this page to load. Also, please review our guide to the application process . All Rights Reserved FirstEnergyCorp.com Contact Us Careers Investors Newsroom Empower Retirees & Alumni Cookie Preferences Privacy Notice Legal Statement…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.firstenergycorp.com/careers/student_opportunities/co-op_intern.html",
-      "external_id": null,
-      "verified_at": "2026-12-17T09:58:41Z",
-      "match_score": 85
-    },
-    {
-      "id": "firstenergy-d8a28fc767d6",
-      "source_key": "firstenergy",
-      "fortune_rank": 307,
-      "fortune_500": true,
-      "company": "FirstEnergy",
-      "title": "Apprenticeship Program",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [],
-      "summary": "close It is taking longer than expected for this page to load. During their apprenticeships, new hires learn foundational skills from veteran instructors taught in both a classroom and hands-on settings. The program also will offer opportunities for apprentices to develop…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.firstenergycorp.com/careers/apprenticeship-program.html",
-      "external_id": null,
-      "verified_at": "2026-12-17T09:58:41Z",
-      "match_score": 85
-    },
-    {
-      "id": "expand-energy-ff8e5e9f1c9b",
-      "source_key": "expand-energy",
-      "fortune_rank": 362,
-      "fortune_500": true,
-      "company": "Expand Energy",
-      "title": "Intern - Supply Chain",
-      "location": "Search by Location",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Operations analyst",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations",
-        "Risk"
-      ],
-      "summary": "We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept…",
-      "grad_status": "2029 eligible",
-      "grad_evidence": "alifications Previous industry experience, preferred Previous internship experience, preferred Must graduate on or after December 2027 Expand Energy takes necessary action…",
-      "freshman_friendly": true,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://jobs.expandenergy.com/job/Oklahoma-City-Intern-Supply-Chain-OK-73118/1430442400/",
-      "external_id": null,
-      "verified_at": "2026-12-17T09:59:08Z",
-      "match_score": 90
-    },
-    {
-      "id": "expand-energy-153a519f86b3",
-      "source_key": "expand-energy",
-      "fortune_rank": 362,
-      "fortune_500": true,
-      "company": "Expand Energy",
-      "title": "Intern - Accounting",
-      "location": "Search by Location",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Data analyst",
-        "Business analyst",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Python",
-        "SQL",
-        "Power BI",
-        "AI / ML",
-        "Operations"
-      ],
-      "summary": "We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://jobs.expandenergy.com/job/Oklahoma-City-Intern-Accounting-OK-73118/1429773700/",
-      "external_id": null,
-      "verified_at": "2026-12-17T09:59:08Z",
       "match_score": 85
     },
     {
