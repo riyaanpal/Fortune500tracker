@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:30:59Z",
+  "updated_at": "2026-12-20T18:33:41Z",
   "eligibility_policy": "2029 explicitly allowed, an allowed range reaches 2029, 'or later' includes 2029, or no graduation year is listed; graduate-level Master's/MBA/PhD/doctoral internships are excluded",
   "degree_policy": "Undergraduate-friendly internships only. Excludes postings specifically branded for Master's, MBA, PhD, doctoral, graduate, or postdoctoral candidates.",
   "expanded_role_policy": "Also searches banking, credit, treasury, corporate finance, FP&A, accounting, financial analyst, and risk-management internships.",
@@ -11,10 +11,10 @@
   "directory_warnings": [
     "Fortune contains tied ranks 160, 350; duplicate rank numbers are preserved as separate companies"
   ],
-  "directory_refreshed_at": "2026-12-20T13:26:54Z",
+  "directory_refreshed_at": "2026-12-20T18:29:33Z",
   "companies_scanned_this_run": 50,
   "companies_scanned_last_24h": 260,
-  "companies_failed_last_24h": 63,
+  "companies_failed_last_24h": 59,
   "failed_or_blocked_companies_last_24h": [
     {
       "key": "abbott-laboratories",
@@ -95,6 +95,19 @@
       "error": "Failed request: https://aep.wd1.myworkdayjobs.com/wday/cxs/aep/AEPCareerSite/jobs: 429 Client Error: Too Many Requests for url: https://aep.wd1.myworkdayjobs.com/wday/cxs/aep/AEPCareerSite/jobs"
     },
     {
+      "key": "andersons",
+      "rank": 397,
+      "company": "Andersons",
+      "fortune_500": true,
+      "checked_at": "2026-12-20T18:33:41Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://andersonsinc.wd1.myworkdayjobs.com/wday/cxs/andersonsinc/TheAndersonsCareers/jobs: 429 Client Error: Too Many Requests for url: https://andersonsinc.wd1.myworkdayjobs.com/wday/cxs/andersonsinc/TheAndersonsCareers/jobs"
+    },
+    {
       "key": "assurant",
       "rank": 345,
       "company": "Assurant",
@@ -106,6 +119,19 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://assurant.wd1.myworkdayjobs.com/wday/cxs/assurant/Assurant_Careers/jobs: 429 Client Error: Too Many Requests for url: https://assurant.wd1.myworkdayjobs.com/wday/cxs/assurant/Assurant_Careers/jobs"
+    },
+    {
+      "key": "baxter-international",
+      "rank": 382,
+      "company": "Baxter International",
+      "fortune_500": true,
+      "checked_at": "2026-12-20T18:33:41Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://baxter.wd1.myworkdayjobs.com/wday/cxs/baxter/baxter/jobs: 429 Client Error: Too Many Requests for url: https://baxter.wd1.myworkdayjobs.com/wday/cxs/baxter/baxter/jobs"
     },
     {
       "key": "booz-allen-hamilton-holding",
@@ -160,6 +186,19 @@
       "error": "Failed request: https://carmax.wd1.myworkdayjobs.com/wday/cxs/carmax/External/jobs: 429 Client Error: Too Many Requests for url: https://carmax.wd1.myworkdayjobs.com/wday/cxs/carmax/External/jobs"
     },
     {
+      "key": "carrier-global",
+      "rank": 212,
+      "company": "Carrier Global",
+      "fortune_500": true,
+      "checked_at": "2026-12-20T18:33:41Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://carrier.wd5.myworkdayjobs.com/wday/cxs/carrier/jobs/jobs: 429 Client Error: Too Many Requests for url: https://carrier.wd5.myworkdayjobs.com/wday/cxs/carrier/jobs/jobs"
+    },
+    {
       "key": "cdw",
       "rank": 205,
       "company": "CDW",
@@ -186,19 +225,6 @@
       "error": "Failed request: https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs: 429 Client Error: Too Many Requests for url: https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs"
     },
     {
-      "key": "conocophillips",
-      "rank": 75,
-      "company": "ConocoPhillips",
-      "fortune_500": true,
-      "checked_at": "2026-12-19T14:20:47Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs: 429 Client Error: Too Many Requests for url: https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs"
-    },
-    {
       "key": "continental-resources",
       "rank": 493,
       "company": "Continental Resources",
@@ -212,19 +238,6 @@
       "error": "Failed request: https://clr.wd5.myworkdayjobs.com/wday/cxs/clr/College_Recruiting/jobs: 429 Client Error: Too Many Requests for url: https://clr.wd5.myworkdayjobs.com/wday/cxs/clr/College_Recruiting/jobs"
     },
     {
-      "key": "coterra-energy",
-      "rank": 496,
-      "company": "Coterra Energy",
-      "fortune_500": true,
-      "checked_at": "2026-12-19T14:20:47Z",
-      "status": "no-career-source",
-      "issue_type": "No careers source found",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": null
-    },
-    {
       "key": "crown-holdings",
       "rank": 356,
       "company": "Crown Holdings",
@@ -236,19 +249,6 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://crownholdings.wd501.myworkdayjobs.com/wday/cxs/crownholdings/CrownHoldings/jobs: 429 Client Error: Too Many Requests for url: https://crownholdings.wd501.myworkdayjobs.com/wday/cxs/crownholdings/CrownHoldings/jobs"
-    },
-    {
-      "key": "duke-energy",
-      "rank": 145,
-      "company": "Duke Energy",
-      "fortune_500": true,
-      "checked_at": "2026-12-19T14:20:47Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/search/jobs: 429 Client Error: Too Many Requests for url: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/search/jobs"
     },
     {
       "key": "fannie-mae",
@@ -398,7 +398,7 @@
       "rank": 456,
       "company": "J.M. Smucker",
       "fortune_500": true,
-      "checked_at": "2026-12-20T13:30:59Z",
+      "checked_at": "2026-12-20T18:33:41Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
@@ -472,19 +472,6 @@
       "error": "Failed request: https://labcorp.wd1.myworkdayjobs.com/wday/cxs/labcorp/External/jobs: 429 Client Error: Too Many Requests for url: https://labcorp.wd1.myworkdayjobs.com/wday/cxs/labcorp/External/jobs"
     },
     {
-      "key": "land-o-lakes",
-      "rank": 273,
-      "company": "Land O'Lakes",
-      "fortune_500": true,
-      "checked_at": "2026-12-19T14:20:47Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://landolakes.wd1.myworkdayjobs.com/wday/cxs/landolakes/LandOLakes/jobs: 429 Client Error: Too Many Requests for url: https://landolakes.wd1.myworkdayjobs.com/wday/cxs/landolakes/LandOLakes/jobs"
-    },
-    {
       "key": "lkq",
       "rank": 325,
       "company": "LKQ",
@@ -522,19 +509,6 @@
       "adapter": "discovery",
       "careers_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers",
       "error": "Failed request: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs: 429 Client Error: Too Many Requests for url: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs"
-    },
-    {
-      "key": "medline",
-      "rank": 159,
-      "company": "Medline",
-      "fortune_500": true,
-      "checked_at": "2026-12-19T14:20:47Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": "https://medline.wd5.myworkdayjobs.com/Medline",
-      "error": "Failed request: https://medline.wd5.myworkdayjobs.com/wday/cxs/medline/Medline/jobs: 429 Client Error: Too Many Requests for url: https://medline.wd5.myworkdayjobs.com/wday/cxs/medline/Medline/jobs"
     },
     {
       "key": "mosaic",
@@ -602,19 +576,6 @@
       "error": "Failed request: https://oxy.wd5.myworkdayjobs.com/wday/cxs/oxy/Corporate/jobs: 429 Client Error: Too Many Requests for url: https://oxy.wd5.myworkdayjobs.com/wday/cxs/oxy/Corporate/jobs"
     },
     {
-      "key": "oneok",
-      "rank": 138,
-      "company": "Oneok",
-      "fortune_500": true,
-      "checked_at": "2026-12-19T14:20:47Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://oneok.wd1.myworkdayjobs.com/wday/cxs/oneok/ONEOK/jobs: 429 Client Error: Too Many Requests for url: https://oneok.wd1.myworkdayjobs.com/wday/cxs/oneok/ONEOK/jobs"
-    },
-    {
       "key": "pbf-energy",
       "rank": 154,
       "company": "PBF Energy",
@@ -641,19 +602,6 @@
       "error": "Failed request: https://plains.wd1.myworkdayjobs.com/wday/cxs/plains/plains/jobs: 429 Client Error: Too Many Requests for url: https://plains.wd1.myworkdayjobs.com/wday/cxs/plains/plains/jobs"
     },
     {
-      "key": "prudential-financial",
-      "rank": 78,
-      "company": "Prudential Financial",
-      "fortune_500": true,
-      "checked_at": "2026-12-19T14:20:47Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://pru.wd5.myworkdayjobs.com/wday/cxs/pru/Careers/jobs: 429 Client Error: Too Many Requests for url: https://pru.wd5.myworkdayjobs.com/wday/cxs/pru/Careers/jobs"
-    },
-    {
       "key": "pwc",
       "rank": null,
       "company": "PwC",
@@ -665,19 +613,6 @@
       "adapter": "discovery",
       "careers_url": "https://jobs.us.pwc.com/search-jobs",
       "error": "Failed request: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/US_Entry_Level_Careers/jobs: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/US_Entry_Level_Careers/jobs"
-    },
-    {
-      "key": "roper-technologies",
-      "rank": 487,
-      "company": "Roper Technologies",
-      "fortune_500": true,
-      "checked_at": "2026-12-19T14:20:47Z",
-      "status": "no-career-source",
-      "issue_type": "No careers source found",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": null
     },
     {
       "key": "ryder-system",
@@ -697,7 +632,7 @@
       "rank": 35,
       "company": "Somnigroup International",
       "fortune_500": true,
-      "checked_at": "2026-12-20T13:30:59Z",
+      "checked_at": "2026-12-20T18:33:41Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
@@ -797,6 +732,19 @@
       "error": "Failed request: https://unum.wd1.myworkdayjobs.com/wday/cxs/unum/External/jobs: 429 Client Error: Too Many Requests for url: https://unum.wd1.myworkdayjobs.com/wday/cxs/unum/External/jobs"
     },
     {
+      "key": "ups",
+      "rank": 48,
+      "company": "UPS",
+      "fortune_500": true,
+      "checked_at": "2026-12-20T18:33:41Z",
+      "status": "no-career-source",
+      "issue_type": "No careers source found",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": null
+    },
+    {
       "key": "viatris",
       "rank": 318,
       "company": "Viatris",
@@ -836,9 +784,9 @@
       "error": "Failed request: https://xcelenergy.wd1.myworkdayjobs.com/wday/cxs/xcelenergy/External/jobs: 429 Client Error: Too Many Requests for url: https://xcelenergy.wd1.myworkdayjobs.com/wday/cxs/xcelenergy/External/jobs"
     }
   ],
-  "companies_with_eligible_jobs": 17,
+  "companies_with_eligible_jobs": 15,
   "estimated_full_cycle_hours": 10.2,
-  "opportunity_count": 63,
+  "opportunity_count": 65,
   "opportunities": [
     {
       "id": "primoris-services-32b6f3592da0",
@@ -868,6 +816,39 @@
       "match_score": 85
     },
     {
+      "id": "salesforce-a42debff868d",
+      "source_key": "salesforce",
+      "fortune_rank": 114,
+      "fortune_500": true,
+      "company": "Salesforce",
+      "title": "Summer 2027 Intern - Finance Operations Associate",
+      "location": "Indiana - Indianapolis",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Data analyst",
+        "Corporate finance",
+        "Business analyst"
+      ],
+      "tags": [
+        "Python",
+        "Excel",
+        "Tableau",
+        "Power BI",
+        "AI / ML"
+      ],
+      "summary": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. About Futureforce University Recruiting Our Futureforce University Recruiting program is dedicated to attracting, retaining and…",
+      "grad_status": "2029 eligible",
+      "grad_evidence": "g a Bachelor Degree in Finance, Accounting, Economics, Business, Data Analytics, or a related field Returning to school after Summer 2027 to complete your degree Enrolled in…",
+      "freshman_friendly": true,
+      "posted_date": "2026-12-16",
+      "deadline": null,
+      "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1",
+      "external_id": "JR359638",
+      "verified_at": "2026-12-20T18:31:02Z",
+      "match_score": 90
+    },
+    {
       "id": "primoris-services-ad06c76d77b6",
       "source_key": "primoris-services",
       "fortune_rank": 497,
@@ -895,6 +876,98 @@
       "match_score": 85
     },
     {
+      "id": "salesforce-fa8111c8d4bb",
+      "source_key": "salesforce",
+      "fortune_rank": 114,
+      "fortune_500": true,
+      "company": "Salesforce",
+      "title": "Summer 2027 Intern - Q2C Innovation",
+      "location": "Indiana - Indianapolis",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Business analyst",
+        "Asset-based lending"
+      ],
+      "tags": [
+        "SQL",
+        "AI / ML",
+        "Product",
+        "Strategy",
+        "Operations"
+      ],
+      "summary": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. About Futureforce University Recruiting Our Futureforce University Recruiting program is dedicated to attracting, retaining and…",
+      "grad_status": "2029 eligible",
+      "grad_evidence": "lor’s Degree in Business, Information Systems, Operations, Engineering, Finance, or a related field Returning to school after Summer 2027 to complete your degree Enrolled in…",
+      "freshman_friendly": true,
+      "posted_date": "2026-12-10",
+      "deadline": "2026-12-26",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Q2C-Innovation_JR366377",
+      "external_id": "JR366377",
+      "verified_at": "2026-12-20T18:31:03Z",
+      "match_score": 90
+    },
+    {
+      "id": "salesforce-f68d4816fcd5",
+      "source_key": "salesforce",
+      "fortune_rank": 114,
+      "fortune_500": true,
+      "company": "Salesforce",
+      "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
+      "location": "California - San Francisco",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [
+        "Python",
+        "Cloud",
+        "AI / ML",
+        "Operations"
+      ],
+      "summary": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. About Futureforce University Recruiting Our Futureforce University Recruiting program is dedicated to attracting, retaining and…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
+      "freshman_friendly": false,
+      "posted_date": "2026-12-10",
+      "deadline": null,
+      "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-1",
+      "external_id": "JR364927",
+      "verified_at": "2026-12-20T18:31:02Z",
+      "match_score": 85
+    },
+    {
+      "id": "salesforce-d912b14a4244",
+      "source_key": "salesforce",
+      "fortune_rank": 114,
+      "fortune_500": true,
+      "company": "Salesforce",
+      "title": "Summer 2027 Intern - Demand & Delivery",
+      "location": "Indiana - Indianapolis",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Product management",
+        "Asset-based lending"
+      ],
+      "tags": [
+        "AI / ML",
+        "Product",
+        "Strategy"
+      ],
+      "summary": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. About Futureforce University Recruiting Our Futureforce University Recruiting program is dedicated to attracting, retaining and…",
+      "grad_status": "2029 eligible",
+      "grad_evidence": "ree in Business, Economics, Information Systems, Engineering, Computer Science, or a related field. Returning to school after Summer 2027 to complete your degree Enrolled in…",
+      "freshman_friendly": true,
+      "posted_date": "2026-12-10",
+      "deadline": "2026-12-26",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Demand---Delivery-Intern_JR370170",
+      "external_id": "JR370170",
+      "verified_at": "2026-12-20T18:31:03Z",
+      "match_score": 90
+    },
+    {
       "id": "primoris-services-bcb1ee7c51c5",
       "source_key": "primoris-services",
       "fortune_rank": 497,
@@ -919,6 +992,36 @@
       "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Lineman--Apprentice----Foreman-Robin-Radney_JR103433",
       "external_id": "JR103433",
       "verified_at": "2026-12-20T06:28:33Z",
+      "match_score": 85
+    },
+    {
+      "id": "salesforce-68087b8a9a6c",
+      "source_key": "salesforce",
+      "fortune_rank": 114,
+      "fortune_500": true,
+      "company": "Salesforce",
+      "title": "Internship- Sales or Solution Engineering Paths-Copenhagen",
+      "location": "Denmark - Copenhagen",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Solutions Engineer",
+        "Tech consulting",
+        "Technical Solutions"
+      ],
+      "tags": [
+        "AI / ML",
+        "Product"
+      ],
+      "summary": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. About Futureforce University Recruiting Our Futureforce University Recruiting program is dedicated to attracting, retaining and…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
+      "freshman_friendly": false,
+      "posted_date": "2026-01-30",
+      "deadline": null,
+      "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Denmark---Copenhagen/Internship--Sales-or-Solution-Engineering-Paths-Copenhagen_JR335115",
+      "external_id": "JR335115",
+      "verified_at": "2026-12-20T18:31:03Z",
       "match_score": 85
     },
     {
@@ -1493,67 +1596,6 @@
       "match_score": 85
     },
     {
-      "id": "valero-energy-ac21abc6c4fd",
-      "source_key": "valero-energy",
-      "fortune_rank": 40,
-      "fortune_500": true,
-      "company": "Valero Energy",
-      "title": "Intern Programs",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Risk management",
-        "Business analyst",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "SQL",
-        "Excel",
-        "Product",
-        "Operations",
-        "Finance"
-      ],
-      "summary": "Intern Programs Internships at Valero Fueling Valero’s Talent Pipeline Join the Legacy. Turn what you’re learning in the classroom into meaningful, real-world experience at Valero. Contribute to important projects, learn from industry professionals and build skills that can…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.valero.com/careers/university-recruiting/intern-programs",
-      "external_id": null,
-      "verified_at": "2026-12-18T22:50:41Z",
-      "match_score": 85
-    },
-    {
-      "id": "steel-dynamics-848b11a65b82",
-      "source_key": "steel-dynamics",
-      "fortune_rank": 244,
-      "fortune_500": true,
-      "company": "Steel Dynamics",
-      "title": "Driver Apprentice",
-      "location": "Division/Location: Northern Indiana Division - Fort Wayne IN",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product",
-        "Operations"
-      ],
-      "summary": "At the conclusion of the program, the employee will have completed the requirements for a CDL Class A license and demonstrated on-the-job training experience. Job Duties & Responsibilities: • The apprenticeship program will combine on-the-job training and academic instruction",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.steeldynamics.com/jobs/driver-apprentice-2/",
-      "external_id": null,
-      "verified_at": "2026-12-19T02:16:19Z",
-      "match_score": 85
-    },
-    {
       "id": "mondelez-international-2ce83e181602",
       "source_key": "mondelez-international",
       "fortune_rank": 122,
@@ -1579,7 +1621,7 @@
       "deadline": null,
       "url": "https://www.mondelezinternational.com/news/careers-meet-olya-zinovieva/",
       "external_id": null,
-      "verified_at": "2026-12-20T13:26:58Z",
+      "verified_at": "2026-12-20T18:29:40Z",
       "match_score": 85
     },
     {
@@ -2286,34 +2328,6 @@
       "match_score": 85
     },
     {
-      "id": "global-partners-14f84cf1d4dd",
-      "source_key": "global-partners",
-      "fortune_rank": 234,
-      "fortune_500": true,
-      "company": "Global Partners",
-      "title": "Terminal Intern",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Excel",
-        "Operations"
-      ],
-      "summary": "Terminal Intern Manual Application Chat to Apply The Terminal Operations and Business Development Group seeks bright, ambitious and personable intern to support the group. This role includes but is not limited to administrative and secretarial tasks, handling telephone calls,…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://careers.globalp.com/terminal-intern/job/P1-7975730-0",
-      "external_id": null,
-      "verified_at": "2026-12-18T22:51:16Z",
-      "match_score": 85
-    },
-    {
       "id": "firstenergy-8d1179ffac5f",
       "source_key": "firstenergy",
       "fortune_rank": 307,
@@ -2511,12 +2525,12 @@
       "match_score": 85
     },
     {
-      "id": "avery-dennison-4c9323a46392",
-      "source_key": "avery-dennison",
-      "fortune_rank": 448,
+      "id": "avis-budget-group-b39a9483ac8f",
+      "source_key": "avis-budget-group",
+      "fortune_rank": 380,
       "fortune_500": true,
-      "company": "Avery Dennison",
-      "title": "Join the Avery Dennison Internship Community",
+      "company": "Avis Budget Group",
+      "title": "Accelerate - Legal Intern Summer 2027",
       "location": "Location not listed",
       "region": "Global",
       "opportunity_type": "Internship",
@@ -2524,17 +2538,18 @@
         "Asset-based lending"
       ],
       "tags": [
-        "AI / ML"
+        "Excel",
+        "Operations"
       ],
-      "summary": "Profile Background Are you looking for an Internship opportunity where you can bring your unique skills and talents to work every day? Do you thrive on ideas and making a visible impact? Do you want to work with colleagues who are as excited about what they do as you are, and…",
+      "summary": "Accelerate - Legal Intern Summer 2027 United States 379 Interpace Parkway, Parsippany, NJ 07054, United States Full Time Job description Want to accelerate your career? Join a team of driven people, performing with purpose. At Avis Budget Group, we are proud to be a performance…",
       "grad_status": "No graduation year listed",
       "grad_evidence": "The posting does not state a graduation-year requirement.",
       "freshman_friendly": false,
       "posted_date": null,
       "deadline": null,
-      "url": "https://join.smartrecruiters.com/AveryDennison/eed4fbc6-ff4b-4f23-8d4b-0ff5fd2e0a1f-internship-community",
+      "url": "http://www.avisbudgetgroup.jobs/accelerate-legal-intern-summer-2027/job/P1-6872085-1",
       "external_id": null,
-      "verified_at": "2026-12-18T22:51:35Z",
+      "verified_at": "2026-12-20T18:30:16Z",
       "match_score": 85
     },
     {
