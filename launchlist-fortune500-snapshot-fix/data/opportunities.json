@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:56:55Z",
+  "updated_at": "2026-12-22T22:08:26Z",
   "eligibility_policy": "2029 explicitly allowed, an allowed range reaches 2029, 'or later' includes 2029, or no graduation year is listed; graduate-level Master's/MBA/PhD/doctoral internships are excluded",
   "degree_policy": "Undergraduate-friendly internships only. Excludes postings specifically branded for Master's, MBA, PhD, doctoral, graduate, or postdoctoral candidates.",
   "expanded_role_policy": "Also searches banking, credit, treasury, corporate finance, FP&A, accounting, financial analyst, and risk-management internships.",
@@ -11,10 +11,10 @@
   "directory_warnings": [
     "Fortune contains tied ranks 160, 350; duplicate rank numbers are preserved as separate companies"
   ],
-  "directory_refreshed_at": "2026-12-22T16:52:31Z",
+  "directory_refreshed_at": "2026-12-22T22:02:52Z",
   "companies_scanned_this_run": 50,
   "companies_scanned_last_24h": 176,
-  "companies_failed_last_24h": 27,
+  "companies_failed_last_24h": 38,
   "failed_or_blocked_companies_last_24h": [
     {
       "key": "aig",
@@ -56,17 +56,30 @@
       "error": "Failed request: https://ameren.wd1.myworkdayjobs.com/wday/cxs/ameren/Collegiate/jobs: 429 Client Error: Too Many Requests for url: https://ameren.wd1.myworkdayjobs.com/wday/cxs/ameren/Collegiate/jobs"
     },
     {
-      "key": "auto-owners-insurance",
-      "rank": 241,
-      "company": "Auto-Owners Insurance",
+      "key": "booz-allen-hamilton-holding",
+      "rank": 372,
+      "company": "Booz Allen Hamilton Holding",
       "fortune_500": true,
-      "checked_at": "2026-12-21T19:09:16Z",
+      "checked_at": "2026-12-22T22:08:26Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": "https://careers.boozallen.com/jobs/search",
+      "error": "Failed request: https://bah.wd1.myworkdayjobs.com/wday/cxs/bah/BAH_Jobs/jobs: 429 Client Error: Too Many Requests for url: https://bah.wd1.myworkdayjobs.com/wday/cxs/bah/BAH_Jobs/jobs"
+    },
+    {
+      "key": "bristol-myers-squibb",
+      "rank": 97,
+      "company": "Bristol-Myers Squibb",
+      "fortune_500": true,
+      "checked_at": "2026-12-22T22:08:26Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": null,
-      "error": "Failed request: https://aoins.wd5.myworkdayjobs.com/wday/cxs/aoins/AutoOwners/jobs: 429 Client Error: Too Many Requests for url: https://aoins.wd5.myworkdayjobs.com/wday/cxs/aoins/AutoOwners/jobs"
+      "error": "Failed request: https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs: 429 Client Error: Too Many Requests for url: https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs"
     },
     {
       "key": "c-h-robinson-worldwide",
@@ -147,6 +160,32 @@
       "error": null
     },
     {
+      "key": "fidelity-national-financial",
+      "rank": 311,
+      "company": "Fidelity National Financial",
+      "fortune_500": true,
+      "checked_at": "2026-12-22T22:08:26Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://fntg.wd5.myworkdayjobs.com/wday/cxs/fntg/FNF-Careers/jobs: 429 Client Error: Too Many Requests for url: https://fntg.wd5.myworkdayjobs.com/wday/cxs/fntg/FNF-Careers/jobs"
+    },
+    {
+      "key": "gilead-sciences",
+      "rank": 153,
+      "company": "Gilead Sciences",
+      "fortune_500": true,
+      "checked_at": "2026-12-22T22:08:26Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/gileadcareers/jobs: 429 Client Error: Too Many Requests for url: https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/gileadcareers/jobs"
+    },
+    {
       "key": "international-business-machines",
       "rank": 66,
       "company": "International Business Machines",
@@ -164,13 +203,52 @@
       "rank": 456,
       "company": "J.M. Smucker",
       "fortune_500": true,
-      "checked_at": "2026-12-22T16:56:55Z",
+      "checked_at": "2026-12-22T22:08:26Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://smucker.wd5.myworkdayjobs.com/wday/cxs/smucker/US_External_Careers/jobs: 429 Client Error: Too Many Requests for url: https://smucker.wd5.myworkdayjobs.com/wday/cxs/smucker/US_External_Careers/jobs"
+    },
+    {
+      "key": "jabil",
+      "rank": 151,
+      "company": "Jabil",
+      "fortune_500": true,
+      "checked_at": "2026-12-22T22:08:26Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://jabil.wd5.myworkdayjobs.com/wday/cxs/jabil/Jabil_Careers/jobs: 429 Client Error: Too Many Requests for url: https://jabil.wd5.myworkdayjobs.com/wday/cxs/jabil/Jabil_Careers/jobs"
+    },
+    {
+      "key": "kenvue",
+      "rank": 299,
+      "company": "Kenvue",
+      "fortune_500": true,
+      "checked_at": "2026-12-22T22:08:26Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://kenvue.wd5.myworkdayjobs.com/wday/cxs/kenvue/kenvue/jobs: 429 Client Error: Too Many Requests for url: https://kenvue.wd5.myworkdayjobs.com/wday/cxs/kenvue/kenvue/jobs"
+    },
+    {
+      "key": "kyndryl-holdings",
+      "rank": 300,
+      "company": "Kyndryl Holdings",
+      "fortune_500": true,
+      "checked_at": "2026-12-22T22:08:26Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylEarlyCareers/jobs: 429 Client Error: Too Many Requests for url: https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylEarlyCareers/jobs"
     },
     {
       "key": "land-o-lakes",
@@ -184,6 +262,19 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://landolakes.wd1.myworkdayjobs.com/wday/cxs/landolakes/LandOLakes/jobs: 429 Client Error: Too Many Requests for url: https://landolakes.wd1.myworkdayjobs.com/wday/cxs/landolakes/LandOLakes/jobs"
+    },
+    {
+      "key": "marvell-technology",
+      "rank": 476,
+      "company": "Marvell Technology",
+      "fortune_500": true,
+      "checked_at": "2026-12-22T22:08:26Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers",
+      "error": "Failed request: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs: 429 Client Error: Too Many Requests for url: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs"
     },
     {
       "key": "medline",
@@ -225,6 +316,19 @@
       "error": "Failed request: https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_External_Site/jobs: 429 Client Error: Too Many Requests for url: https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_External_Site/jobs"
     },
     {
+      "key": "northern-trust",
+      "rank": 317,
+      "company": "Northern Trust",
+      "fortune_500": true,
+      "checked_at": "2026-12-22T22:08:26Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://ntrs.wd1.myworkdayjobs.com/wday/cxs/ntrs/northerntrust/jobs: 429 Client Error: Too Many Requests for url: https://ntrs.wd1.myworkdayjobs.com/wday/cxs/ntrs/northerntrust/jobs"
+    },
+    {
       "key": "oneok",
       "rank": 138,
       "company": "Oneok",
@@ -236,6 +340,32 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://oneok.wd1.myworkdayjobs.com/wday/cxs/oneok/ONEOK/jobs: 429 Client Error: Too Many Requests for url: https://oneok.wd1.myworkdayjobs.com/wday/cxs/oneok/ONEOK/jobs"
+    },
+    {
+      "key": "pbf-energy",
+      "rank": 154,
+      "company": "PBF Energy",
+      "fortune_500": true,
+      "checked_at": "2026-12-22T22:08:26Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://pbfenergy.wd1.myworkdayjobs.com/wday/cxs/pbfenergy/PBF/jobs: 429 Client Error: Too Many Requests for url: https://pbfenergy.wd1.myworkdayjobs.com/wday/cxs/pbfenergy/PBF/jobs"
+    },
+    {
+      "key": "plains-gp-holdings",
+      "rank": 103,
+      "company": "Plains GP Holdings",
+      "fortune_500": true,
+      "checked_at": "2026-12-22T22:08:26Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://plains.wd1.myworkdayjobs.com/wday/cxs/plains/plains/jobs: 429 Client Error: Too Many Requests for url: https://plains.wd1.myworkdayjobs.com/wday/cxs/plains/plains/jobs"
     },
     {
       "key": "prudential-financial",
@@ -251,19 +381,6 @@
       "error": "Failed request: https://pru.wd5.myworkdayjobs.com/wday/cxs/pru/Careers/jobs: 429 Client Error: Too Many Requests for url: https://pru.wd5.myworkdayjobs.com/wday/cxs/pru/Careers/jobs"
     },
     {
-      "key": "pultegroup",
-      "rank": 256,
-      "company": "PulteGroup",
-      "fortune_500": true,
-      "checked_at": "2026-12-21T19:09:16Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": "https://pultegroup.wd1.myworkdayjobs.com/PGI",
-      "error": "Failed request: https://pultegroup.wd1.myworkdayjobs.com/wday/cxs/pultegroup/PGI/jobs: 429 Client Error: Too Many Requests for url: https://pultegroup.wd1.myworkdayjobs.com/wday/cxs/pultegroup/PGI/jobs"
-    },
-    {
       "key": "roper-technologies",
       "rank": 487,
       "company": "Roper Technologies",
@@ -277,24 +394,11 @@
       "error": null
     },
     {
-      "key": "solventum",
-      "rank": 468,
-      "company": "Solventum",
-      "fortune_500": true,
-      "checked_at": "2026-12-21T19:09:16Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://healthcare.wd1.myworkdayjobs.com/wday/cxs/healthcare/Search/jobs: 429 Client Error: Too Many Requests for url: https://healthcare.wd1.myworkdayjobs.com/wday/cxs/healthcare/Search/jobs"
-    },
-    {
       "key": "somnigroup-international",
       "rank": 35,
       "company": "Somnigroup International",
       "fortune_500": true,
-      "checked_at": "2026-12-22T16:56:55Z",
+      "checked_at": "2026-12-22T22:08:26Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
@@ -314,6 +418,32 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://taylormorrison.wd1.myworkdayjobs.com/wday/cxs/taylormorrison/TaylorMorrisonCareers/jobs: 429 Client Error: Too Many Requests for url: https://taylormorrison.wd1.myworkdayjobs.com/wday/cxs/taylormorrison/TaylorMorrisonCareers/jobs"
+    },
+    {
+      "key": "thrivent-financial",
+      "rank": 387,
+      "company": "Thrivent Financial",
+      "fortune_500": true,
+      "checked_at": "2026-12-22T22:08:26Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": "https://careers.thrivent.com/jobs/#results",
+      "error": "Failed request: https://thrivent.wd5.myworkdayjobs.com/wday/cxs/thrivent/external/jobs: 429 Client Error: Too Many Requests for url: https://thrivent.wd5.myworkdayjobs.com/wday/cxs/thrivent/external/jobs"
+    },
+    {
+      "key": "travelers",
+      "rank": 96,
+      "company": "Travelers",
+      "fortune_500": true,
+      "checked_at": "2026-12-22T22:08:26Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://travelers.wd5.myworkdayjobs.com/wday/cxs/travelers/External/jobs: 429 Client Error: Too Many Requests for url: https://travelers.wd5.myworkdayjobs.com/wday/cxs/travelers/External/jobs"
     },
     {
       "key": "tyson-foods",
@@ -342,6 +472,19 @@
       "error": null
     },
     {
+      "key": "viatris",
+      "rank": 318,
+      "company": "Viatris",
+      "fortune_500": true,
+      "checked_at": "2026-12-22T22:08:26Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://viatris.wd5.myworkdayjobs.com/wday/cxs/viatris/External/jobs: 429 Client Error: Too Many Requests for url: https://viatris.wd5.myworkdayjobs.com/wday/cxs/viatris/External/jobs"
+    },
+    {
       "key": "vistra",
       "rank": 251,
       "company": "Vistra",
@@ -355,22 +498,22 @@
       "error": "Failed request: https://vst.wd5.myworkdayjobs.com/wday/cxs/vst/vistra_careers/jobs: 429 Client Error: Too Many Requests for url: https://vst.wd5.myworkdayjobs.com/wday/cxs/vst/vistra_careers/jobs"
     },
     {
-      "key": "voya-financial",
-      "rank": 477,
-      "company": "Voya Financial",
+      "key": "xcel-energy",
+      "rank": 306,
+      "company": "Xcel Energy",
       "fortune_500": true,
-      "checked_at": "2026-12-21T19:09:16Z",
+      "checked_at": "2026-12-22T22:08:26Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": null,
-      "error": "Failed request: https://godirect.wd5.myworkdayjobs.com/wday/cxs/godirect/voya_jobs/jobs: 429 Client Error: Too Many Requests for url: https://godirect.wd5.myworkdayjobs.com/wday/cxs/godirect/voya_jobs/jobs"
+      "error": "Failed request: https://xcelenergy.wd1.myworkdayjobs.com/wday/cxs/xcelenergy/External/jobs: 429 Client Error: Too Many Requests for url: https://xcelenergy.wd1.myworkdayjobs.com/wday/cxs/xcelenergy/External/jobs"
     }
   ],
-  "companies_with_eligible_jobs": 11,
+  "companies_with_eligible_jobs": 10,
   "estimated_full_cycle_hours": 10.2,
-  "opportunity_count": 21,
+  "opportunity_count": 20,
   "opportunities": [
     {
       "id": "valero-energy-ac21abc6c4fd",
@@ -459,7 +602,7 @@
       "deadline": null,
       "url": "https://www.mondelezinternational.com/news/careers-meet-olya-zinovieva/",
       "external_id": null,
-      "verified_at": "2026-12-22T16:52:37Z",
+      "verified_at": "2026-12-22T22:02:59Z",
       "match_score": 85
     },
     {
@@ -812,31 +955,53 @@
       "match_score": 85
     },
     {
-      "id": "goldman-sachs-group-f3a13325d141",
-      "source_key": "goldman-sachs-group",
-      "fortune_rank": 36,
+      "id": "firstenergy-8d1179ffac5f",
+      "source_key": "firstenergy",
+      "fortune_rank": 307,
       "fortune_500": true,
-      "company": "Goldman Sachs Group",
-      "title": "2028 Summer Analyst Program",
+      "company": "FirstEnergy",
+      "title": "Co-op & Intern Program",
+      "location": "Location not listed",
+      "region": "Global",
+      "opportunity_type": "Co-op",
+      "categories": [
+        "Asset-based lending"
+      ],
+      "tags": [],
+      "summary": "close It is taking longer than expected for this page to load. Also, please review our guide to the application process . All Rights Reserved FirstEnergyCorp.com Contact Us Careers Investors Newsroom Empower Retirees & Alumni Cookie Preferences Privacy Notice Legal Statement…",
+      "grad_status": "No graduation year listed",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "freshman_friendly": false,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://www.firstenergycorp.com/careers/student_opportunities/co-op_intern.html",
+      "external_id": null,
+      "verified_at": "2026-12-22T22:03:26Z",
+      "match_score": 85
+    },
+    {
+      "id": "firstenergy-d8a28fc767d6",
+      "source_key": "firstenergy",
+      "fortune_rank": 307,
+      "fortune_500": true,
+      "company": "FirstEnergy",
+      "title": "Apprenticeship Program",
       "location": "Location not listed",
       "region": "Global",
       "opportunity_type": "Internship",
       "categories": [
-        "Wealth management",
-        "Technical Solutions"
+        "Asset-based lending"
       ],
-      "tags": [
-        "Credit"
-      ],
-      "summary": "What We Do Learn more about how we cultivate and harness world-class intellectual capital and expertise to solve our clients’ most complex challenges. Our Firm We aspire to be the world’s most exceptional financial institution. Our Purpose and Values ABOUT US Our People and…",
+      "tags": [],
+      "summary": "close It is taking longer than expected for this page to load. During their apprenticeships, new hires learn foundational skills from veteran instructors taught in both a classroom and hands-on settings. The program also will offer opportunities for apprentices to develop…",
       "grad_status": "No graduation year listed",
-      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
+      "grad_evidence": "The posting does not state a graduation-year requirement.",
       "freshman_friendly": false,
       "posted_date": null,
       "deadline": null,
-      "url": "https://www.goldmansachs.com/careers/students/programs-and-internships/americas/2028-summer-analyst-program",
+      "url": "https://www.firstenergycorp.com/careers/apprenticeship-program.html",
       "external_id": null,
-      "verified_at": "2026-12-21T02:13:35Z",
+      "verified_at": "2026-12-22T22:03:26Z",
       "match_score": 85
     },
     {
@@ -896,70 +1061,6 @@
       "url": "https://enterpriseproducts.com/careers/early-careers/",
       "external_id": null,
       "verified_at": "2026-12-22T16:52:48Z",
-      "match_score": 85
-    },
-    {
-      "id": "chs-f4be52174c44",
-      "source_key": "chs",
-      "fortune_rank": 130,
-      "fortune_500": true,
-      "company": "CHS",
-      "title": "Business Systems Analyst Intern",
-      "location": "Location",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "IT analyst",
-        "Business analyst",
-        "Data analyst"
-      ],
-      "tags": [
-        "Excel",
-        "Power BI",
-        "AI / ML",
-        "Operations",
-        "Finance"
-      ],
-      "summary": "Today, I strengthened my community Search jobs Keyword Location Radius Radius 5 miles 15 miles 25 miles 35 miles 50 miles Search jobs Business Systems Analyst Intern Location Remote Date posted 12/18/2026 Job ID 25835 Salary range $17.00 - $25.00 /hr Schedule Seasonal Function…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://jobs.chsinc.com/job/inver-grove-heights/business-systems-analyst-intern/34006/104319304368",
-      "external_id": null,
-      "verified_at": "2026-12-21T02:13:49Z",
-      "match_score": 85
-    },
-    {
-      "id": "chs-dc7aa3be24e3",
-      "source_key": "chs",
-      "fortune_rank": 130,
-      "fortune_500": true,
-      "company": "CHS",
-      "title": "82 Results for Internship Jobs",
-      "location": "Location",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Wealth management",
-        "Operations analyst",
-        "IT analyst"
-      ],
-      "tags": [
-        "Operations",
-        "Finance",
-        "Accounting"
-      ],
-      "summary": "Page of 6 Go Show All Farming is our life Learn why we call farming our career, our passion and our life. Watch video Get to know CHS At CHS, we work every day to help America’s farmers be more successful. Our depth of solutions, infrastructure, expertise and global market…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://jobs.chsinc.com/category/internship-jobs/34006/8429904/1",
-      "external_id": null,
-      "verified_at": "2026-12-21T02:13:49Z",
       "match_score": 85
     },
     {
