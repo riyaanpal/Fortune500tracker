@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T03:14:43Z",
+  "updated_at": "2026-12-25T10:45:41Z",
   "eligibility_policy": "2029 explicitly allowed, an allowed range reaches 2029, 'or later' includes 2029, or no graduation year is listed; graduate-level Master's/MBA/PhD/doctoral internships are excluded",
   "degree_policy": "Undergraduate-friendly internships only. Excludes postings specifically branded for Master's, MBA, PhD, doctoral, graduate, or postdoctoral candidates.",
   "expanded_role_policy": "Also searches banking, credit, treasury, corporate finance, FP&A, accounting, financial analyst, and risk-management internships.",
@@ -12,24 +12,11 @@
     "domain directory: Failed request: https://www.50pros.com/fortune500: 404 Client Error: Not Found for url: https://www.50pros.com/fortune500",
     "Fortune contains tied ranks 160, 350; duplicate rank numbers are preserved as separate companies"
   ],
-  "directory_refreshed_at": "2026-12-25T03:10:39Z",
+  "directory_refreshed_at": "2026-12-25T10:41:34Z",
   "companies_scanned_this_run": 50,
   "companies_scanned_last_24h": 218,
-  "companies_failed_last_24h": 39,
+  "companies_failed_last_24h": 40,
   "failed_or_blocked_companies_last_24h": [
-    {
-      "key": "accendra-health",
-      "rank": 407,
-      "company": "Accendra Health",
-      "fortune_500": true,
-      "checked_at": "2026-12-24T03:25:38Z",
-      "status": "no-career-source",
-      "issue_type": "No careers source found",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": null
-    },
     {
       "key": "aig",
       "rank": 172,
@@ -55,6 +42,19 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://allstate.wd5.myworkdayjobs.com/wday/cxs/allstate/allstate_careers/jobs: 429 Client Error: Too Many Requests for url: https://allstate.wd5.myworkdayjobs.com/wday/cxs/allstate/allstate_careers/jobs"
+    },
+    {
+      "key": "ameren",
+      "rank": 466,
+      "company": "Ameren",
+      "fortune_500": true,
+      "checked_at": "2026-12-25T10:45:41Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": "https://ameren.wd1.myworkdayjobs.com/Collegiate",
+      "error": "Failed request: https://ameren.wd1.myworkdayjobs.com/wday/cxs/ameren/Collegiate/jobs: 429 Client Error: Too Many Requests for url: https://ameren.wd1.myworkdayjobs.com/wday/cxs/ameren/Collegiate/jobs"
     },
     {
       "key": "amgen",
@@ -109,56 +109,17 @@
       "error": "Failed request: https://boeing.wd1.myworkdayjobs.com/wday/cxs/boeing/EXTERNAL_CAREERS/jobs: 429 Client Error: Too Many Requests for url: https://boeing.wd1.myworkdayjobs.com/wday/cxs/boeing/EXTERNAL_CAREERS/jobs"
     },
     {
-      "key": "campbell-s",
-      "rank": 413,
-      "company": "Campbell's",
+      "key": "conocophillips",
+      "rank": 75,
+      "company": "ConocoPhillips",
       "fortune_500": true,
-      "checked_at": "2026-12-24T03:25:38Z",
+      "checked_at": "2026-12-25T10:45:41Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": null,
-      "error": "Failed request: https://campbellsoup.wd5.myworkdayjobs.com/wday/cxs/campbellsoup/ExternalCareers_GlobalSite/jobs: 429 Client Error: Too Many Requests for url: https://campbellsoup.wd5.myworkdayjobs.com/wday/cxs/campbellsoup/ExternalCareers_GlobalSite/jobs"
-    },
-    {
-      "key": "centene",
-      "rank": 19,
-      "company": "Centene",
-      "fortune_500": true,
-      "checked_at": "2026-12-24T03:25:38Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://centene.wd5.myworkdayjobs.com/wday/cxs/centene/centene_external/jobs: 429 Client Error: Too Many Requests for url: https://centene.wd5.myworkdayjobs.com/wday/cxs/centene/centene_external/jobs"
-    },
-    {
-      "key": "cigna-group",
-      "rank": 14,
-      "company": "Cigna Group",
-      "fortune_500": true,
-      "checked_at": "2026-12-24T03:25:38Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://cigna.wd5.myworkdayjobs.com/wday/cxs/cigna/cignacareers/jobs: 429 Client Error: Too Many Requests for url: https://cigna.wd5.myworkdayjobs.com/wday/cxs/cigna/cignacareers/jobs"
-    },
-    {
-      "key": "constellation-brands",
-      "rank": 416,
-      "company": "Constellation Brands",
-      "fortune_500": true,
-      "checked_at": "2026-12-24T03:25:38Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://cbrands.wd5.myworkdayjobs.com/wday/cxs/cbrands/CBI_External_Careers/jobs: 429 Client Error: Too Many Requests for url: https://cbrands.wd5.myworkdayjobs.com/wday/cxs/cbrands/CBI_External_Careers/jobs"
+      "error": "Failed request: https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs: 429 Client Error: Too Many Requests for url: https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs"
     },
     {
       "key": "corebridge-financial",
@@ -174,6 +135,19 @@
       "error": "Failed request: https://corebridgefinancial.wd1.myworkdayjobs.com/wday/cxs/corebridgefinancial/CorebridgeFinancial/jobs: 429 Client Error: Too Many Requests for url: https://corebridgefinancial.wd1.myworkdayjobs.com/wday/cxs/corebridgefinancial/CorebridgeFinancial/jobs"
     },
     {
+      "key": "coterra-energy",
+      "rank": 496,
+      "company": "Coterra Energy",
+      "fortune_500": true,
+      "checked_at": "2026-12-25T10:45:41Z",
+      "status": "no-career-source",
+      "issue_type": "No careers source found",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": null
+    },
+    {
       "key": "dick-s-sporting-goods",
       "rank": 258,
       "company": "Dick's Sporting Goods",
@@ -187,17 +161,17 @@
       "error": "Failed request: https://dickssportinggoods.wd1.myworkdayjobs.com/wday/cxs/dickssportinggoods/DSG/jobs: 429 Client Error: Too Many Requests for url: https://dickssportinggoods.wd1.myworkdayjobs.com/wday/cxs/dickssportinggoods/DSG/jobs"
     },
     {
-      "key": "elevance-health",
-      "rank": 18,
-      "company": "Elevance Health",
+      "key": "duke-energy",
+      "rank": 145,
+      "company": "Duke Energy",
       "fortune_500": true,
-      "checked_at": "2026-12-24T03:25:38Z",
+      "checked_at": "2026-12-25T10:45:41Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": null,
-      "error": "Failed request: https://elevancehealth.wd1.myworkdayjobs.com/wday/cxs/elevancehealth/ANT/jobs: 429 Client Error: Too Many Requests for url: https://elevancehealth.wd1.myworkdayjobs.com/wday/cxs/elevancehealth/ANT/jobs"
+      "error": "Failed request: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/search/jobs: 429 Client Error: Too Many Requests for url: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/search/jobs"
     },
     {
       "key": "equinix",
@@ -252,32 +226,6 @@
       "error": "Failed request: https://guardianlife.wd5.myworkdayjobs.com/wday/cxs/guardianlife/Guardian-Life-Careers/jobs: 429 Client Error: Too Many Requests for url: https://guardianlife.wd5.myworkdayjobs.com/wday/cxs/guardianlife/Guardian-Life-Careers/jobs"
     },
     {
-      "key": "home-depot",
-      "rank": 25,
-      "company": "Home Depot",
-      "fortune_500": true,
-      "checked_at": "2026-12-24T03:25:38Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://homedepot.wd5.myworkdayjobs.com/wday/cxs/homedepot/CareerDepot/jobs: 429 Client Error: Too Many Requests for url: https://homedepot.wd5.myworkdayjobs.com/wday/cxs/homedepot/CareerDepot/jobs"
-    },
-    {
-      "key": "ingram-micro-holding",
-      "rank": 90,
-      "company": "Ingram Micro Holding",
-      "fortune_500": true,
-      "checked_at": "2026-12-24T03:25:38Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": "https://careers.ingrammicro.com/en/jobs/",
-      "error": "Failed request: https://ingrammicro.wd5.myworkdayjobs.com/wday/cxs/ingrammicro/IngramMicro/jobs: 429 Client Error: Too Many Requests for url: https://ingrammicro.wd5.myworkdayjobs.com/wday/cxs/ingrammicro/IngramMicro/jobs"
-    },
-    {
       "key": "international-business-machines",
       "rank": 66,
       "company": "International Business Machines",
@@ -295,13 +243,26 @@
       "rank": 456,
       "company": "J.M. Smucker",
       "fortune_500": true,
-      "checked_at": "2026-12-25T03:14:43Z",
+      "checked_at": "2026-12-25T10:45:41Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://smucker.wd5.myworkdayjobs.com/wday/cxs/smucker/US_External_Careers/jobs: 429 Client Error: Too Many Requests for url: https://smucker.wd5.myworkdayjobs.com/wday/cxs/smucker/US_External_Careers/jobs"
+    },
+    {
+      "key": "land-o-lakes",
+      "rank": 273,
+      "company": "Land O'Lakes",
+      "fortune_500": true,
+      "checked_at": "2026-12-25T10:45:41Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://landolakes.wd1.myworkdayjobs.com/wday/cxs/landolakes/LandOLakes/jobs: 429 Client Error: Too Many Requests for url: https://landolakes.wd1.myworkdayjobs.com/wday/cxs/landolakes/LandOLakes/jobs"
     },
     {
       "key": "loews",
@@ -343,6 +304,32 @@
       "error": null
     },
     {
+      "key": "nasdaq",
+      "rank": 470,
+      "company": "Nasdaq",
+      "fortune_500": true,
+      "checked_at": "2026-12-25T10:45:41Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site",
+      "error": "Failed request: https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_External_Site/jobs: 429 Client Error: Too Many Requests for url: https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_External_Site/jobs"
+    },
+    {
+      "key": "oneok",
+      "rank": 138,
+      "company": "Oneok",
+      "fortune_500": true,
+      "checked_at": "2026-12-25T10:45:41Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://oneok.wd1.myworkdayjobs.com/wday/cxs/oneok/ONEOK/jobs: 429 Client Error: Too Many Requests for url: https://oneok.wd1.myworkdayjobs.com/wday/cxs/oneok/ONEOK/jobs"
+    },
+    {
       "key": "ovintiv",
       "rank": 447,
       "company": "Ovintiv",
@@ -382,6 +369,19 @@
       "error": "Failed request: https://prologis.wd5.myworkdayjobs.com/wday/cxs/prologis/Prologis_External_Careers/jobs: 429 Client Error: Too Many Requests for url: https://prologis.wd5.myworkdayjobs.com/wday/cxs/prologis/Prologis_External_Careers/jobs"
     },
     {
+      "key": "prudential-financial",
+      "rank": 78,
+      "company": "Prudential Financial",
+      "fortune_500": true,
+      "checked_at": "2026-12-25T10:45:41Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://pru.wd5.myworkdayjobs.com/wday/cxs/pru/Careers/jobs: 429 Client Error: Too Many Requests for url: https://pru.wd5.myworkdayjobs.com/wday/cxs/pru/Careers/jobs"
+    },
+    {
       "key": "pultegroup",
       "rank": 256,
       "company": "PulteGroup",
@@ -408,6 +408,19 @@
       "error": "Failed request: https://qvc.wd5.myworkdayjobs.com/wday/cxs/qvc/QRG/jobs: 429 Client Error: Too Many Requests for url: https://qvc.wd5.myworkdayjobs.com/wday/cxs/qvc/QRG/jobs"
     },
     {
+      "key": "roper-technologies",
+      "rank": 487,
+      "company": "Roper Technologies",
+      "fortune_500": true,
+      "checked_at": "2026-12-25T10:45:41Z",
+      "status": "no-career-source",
+      "issue_type": "No careers source found",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": null
+    },
+    {
       "key": "solventum",
       "rank": 468,
       "company": "Solventum",
@@ -425,7 +438,7 @@
       "rank": 35,
       "company": "Somnigroup International",
       "fortune_500": true,
-      "checked_at": "2026-12-25T03:14:43Z",
+      "checked_at": "2026-12-25T10:45:41Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
@@ -525,9 +538,9 @@
       "error": "Failed request: https://zoetis.wd5.myworkdayjobs.com/wday/cxs/zoetis/zoetis/jobs: 429 Client Error: Too Many Requests for url: https://zoetis.wd5.myworkdayjobs.com/wday/cxs/zoetis/zoetis/jobs"
     }
   ],
-  "companies_with_eligible_jobs": 14,
+  "companies_with_eligible_jobs": 11,
   "estimated_full_cycle_hours": 10.2,
-  "opportunity_count": 41,
+  "opportunity_count": 20,
   "opportunities": [
     {
       "id": "capital-one-financial-712b3c70464b",
@@ -561,39 +574,6 @@
       "match_score": 85
     },
     {
-      "id": "salesforce-a42debff868d",
-      "source_key": "salesforce",
-      "fortune_rank": 114,
-      "fortune_500": true,
-      "company": "Salesforce",
-      "title": "Summer 2027 Intern - Finance Operations Associate",
-      "location": "Indiana - Indianapolis",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Data analyst",
-        "Corporate finance",
-        "Business analyst"
-      ],
-      "tags": [
-        "Python",
-        "Excel",
-        "Tableau",
-        "Power BI",
-        "AI / ML"
-      ],
-      "summary": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. About Futureforce University Recruiting Our Futureforce University Recruiting program is dedicated to attracting, retaining and…",
-      "grad_status": "2029 eligible",
-      "grad_evidence": "g a Bachelor Degree in Finance, Accounting, Economics, Business, Data Analytics, or a related field Returning to school after Summer 2027 to complete your degree Enrolled in…",
-      "freshman_friendly": true,
-      "posted_date": "2026-12-16",
-      "deadline": null,
-      "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1",
-      "external_id": "JR359638",
-      "verified_at": "2026-12-23T17:25:15Z",
-      "match_score": 90
-    },
-    {
       "id": "capital-one-financial-a7af7a7120d1",
       "source_key": "capital-one-financial",
       "fortune_rank": 63,
@@ -620,98 +600,6 @@
       "external_id": "R1007531",
       "verified_at": "2026-12-23T23:06:21Z",
       "match_score": 85
-    },
-    {
-      "id": "salesforce-fa8111c8d4bb",
-      "source_key": "salesforce",
-      "fortune_rank": 114,
-      "fortune_500": true,
-      "company": "Salesforce",
-      "title": "Summer 2027 Intern - Q2C Innovation",
-      "location": "Indiana - Indianapolis",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Business analyst",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "SQL",
-        "AI / ML",
-        "Product",
-        "Strategy",
-        "Operations"
-      ],
-      "summary": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. About Futureforce University Recruiting Our Futureforce University Recruiting program is dedicated to attracting, retaining and…",
-      "grad_status": "2029 eligible",
-      "grad_evidence": "lor’s Degree in Business, Information Systems, Operations, Engineering, Finance, or a related field Returning to school after Summer 2027 to complete your degree Enrolled in…",
-      "freshman_friendly": true,
-      "posted_date": "2026-12-10",
-      "deadline": "2026-12-26",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Q2C-Innovation_JR366377",
-      "external_id": "JR366377",
-      "verified_at": "2026-12-23T17:25:15Z",
-      "match_score": 90
-    },
-    {
-      "id": "salesforce-f68d4816fcd5",
-      "source_key": "salesforce",
-      "fortune_rank": 114,
-      "fortune_500": true,
-      "company": "Salesforce",
-      "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
-      "location": "California - San Francisco",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Python",
-        "Cloud",
-        "AI / ML",
-        "Operations"
-      ],
-      "summary": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. About Futureforce University Recruiting Our Futureforce University Recruiting program is dedicated to attracting, retaining and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
-      "freshman_friendly": false,
-      "posted_date": "2026-12-10",
-      "deadline": null,
-      "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-1",
-      "external_id": "JR364927",
-      "verified_at": "2026-12-23T17:25:15Z",
-      "match_score": 85
-    },
-    {
-      "id": "salesforce-d912b14a4244",
-      "source_key": "salesforce",
-      "fortune_rank": 114,
-      "fortune_500": true,
-      "company": "Salesforce",
-      "title": "Summer 2027 Intern - Demand & Delivery",
-      "location": "Indiana - Indianapolis",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Product management",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "AI / ML",
-        "Product",
-        "Strategy"
-      ],
-      "summary": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. About Futureforce University Recruiting Our Futureforce University Recruiting program is dedicated to attracting, retaining and…",
-      "grad_status": "2029 eligible",
-      "grad_evidence": "ree in Business, Economics, Information Systems, Engineering, Computer Science, or a related field. Returning to school after Summer 2027 to complete your degree Enrolled in…",
-      "freshman_friendly": true,
-      "posted_date": "2026-12-10",
-      "deadline": "2026-12-26",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Demand---Delivery-Intern_JR370170",
-      "external_id": "JR370170",
-      "verified_at": "2026-12-23T17:25:15Z",
-      "match_score": 90
     },
     {
       "id": "capital-one-financial-a172bacaf306",
@@ -807,36 +695,6 @@
       "match_score": 85
     },
     {
-      "id": "salesforce-68087b8a9a6c",
-      "source_key": "salesforce",
-      "fortune_rank": 114,
-      "fortune_500": true,
-      "company": "Salesforce",
-      "title": "Internship- Sales or Solution Engineering Paths-Copenhagen",
-      "location": "Denmark - Copenhagen",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Solutions Engineer",
-        "Tech consulting",
-        "Technical Solutions"
-      ],
-      "tags": [
-        "AI / ML",
-        "Product"
-      ],
-      "summary": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. About Futureforce University Recruiting Our Futureforce University Recruiting program is dedicated to attracting, retaining and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Denmark---Copenhagen/Internship--Sales-or-Solution-Engineering-Paths-Copenhagen_JR335115",
-      "external_id": "JR335115",
-      "verified_at": "2026-12-23T17:25:16Z",
-      "match_score": 85
-    },
-    {
       "id": "valero-energy-ac21abc6c4fd",
       "source_key": "valero-energy",
       "fortune_rank": 40,
@@ -923,7 +781,7 @@
       "deadline": null,
       "url": "https://www.mondelezinternational.com/news/careers-meet-olya-zinovieva/",
       "external_id": null,
-      "verified_at": "2026-12-25T03:10:43Z",
+      "verified_at": "2026-12-25T10:41:40Z",
       "match_score": 85
     },
     {
@@ -956,390 +814,64 @@
       "match_score": 85
     },
     {
-      "id": "hormel-foods-6979850c34dd",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
+      "id": "keurig-dr-pepper-1f8b6d4c8fa0",
+      "source_key": "keurig-dr-pepper",
+      "fortune_rank": 268,
       "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Supply Chain Internship",
-      "location": "Location not listed",
+      "company": "Keurig Dr Pepper",
+      "title": "Fall 2027 Co-op - Quality Data Analytics",
+      "location": "Location",
       "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Operations analyst",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "Preferred major(s): Supply Chain Management Preferred GPA: Minimum 2.7 cumulative, preferred 3.0 cumulative Length of program: 3-month summer internship Need Something Else? More Internship Opportunities Questions View All FAQs Go Contact Us Go",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/supply-chain-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-23T17:24:22Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-ce3807904c98",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "R&D Product Development Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Product management",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product",
-        "Operations",
-        "Accounting"
-      ],
-      "summary": "Preferred major(s): Food Science or another related field Preferred GPA: Minimum 3.0 cumulative Length of program: 3-month summer internship Need Something Else? More Internship Opportunities Questions View All FAQs Go Contact Us Go",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/rd-product-development-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-23T17:24:25Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-def3a6809eb0",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "R&D Packaging Engineering Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "Preferred major(s): Packaging Engineering Preferred GPA: Minimum 3.0 cumulative Length of program: 3-month summer internship or 6-month co-op Need Something Else? More Internship Opportunities Questions View All FAQs Go Contact Us Go",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/rd-packaging-engineering-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-23T17:24:25Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-fcc911fdbecc",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Production Management Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product",
-        "Operations"
-      ],
-      "summary": "< Ask & Answer Internship Opportunities Explore This Section Behind the Label Company & General Charitable Giving & Donations Coupons, Samples & Recipes Food Prep, Safety & Storage Product Availability Social Responsibility Internship Opportunities Production Management…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/production-management-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-23T17:24:22Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-45f0af090889",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Marketing Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "< Ask & Answer Internship Opportunities Explore This Section Behind the Label Company & General Charitable Giving & Donations Coupons, Samples & Recipes Food Prep, Safety & Storage Product Availability Social Responsibility Internship Opportunities Marketing Internship Tags…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/marketing-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-23T17:24:19Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-d3ffbfeee034",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Maintenance Engineering Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "Preferred major(s): Mechanical Engineering, Electrical Engineering, Civil Engineering, or a related engineering field Preferred GPA: Minimum 2.7 cumulative Length of program: 3-month summer internship or 6-month co-op Need Something Else?",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/maintenance-engineering-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-23T17:24:22Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-440dfc2ff788",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Live Production Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "< Ask & Answer Internship Opportunities Explore This Section Behind the Label Company & General Charitable Giving & Donations Coupons, Samples & Recipes Food Prep, Safety & Storage Product Availability Social Responsibility Internship Opportunities Live Production Internship…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/live-production-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-23T17:24:23Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-f4c280645704",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Internship Opportunities",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product",
-        "Strategy",
-        "Operations",
-        "Accounting"
-      ],
-      "summary": "< Working at Hormel Foods Internship Opportunities Apply Now Explore This Section Our Culture Employee Resource Groups Military Recruitment History with U.S. Military Our Hometown Working at Hormel Foods Internship Opportunities Our Locations World Headquarters – Austin, MN…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/careers/career-center/internship-opportunities/",
-      "external_id": null,
-      "verified_at": "2026-12-23T17:24:19Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-00c20d33c5c0",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Insights & Analytics Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
+      "opportunity_type": "Co-op",
       "categories": [
         "Data analyst",
         "Asset-based lending"
       ],
       "tags": [
-        "Product"
+        "SQL",
+        "Excel",
+        "Power BI"
       ],
-      "summary": "Will gain exposure to and understanding of consumer and customer research components of category and brand thought leadership initiatives, analyzing various data/information sources to develop recommendations for brand growth opportunities",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/insights-analytics-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-23T17:24:25Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-48ff69caea2f",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Information Technology Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "IT analyst",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "Preferred major(s): Management of Information Systems (MIS) or related field Preferred GPA: Minimum 3.0 cumulative Length of program: 3-month summer internship Need Something Else? More Internship Opportunities Questions View All FAQs Go Contact Us Go",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/information-technology-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-23T17:24:25Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-62dcb4e134fc",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Industrial Engineering Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product",
-        "Operations"
-      ],
-      "summary": "Identify improvements to work methods by reviewing the methods and analyzing potential method/design changes. Analyze operations and create AutoCAD layouts. Evaluate downtimes and methods to increase efficiency. Evaluate, recommend and install new equipment and layouts",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/industrial-engineering-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-23T17:24:22Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-1ac843a64258",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Hormel Foods Recognized for Having One of the Nation’s Top Internship Programs",
-      "location": "Austin , Minn.",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [],
-      "summary": "< Press Releases Company Explore This Section Press Releases Awards & Recognition Brands Company Responsibility Events Performance Innovation News Awards & Recognition Brands Company Responsibility Events Performance Innovation Media Resources Hormel Foods Recognized for Having…",
+      "summary": "You will be working in a fast-paced, highly technical environment that produces some of KDP’s most popular beverages. Each co-op will lead high-impact projects and will be provided with opportunities to grow professionally. Come learn what it takes to succeed at an…",
       "grad_status": "No graduation year listed",
       "grad_evidence": "School enrollment is required, but no graduation year is stated.",
       "freshman_friendly": false,
       "posted_date": null,
       "deadline": null,
-      "url": "https://www.hormelfoods.com/newsroom/press-releases/hormel-foods-recognized-for-having-one-of-the-nations-top-internship-programs/",
+      "url": "https://careers.keurigdrpepper.com/en/job/frisco/fall-2027-co-op-quality-data-analytics/42849/104914485200",
       "external_id": null,
-      "verified_at": "2026-12-23T17:24:19Z",
+      "verified_at": "2026-12-25T10:42:26Z",
       "match_score": 85
     },
     {
-      "id": "hormel-foods-788d5e3f503c",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
+      "id": "keurig-dr-pepper-c4e10adc558d",
+      "source_key": "keurig-dr-pepper",
+      "fortune_rank": 268,
       "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Foodservice Sales Internship",
-      "location": "Location not listed",
+      "company": "Keurig Dr Pepper",
+      "title": "Fall 2027 Co-op - Manufacturing Quality Systems",
+      "location": "Location",
       "region": "Global",
-      "opportunity_type": "Internship",
+      "opportunity_type": "Co-op",
       "categories": [
         "Asset-based lending"
       ],
       "tags": [
+        "SQL",
+        "Excel",
+        "Power BI",
+        "AI / ML",
         "Product"
       ],
-      "summary": "Preferred major(s): Marketing, Professional Selling, Agribusiness, Business Administration, Hospitality or Hotel/Restaurant Management or relevant degree program Preferred GPA: Minimum 3.0 cumulative Length of program: 3-month summer internship Need Something Else?",
+      "summary": "You will be working in a fast-paced, highly technical environment that produces some of KDP’s most popular beverages. Each co-op will lead high-impact projects and will be provided with opportunities to grow professionally. Come learn what it takes to succeed at an…",
       "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
+      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
       "freshman_friendly": false,
       "posted_date": null,
       "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/foodservice-sales-internship/",
+      "url": "https://careers.keurigdrpepper.com/en/job/irving/fall-2027-co-op-manufacturing-quality-systems/42849/104914485184",
       "external_id": null,
-      "verified_at": "2026-12-23T17:24:22Z",
-      "match_score": 85
-    },
-    {
-      "id": "hormel-foods-cd84bb756d5a",
-      "source_key": "hormel-foods",
-      "fortune_rank": 363,
-      "fortune_500": true,
-      "company": "Hormel Foods",
-      "title": "Food Safety & Quality Internship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product"
-      ],
-      "summary": "This includes supporting management in the implementation of food safety and food quality processes and procedures. Preferred major(s): Food Science, Animal Science, Agricultural Business, Management, or related field Preferred GPA: Minimum 2.7 cumulative Length of program:…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.hormelfoods.com/ask-and-answer/food-safety-quality-internship/",
-      "external_id": null,
-      "verified_at": "2026-12-23T17:24:22Z",
+      "verified_at": "2026-12-25T10:42:25Z",
       "match_score": 85
     },
     {
@@ -1485,98 +1017,6 @@
       "match_score": 90
     },
     {
-      "id": "ey-1ff87bbc7ec2",
-      "source_key": "ey",
-      "fortune_rank": null,
-      "fortune_500": false,
-      "company": "EY",
-      "title": "Internship Valuation, Modeling & Economics - Amsterdam",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Corporate finance",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "AI / ML",
-        "Strategy",
-        "Finance",
-        "Accounting"
-      ],
-      "summary": "Show More Internship Valuation, Modeling & Economics - Amsterdam 1770467 NLD-Rotterdam apply _________ De startdatum is februari of maart 2027 (overleg mogelijk) voor een periode van vier maanden (fulltime). At EY, we’re all in to shape your future with confidence",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://eyglobal.yello.co/jobs/YqUqfTa5NDeE_DlYNNYVtA?job_board_id=c1riT--B2O-KySgYWsZO1Q",
-      "external_id": null,
-      "verified_at": "2026-12-23T17:23:48Z",
-      "match_score": 85
-    },
-    {
-      "id": "ey-2576a38e6e91",
-      "source_key": "ey",
-      "fortune_rank": null,
-      "fortune_500": false,
-      "company": "EY",
-      "title": "Internship Transaction Diligence | EY-Parthenon | Stockholm & Gothenburg",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "AI / ML",
-        "Strategy",
-        "Finance",
-        "Accounting"
-      ],
-      "summary": "Show More Internship Transaction Diligence | EY-Parthenon | Stockholm & Gothenburg 1770578 SWE-Göteborg, SWE-Stockholm apply ________ At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://eyglobal.yello.co/jobs/sOwqdYs4r0soL1wMOwZkvw?job_board_id=c1riT--B2O-KySgYWsZO1Q",
-      "external_id": null,
-      "verified_at": "2026-12-23T17:23:49Z",
-      "match_score": 85
-    },
-    {
-      "id": "ey-ccba4e76c191",
-      "source_key": "ey",
-      "fortune_rank": null,
-      "fortune_500": false,
-      "company": "EY",
-      "title": "Intern - Tax, Corporate Governance & Compliance (Summer 2027)",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Excel",
-        "AI / ML",
-        "Strategy",
-        "Finance",
-        "Accounting"
-      ],
-      "summary": "Show More Intern - Tax, Corporate Governance & Compliance (Summer 2027) 1772197 SGP-Singapore apply ________ At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://eyglobal.yello.co/jobs/9S7eXnOWFRDuXyDsIB9HnQ?job_board_id=c1riT--B2O-KySgYWsZO1Q",
-      "external_id": null,
-      "verified_at": "2026-12-23T17:23:49Z",
-      "match_score": 85
-    },
-    {
       "id": "capital-one-financial-42c9917ee8c3",
       "source_key": "capital-one-financial",
       "fortune_rank": 63,
@@ -1671,39 +1111,6 @@
       "url": "https://jobs.chsinc.com/category/internship-jobs/34006/8429904/1",
       "external_id": null,
       "verified_at": "2026-12-24T10:41:28Z",
-      "match_score": 85
-    },
-    {
-      "id": "boston-consulting-group-bcg-8e598938abbf",
-      "source_key": "bcg",
-      "fortune_rank": null,
-      "fortune_500": false,
-      "company": "Boston Consulting Group (BCG)",
-      "title": "Internship Opportunities",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Tech consulting",
-        "Risk management",
-        "Product management"
-      ],
-      "tags": [
-        "Product",
-        "Operations",
-        "Finance",
-        "Treasury",
-        "Risk"
-      ],
-      "summary": "Internship Opportunities As a consulting intern, you’ll collaborate with a diverse team to solve our clients’ problems, benefitting from our world-class learning and development programs. You can also build a solid foundation from which to apply for a full-time consulting role…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://careers.bcg.com/global/en/internship-opportunities",
-      "external_id": null,
-      "verified_at": "2026-12-23T17:24:52Z",
       "match_score": 85
     },
     {
