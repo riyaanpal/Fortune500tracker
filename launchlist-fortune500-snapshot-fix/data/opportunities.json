@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:04:09Z",
+  "updated_at": "2026-12-25T03:14:43Z",
   "eligibility_policy": "2029 explicitly allowed, an allowed range reaches 2029, 'or later' includes 2029, or no graduation year is listed; graduate-level Master's/MBA/PhD/doctoral internships are excluded",
   "degree_policy": "Undergraduate-friendly internships only. Excludes postings specifically branded for Master's, MBA, PhD, doctoral, graduate, or postdoctoral candidates.",
   "expanded_role_policy": "Also searches banking, credit, treasury, corporate finance, FP&A, accounting, financial analyst, and risk-management internships.",
@@ -12,10 +12,10 @@
     "domain directory: Failed request: https://www.50pros.com/fortune500: 404 Client Error: Not Found for url: https://www.50pros.com/fortune500",
     "Fortune contains tied ranks 160, 350; duplicate rank numbers are preserved as separate companies"
   ],
-  "directory_refreshed_at": "2026-12-24T23:00:04Z",
+  "directory_refreshed_at": "2026-12-25T03:10:39Z",
   "companies_scanned_this_run": 50,
   "companies_scanned_last_24h": 218,
-  "companies_failed_last_24h": 38,
+  "companies_failed_last_24h": 39,
   "failed_or_blocked_companies_last_24h": [
     {
       "key": "accendra-health",
@@ -31,6 +31,32 @@
       "error": null
     },
     {
+      "key": "aig",
+      "rank": 172,
+      "company": "AIG",
+      "fortune_500": true,
+      "checked_at": "2026-12-25T03:14:43Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": "https://aig.wd1.myworkdayjobs.com/early_careers",
+      "error": "Failed request: https://aig.wd1.myworkdayjobs.com/wday/cxs/aig/early_careers/jobs: 429 Client Error: Too Many Requests for url: https://aig.wd1.myworkdayjobs.com/wday/cxs/aig/early_careers/jobs"
+    },
+    {
+      "key": "allstate",
+      "rank": 64,
+      "company": "Allstate",
+      "fortune_500": true,
+      "checked_at": "2026-12-25T03:14:43Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://allstate.wd5.myworkdayjobs.com/wday/cxs/allstate/allstate_careers/jobs: 429 Client Error: Too Many Requests for url: https://allstate.wd5.myworkdayjobs.com/wday/cxs/allstate/allstate_careers/jobs"
+    },
+    {
       "key": "amgen",
       "rank": 129,
       "company": "Amgen",
@@ -44,19 +70,6 @@
       "error": "Failed request: https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs: 429 Client Error: Too Many Requests for url: https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs"
     },
     {
-      "key": "andersons",
-      "rank": 397,
-      "company": "Andersons",
-      "fortune_500": true,
-      "checked_at": "2026-12-23T23:08:36Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://andersonsinc.wd1.myworkdayjobs.com/wday/cxs/andersonsinc/TheAndersonsCareers/jobs: 429 Client Error: Too Many Requests for url: https://andersonsinc.wd1.myworkdayjobs.com/wday/cxs/andersonsinc/TheAndersonsCareers/jobs"
-    },
-    {
       "key": "auto-owners-insurance",
       "rank": 241,
       "company": "Auto-Owners Insurance",
@@ -68,19 +81,6 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://aoins.wd5.myworkdayjobs.com/wday/cxs/aoins/AutoOwners/jobs: 429 Client Error: Too Many Requests for url: https://aoins.wd5.myworkdayjobs.com/wday/cxs/aoins/AutoOwners/jobs"
-    },
-    {
-      "key": "baxter-international",
-      "rank": 382,
-      "company": "Baxter International",
-      "fortune_500": true,
-      "checked_at": "2026-12-23T23:08:36Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://baxter.wd1.myworkdayjobs.com/wday/cxs/baxter/baxter/jobs: 429 Client Error: Too Many Requests for url: https://baxter.wd1.myworkdayjobs.com/wday/cxs/baxter/baxter/jobs"
     },
     {
       "key": "biogen",
@@ -122,19 +122,6 @@
       "error": "Failed request: https://campbellsoup.wd5.myworkdayjobs.com/wday/cxs/campbellsoup/ExternalCareers_GlobalSite/jobs: 429 Client Error: Too Many Requests for url: https://campbellsoup.wd5.myworkdayjobs.com/wday/cxs/campbellsoup/ExternalCareers_GlobalSite/jobs"
     },
     {
-      "key": "carrier-global",
-      "rank": 212,
-      "company": "Carrier Global",
-      "fortune_500": true,
-      "checked_at": "2026-12-23T23:08:36Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://carrier.wd5.myworkdayjobs.com/wday/cxs/carrier/jobs/jobs: 429 Client Error: Too Many Requests for url: https://carrier.wd5.myworkdayjobs.com/wday/cxs/carrier/jobs/jobs"
-    },
-    {
       "key": "centene",
       "rank": 19,
       "company": "Centene",
@@ -159,19 +146,6 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://cigna.wd5.myworkdayjobs.com/wday/cxs/cigna/cignacareers/jobs: 429 Client Error: Too Many Requests for url: https://cigna.wd5.myworkdayjobs.com/wday/cxs/cigna/cignacareers/jobs"
-    },
-    {
-      "key": "comfort-systems-usa",
-      "rank": 440,
-      "company": "Comfort Systems USA",
-      "fortune_500": true,
-      "checked_at": "2026-12-23T23:08:36Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": "https://comfortsystemsusa.com/careers/",
-      "error": "Failed request: https://comfortsystemsusa.wd1.myworkdayjobs.com/wday/cxs/comfortsystemsusa/Corpcareers/jobs: 429 Client Error: Too Many Requests for url: https://comfortsystemsusa.wd1.myworkdayjobs.com/wday/cxs/comfortsystemsusa/Corpcareers/jobs"
     },
     {
       "key": "constellation-brands",
@@ -200,6 +174,19 @@
       "error": "Failed request: https://corebridgefinancial.wd1.myworkdayjobs.com/wday/cxs/corebridgefinancial/CorebridgeFinancial/jobs: 429 Client Error: Too Many Requests for url: https://corebridgefinancial.wd1.myworkdayjobs.com/wday/cxs/corebridgefinancial/CorebridgeFinancial/jobs"
     },
     {
+      "key": "dick-s-sporting-goods",
+      "rank": 258,
+      "company": "Dick's Sporting Goods",
+      "fortune_500": true,
+      "checked_at": "2026-12-25T03:14:43Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://dickssportinggoods.wd1.myworkdayjobs.com/wday/cxs/dickssportinggoods/DSG/jobs: 429 Client Error: Too Many Requests for url: https://dickssportinggoods.wd1.myworkdayjobs.com/wday/cxs/dickssportinggoods/DSG/jobs"
+    },
+    {
       "key": "elevance-health",
       "rank": 18,
       "company": "Elevance Health",
@@ -224,19 +211,6 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://equinix.wd1.myworkdayjobs.com/wday/cxs/equinix/External/jobs: 429 Client Error: Too Many Requests for url: https://equinix.wd1.myworkdayjobs.com/wday/cxs/equinix/External/jobs"
-    },
-    {
-      "key": "fidelity-national-information-fis",
-      "rank": 406,
-      "company": "Fidelity National Information (FIS)",
-      "fortune_500": true,
-      "checked_at": "2026-12-23T23:08:36Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": "https://careers.fisglobal.com/us/en/search-results",
-      "error": "Failed request: https://fis.wd5.myworkdayjobs.com/wday/cxs/fis/SearchJobs/jobs: 429 Client Error: Too Many Requests for url: https://fis.wd5.myworkdayjobs.com/wday/cxs/fis/SearchJobs/jobs"
     },
     {
       "key": "ge-healthcare",
@@ -304,11 +278,24 @@
       "error": "Failed request: https://ingrammicro.wd5.myworkdayjobs.com/wday/cxs/ingrammicro/IngramMicro/jobs: 429 Client Error: Too Many Requests for url: https://ingrammicro.wd5.myworkdayjobs.com/wday/cxs/ingrammicro/IngramMicro/jobs"
     },
     {
+      "key": "international-business-machines",
+      "rank": 66,
+      "company": "International Business Machines",
+      "fortune_500": true,
+      "checked_at": "2026-12-25T03:14:43Z",
+      "status": "no-career-source",
+      "issue_type": "No careers source found",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": null
+    },
+    {
       "key": "smucker",
       "rank": 456,
       "company": "J.M. Smucker",
       "fortune_500": true,
-      "checked_at": "2026-12-24T23:04:09Z",
+      "checked_at": "2026-12-25T03:14:43Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
@@ -341,6 +328,19 @@
       "adapter": "discovery",
       "careers_url": "https://medline.wd5.myworkdayjobs.com/Medline",
       "error": "Failed request: https://medline.wd5.myworkdayjobs.com/wday/cxs/medline/Medline/jobs: 429 Client Error: Too Many Requests for url: https://medline.wd5.myworkdayjobs.com/wday/cxs/medline/Medline/jobs"
+    },
+    {
+      "key": "msd",
+      "rank": 68,
+      "company": "MSD",
+      "fortune_500": true,
+      "checked_at": "2026-12-25T03:14:43Z",
+      "status": "no-career-source",
+      "issue_type": "No careers source found",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": null
     },
     {
       "key": "ovintiv",
@@ -425,7 +425,7 @@
       "rank": 35,
       "company": "Somnigroup International",
       "fortune_500": true,
-      "checked_at": "2026-12-24T23:04:09Z",
+      "checked_at": "2026-12-25T03:14:43Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
@@ -447,17 +447,17 @@
       "error": "Failed request: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
     },
     {
-      "key": "ups",
-      "rank": 48,
-      "company": "UPS",
+      "key": "taylor-morrison-home",
+      "rank": 483,
+      "company": "Taylor Morrison Home",
       "fortune_500": true,
-      "checked_at": "2026-12-23T23:08:36Z",
-      "status": "no-career-source",
-      "issue_type": "No careers source found",
+      "checked_at": "2026-12-25T03:14:43Z",
+      "status": "error",
+      "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": null,
-      "error": null
+      "error": "Failed request: https://taylormorrison.wd1.myworkdayjobs.com/wday/cxs/taylormorrison/TaylorMorrisonCareers/jobs: 429 Client Error: Too Many Requests for url: https://taylormorrison.wd1.myworkdayjobs.com/wday/cxs/taylormorrison/TaylorMorrisonCareers/jobs"
     },
     {
       "key": "vf",
@@ -471,6 +471,19 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://vfc.wd5.myworkdayjobs.com/wday/cxs/vfc/vfc_careers/jobs: 429 Client Error: Too Many Requests for url: https://vfc.wd5.myworkdayjobs.com/wday/cxs/vfc/vfc_careers/jobs"
+    },
+    {
+      "key": "vistra",
+      "rank": 251,
+      "company": "Vistra",
+      "fortune_500": true,
+      "checked_at": "2026-12-25T03:14:43Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://vst.wd5.myworkdayjobs.com/wday/cxs/vst/vistra_careers/jobs: 429 Client Error: Too Many Requests for url: https://vst.wd5.myworkdayjobs.com/wday/cxs/vst/vistra_careers/jobs"
     },
     {
       "key": "voya-financial",
@@ -512,9 +525,9 @@
       "error": "Failed request: https://zoetis.wd5.myworkdayjobs.com/wday/cxs/zoetis/zoetis/jobs: 429 Client Error: Too Many Requests for url: https://zoetis.wd5.myworkdayjobs.com/wday/cxs/zoetis/zoetis/jobs"
     }
   ],
-  "companies_with_eligible_jobs": 16,
+  "companies_with_eligible_jobs": 14,
   "estimated_full_cycle_hours": 10.2,
-  "opportunity_count": 67,
+  "opportunity_count": 41,
   "opportunities": [
     {
       "id": "capital-one-financial-712b3c70464b",
@@ -545,33 +558,6 @@
       "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Associate--Students---Grads-Analyst-Program-Operations_R1008049-1",
       "external_id": "R1008049",
       "verified_at": "2026-12-23T23:06:12Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-32b6f3592da0",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman-Jason Courtney",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-12-17",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman-Jason-Courntey_JR100496",
-      "external_id": "JR100496",
-      "verified_at": "2026-12-23T10:15:03Z",
       "match_score": 85
     },
     {
@@ -606,33 +592,6 @@
       "external_id": "JR359638",
       "verified_at": "2026-12-23T17:25:15Z",
       "match_score": 90
-    },
-    {
-      "id": "primoris-services-ad06c76d77b6",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman-Cody T",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-12-14",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman-Cody-T_JR102962",
-      "external_id": "JR102962",
-      "verified_at": "2026-12-23T10:15:02Z",
-      "match_score": 85
     },
     {
       "id": "capital-one-financial-a7af7a7120d1",
@@ -816,33 +775,6 @@
       "match_score": 85
     },
     {
-      "id": "primoris-services-bcb1ee7c51c5",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All Level Lineman, Apprentice, & Foreman-Robin Radney",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-12-07",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Lineman--Apprentice----Foreman-Robin-Radney_JR103433",
-      "external_id": "JR103433",
-      "verified_at": "2026-12-23T10:15:02Z",
-      "match_score": 85
-    },
-    {
       "id": "capital-one-financial-b86a71714d4c",
       "source_key": "capital-one-financial",
       "fortune_rank": 63,
@@ -902,577 +834,6 @@
       "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Denmark---Copenhagen/Internship--Sales-or-Solution-Engineering-Paths-Copenhagen_JR335115",
       "external_id": "JR335115",
       "verified_at": "2026-12-23T17:25:16Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-e7af3cd47962",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "Field Engineer Intern",
-      "location": "Nationwide",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Risk management",
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Excel",
-        "Operations",
-        "Risk",
-        "Accounting"
-      ],
-      "summary": "Job Overview: JOB OVERVIEW: Primoris Renewable Energy is currently seeking Field Engineer Interns to join our team. This position will be a site-based role. Administers daily operations of project site under supervision of Trade Superintendent, Project Engineer, Project Manager…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Nationwide/Field-Engineer-Intern_JR102285",
-      "external_id": "JR102285",
-      "verified_at": "2026-12-23T10:15:01Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-90e5b871604a",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman-Shannon H",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman-Shannon-H_JR101398",
-      "external_id": "JR101398",
-      "verified_at": "2026-12-23T10:15:02Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-5b96d55b75a7",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman-Royce Mccrary",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman-Royce-Mccrary_JR100538",
-      "external_id": "JR100538",
-      "verified_at": "2026-12-23T10:15:03Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-817e1513ed42",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman-Marcus M",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman-Marcus-M_JR101454",
-      "external_id": "JR101454",
-      "verified_at": "2026-12-23T10:15:02Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-d8de10c32719",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman-Jeff Jarrell",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman-Jeff-Jarrell_JR100805",
-      "external_id": "JR100805",
-      "verified_at": "2026-12-23T10:15:02Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-262f1e709681",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman-Danny M",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman-Danny-M_JR101685",
-      "external_id": "JR101685",
-      "verified_at": "2026-12-23T10:15:02Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-b6c76d1798ac",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman-Billy Pratt",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman-Billy-Pratt_JR101169",
-      "external_id": "JR101169",
-      "verified_at": "2026-12-23T10:15:02Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-6a02c253aaa2",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman-Angel",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman-Angel_JR101612",
-      "external_id": "JR101612",
-      "verified_at": "2026-12-23T10:15:02Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-eb46f3493541",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman, Groundman, & Operator Opportunities-Brad J",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman--Groundman----Operator-Opportunities-Brad-J_JR100835",
-      "external_id": "JR100835",
-      "verified_at": "2026-12-23T10:15:02Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-6e1d9f771275",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman, Groundman, & Operator Opportunities-Brad J",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman--Groundman----Operator-Opportunities-Brad-J_JR102587",
-      "external_id": "JR102587",
-      "verified_at": "2026-12-23T10:15:02Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-46890c28a5d9",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman, Groundman, & Operator Opportunities-Alex G",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman--Groundman----Operator-Opportunities-Alex-G_JR100834",
-      "external_id": "JR100834",
-      "verified_at": "2026-12-23T10:15:02Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-6803167d6526",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman, Groundman, & Operator Opportunities [Drivers] 6151/6152/6250/5550 TX-Power Delivery",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman--Groundman----Operator-Opportunities--Drivers--6151-6152-6250-5550-TX-Power-Delivery_",
-      "external_id": "JR100468",
-      "verified_at": "2026-12-23T10:15:02Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-f3c9ea93bb91",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All-Level Apprentice/Journeyman, Foreman, Groundman, & Operator Opportunities Transmission/Substation [Drivers] 8055/8056/8057/8155 TX-Power Delivery",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman--Groundman----Operator-Opportunities-Transmission-Substation--Drivers--8055-8056-8057-8155-TX-Power-Delivery_JR100256",
-      "external_id": "JR100256",
-      "verified_at": "2026-12-23T10:15:03Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-2e9a03c8be56",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All Level Lineman, Apprentice, & Foreman-Chris Cullars",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Lineman--Apprentice----Foreman_-1",
-      "external_id": "JR100322",
-      "verified_at": "2026-12-23T10:15:02Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-60410a63511c",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All Level Lineman, Apprentice, & Foreman - Michael Roberson",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Lineman--Apprentice----Foreman---Michael-Roberson_JR100853-1",
-      "external_id": "JR100853",
-      "verified_at": "2026-12-23T10:15:02Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-df1bcb367b3d",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All Level Lineman, Apprentice, & Foreman - Jacky Head",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Lineman--Apprentice----Foreman---Jacky-Head_JR100646-1",
-      "external_id": "JR100646",
-      "verified_at": "2026-12-23T10:15:03Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-f845917cc525",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All Level Lineman, Apprentice, & Foreman - David Crounse",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Lineman--Apprentice----Foreman---David-Crounse_JR100647",
-      "external_id": "JR100647",
-      "verified_at": "2026-12-23T10:15:03Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-62f2363594bf",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All Level Lineman, Apprentice, & Foreman - Chris Pavlicek",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Lineman--Apprentice----Foreman---Chris-Pavlicek_JR100942",
-      "external_id": "JR100942",
-      "verified_at": "2026-12-23T10:15:02Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-de94cff484f2",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All Level Lineman, Apprentice, & Foreman - Charles Marsh",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Lineman--Apprentice----Foreman---Charles-Marsh_JR100619-1",
-      "external_id": "JR100619",
-      "verified_at": "2026-12-23T10:15:03Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-d896f8768478",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All Level Apprentice/Journeyman,Foreman, Groundman & Operator Opportunities-Transmission/Substation [Non-Driver] 8055/8056/8057/8155-TX-Power Delivery",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman-Foreman--Groundman---Operator-Opportunities-Transmission-Substation--Non-Driver--8055-8056-8057-8155-TX-Power-Delivery_JR100257-1",
-      "external_id": "JR100257",
-      "verified_at": "2026-12-23T10:15:02Z",
-      "match_score": 85
-    },
-    {
-      "id": "primoris-services-170740105f35",
-      "source_key": "primoris-services",
-      "fortune_rank": 497,
-      "fortune_500": true,
-      "company": "Primoris Services",
-      "title": "All Level Apprentice, Journeyman, Foreman-Mike Erwin",
-      "location": "Texas",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Job Overview: With over 70 years of operating experience, Primoris Power Delivery services include engineering and design, installation and maintenance, material and equipment procurement, repair of electrical transmission, distribution, substation, wireless communication, and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": "2026-01-30",
-      "deadline": null,
-      "url": "https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice--Journeyman--Foreman-Mike-Erwin_JR100536-1",
-      "external_id": "JR100536",
-      "verified_at": "2026-12-23T10:15:03Z",
       "match_score": 85
     },
     {
@@ -1562,16 +923,16 @@
       "deadline": null,
       "url": "https://www.mondelezinternational.com/news/careers-meet-olya-zinovieva/",
       "external_id": null,
-      "verified_at": "2026-12-24T23:00:08Z",
+      "verified_at": "2026-12-25T03:10:43Z",
       "match_score": 85
     },
     {
-      "id": "micron-technology-9ccca65e5d82",
-      "source_key": "micron-technology",
-      "fortune_rank": 125,
+      "id": "lockheed-martin-def5b11b3961",
+      "source_key": "lockheed-martin",
+      "fortune_rank": 61,
       "fortune_500": true,
-      "company": "Micron Technology",
-      "title": "Micron's registered apprenticeship program",
+      "company": "Lockheed Martin",
+      "title": "Apprenticeship Week 2024: The Next Generation of Defense Tech Practitioners",
       "location": "Location not listed",
       "region": "Global",
       "opportunity_type": "Internship",
@@ -1579,47 +940,19 @@
         "Asset-based lending"
       ],
       "tags": [
-        "Cloud",
         "AI / ML",
-        "Product"
-      ],
-      "summary": "close close close close Sign in / Register Welcome to Micron.com, please Log in or Register an account to continue. Enter your email address check_circle_two_tone Please enter a valid email address Restricted email domain. Please enter your registered work email address",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.micron.com/about/careers/apprenticeship",
-      "external_id": null,
-      "verified_at": "2026-12-23T10:14:44Z",
-      "match_score": 85
-    },
-    {
-      "id": "huntington-ingalls-industries-70decc5f8728",
-      "source_key": "huntington-ingalls-industries",
-      "fortune_rank": 352,
-      "fortune_500": true,
-      "company": "Huntington Ingalls Industries",
-      "title": "Ingalls Apprentice School",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
         "Operations",
         "Credit"
       ],
-      "summary": "Ingalls Apprentice School Since 1952, the Ingalls Apprentice School has produced more than 4,000 graduates in support of Ingalls Shipbuilding's operational needs About the Program The apprentice school program involves comprehensive three- to four-year curriculum for students…",
+      "summary": "___ Back to Life at LM | LM Apprentices: The Next Wave of #DefenseTech Practitioners LM Apprentices: The Next Wave of #DefenseTech Practitioners As a U.S. Department of Labor Apprenticeship Ambassador, we’re expanding opportunities and building pathways to impactful careers",
       "grad_status": "No graduation year listed",
       "grad_evidence": "School enrollment is required, but no graduation year is stated.",
       "freshman_friendly": false,
       "posted_date": null,
       "deadline": null,
-      "url": "https://hii.com/careers/ingalls-apprentice-school",
+      "url": "https://www.lockheedmartin.com/en-us/careers/life-at-lm/2024/apprenticeship-week-2024.html",
       "external_id": null,
-      "verified_at": "2026-12-23T10:15:12Z",
+      "verified_at": "2026-12-25T03:10:46Z",
       "match_score": 85
     },
     {
@@ -2123,6 +1456,35 @@
       "match_score": 85
     },
     {
+      "id": "expand-energy-ff8e5e9f1c9b",
+      "source_key": "expand-energy",
+      "fortune_rank": 362,
+      "fortune_500": true,
+      "company": "Expand Energy",
+      "title": "Intern - Supply Chain",
+      "location": "Search by Location",
+      "region": "Global",
+      "opportunity_type": "Internship",
+      "categories": [
+        "Operations analyst",
+        "Asset-based lending"
+      ],
+      "tags": [
+        "Operations",
+        "Risk"
+      ],
+      "summary": "We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept…",
+      "grad_status": "2029 eligible",
+      "grad_evidence": "alifications Previous industry experience, preferred Previous internship experience, preferred Must graduate on or after December 2027 Expand Energy takes necessary action…",
+      "freshman_friendly": true,
+      "posted_date": null,
+      "deadline": null,
+      "url": "https://jobs.expandenergy.com/job/Oklahoma-City-Intern-Supply-Chain-OK-73118/1430442400/",
+      "external_id": null,
+      "verified_at": "2026-12-25T03:12:08Z",
+      "match_score": 90
+    },
+    {
       "id": "ey-1ff87bbc7ec2",
       "source_key": "ey",
       "fortune_rank": null,
@@ -2369,62 +1731,6 @@
       "url": "https://join.smartrecruiters.com/AveryDennison/eed4fbc6-ff4b-4f23-8d4b-0ff5fd2e0a1f-internship-community",
       "external_id": null,
       "verified_at": "2026-12-24T17:48:24Z",
-      "match_score": 85
-    },
-    {
-      "id": "airbnb-ffbd3d16c91e",
-      "source_key": "airbnb",
-      "fortune_rank": 357,
-      "fortune_500": true,
-      "company": "Airbnb",
-      "title": "Internship Programs",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Product",
-        "Operations",
-        "Finance"
-      ],
-      "summary": "Interns Featuring a mix of mentorship, fun, and challenge, our internships are designed to accelerate your learning curve as you make a real impact on our product. What to Expect Onboarding experience to get you familiar with Airbnb and your new team, and set you up for success",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "School enrollment is required, but no graduation year is stated.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://careers.airbnb.com/internship-programs/",
-      "external_id": null,
-      "verified_at": "2026-12-23T10:15:24Z",
-      "match_score": 85
-    },
-    {
-      "id": "airbnb-d1fc1ff6677b",
-      "source_key": "airbnb",
-      "fortune_rank": 357,
-      "fortune_500": true,
-      "company": "Airbnb",
-      "title": "Connect Engineering Apprenticeship",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [
-        "Cloud"
-      ],
-      "summary": "What it’s about The Connect Engineering Apprenticeship Program bridges the opportunity gap for entry-level engineering candidates. Candidates from underrepresented backgrounds and unconventional paths are encouraged to apply. Engineering apprentices gain invaluable exposure to…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://careers.airbnb.com/connect-engineering-apprenticeship/",
-      "external_id": null,
-      "verified_at": "2026-12-23T10:15:24Z",
       "match_score": 85
     }
   ]
