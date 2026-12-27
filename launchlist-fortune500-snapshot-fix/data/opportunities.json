@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T14:42:58Z",
+  "updated_at": "2026-12-27T19:54:28Z",
   "eligibility_policy": "2029 explicitly allowed, an allowed range reaches 2029, 'or later' includes 2029, or no graduation year is listed; graduate-level Master's/MBA/PhD/doctoral internships are excluded",
   "degree_policy": "Undergraduate-friendly internships only. Excludes postings specifically branded for Master's, MBA, PhD, doctoral, graduate, or postdoctoral candidates.",
   "expanded_role_policy": "Also searches banking, credit, treasury, corporate finance, FP&A, accounting, financial analyst, and risk-management internships.",
@@ -12,10 +12,10 @@
     "domain directory: Failed request: https://www.50pros.com/fortune500: 404 Client Error: Not Found for url: https://www.50pros.com/fortune500",
     "Fortune contains tied ranks 160, 350; duplicate rank numbers are preserved as separate companies"
   ],
-  "directory_refreshed_at": "2026-12-27T14:38:53Z",
+  "directory_refreshed_at": "2026-12-27T19:50:23Z",
   "companies_scanned_this_run": 50,
   "companies_scanned_last_24h": 218,
-  "companies_failed_last_24h": 41,
+  "companies_failed_last_24h": 37,
   "failed_or_blocked_companies_last_24h": [
     {
       "key": "accendra-health",
@@ -31,30 +31,17 @@
       "error": null
     },
     {
-      "key": "alphabet",
-      "rank": 5,
-      "company": "Alphabet",
+      "key": "aig",
+      "rank": 172,
+      "company": "AIG",
       "fortune_500": true,
-      "checked_at": "2026-12-26T16:31:57Z",
-      "status": "no-career-source",
-      "issue_type": "No careers source found",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": null
-    },
-    {
-      "key": "american-electric-power",
-      "rank": 209,
-      "company": "American Electric Power",
-      "fortune_500": true,
-      "checked_at": "2026-12-26T16:31:57Z",
+      "checked_at": "2026-12-27T19:54:28Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://aep.wd1.myworkdayjobs.com/wday/cxs/aep/AEPCareerSite/jobs: 429 Client Error: Too Many Requests for url: https://aep.wd1.myworkdayjobs.com/wday/cxs/aep/AEPCareerSite/jobs"
+      "careers_url": "https://aig.wd1.myworkdayjobs.com/early_careers",
+      "error": "Failed request: https://aig.wd1.myworkdayjobs.com/wday/cxs/aig/early_careers/jobs: 429 Client Error: Too Many Requests for url: https://aig.wd1.myworkdayjobs.com/wday/cxs/aig/early_careers/jobs"
     },
     {
       "key": "amgen",
@@ -81,6 +68,19 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://andersonsinc.wd1.myworkdayjobs.com/wday/cxs/andersonsinc/TheAndersonsCareers/jobs: 429 Client Error: Too Many Requests for url: https://andersonsinc.wd1.myworkdayjobs.com/wday/cxs/andersonsinc/TheAndersonsCareers/jobs"
+    },
+    {
+      "key": "auto-owners-insurance",
+      "rank": 241,
+      "company": "Auto-Owners Insurance",
+      "fortune_500": true,
+      "checked_at": "2026-12-27T19:54:28Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://aoins.wd5.myworkdayjobs.com/wday/cxs/aoins/AutoOwners/jobs: 429 Client Error: Too Many Requests for url: https://aoins.wd5.myworkdayjobs.com/wday/cxs/aoins/AutoOwners/jobs"
     },
     {
       "key": "baxter-international",
@@ -174,19 +174,6 @@
       "error": "Failed request: https://cigna.wd5.myworkdayjobs.com/wday/cxs/cigna/cignacareers/jobs: 429 Client Error: Too Many Requests for url: https://cigna.wd5.myworkdayjobs.com/wday/cxs/cigna/cignacareers/jobs"
     },
     {
-      "key": "comfort-systems-usa",
-      "rank": 440,
-      "company": "Comfort Systems USA",
-      "fortune_500": true,
-      "checked_at": "2026-12-26T16:31:57Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": "https://comfortsystemsusa.com/careers/",
-      "error": "Failed request: https://comfortsystemsusa.wd1.myworkdayjobs.com/wday/cxs/comfortsystemsusa/Corpcareers/jobs: 429 Client Error: Too Many Requests for url: https://comfortsystemsusa.wd1.myworkdayjobs.com/wday/cxs/comfortsystemsusa/Corpcareers/jobs"
-    },
-    {
       "key": "constellation-brands",
       "rank": 416,
       "company": "Constellation Brands",
@@ -237,19 +224,6 @@
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://equinix.wd1.myworkdayjobs.com/wday/cxs/equinix/External/jobs: 429 Client Error: Too Many Requests for url: https://equinix.wd1.myworkdayjobs.com/wday/cxs/equinix/External/jobs"
-    },
-    {
-      "key": "fidelity-national-information-fis",
-      "rank": 406,
-      "company": "Fidelity National Information (FIS)",
-      "fortune_500": true,
-      "checked_at": "2026-12-26T16:31:57Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": "https://careers.fisglobal.com/us/en/search-results",
-      "error": "Failed request: https://fis.wd5.myworkdayjobs.com/wday/cxs/fis/SearchJobs/jobs: 429 Client Error: Too Many Requests for url: https://fis.wd5.myworkdayjobs.com/wday/cxs/fis/SearchJobs/jobs"
     },
     {
       "key": "ge-healthcare",
@@ -317,43 +291,17 @@
       "error": "Failed request: https://ingrammicro.wd5.myworkdayjobs.com/wday/cxs/ingrammicro/IngramMicro/jobs: 429 Client Error: Too Many Requests for url: https://ingrammicro.wd5.myworkdayjobs.com/wday/cxs/ingrammicro/IngramMicro/jobs"
     },
     {
-      "key": "j-b-hunt-transport-services",
-      "rank": 371,
-      "company": "J.B. Hunt Transport Services",
-      "fortune_500": true,
-      "checked_at": "2026-12-26T16:31:57Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://jbhunt.wd501.myworkdayjobs.com/wday/cxs/jbhunt/Careers/jobs: 429 Client Error: Too Many Requests for url: https://jbhunt.wd501.myworkdayjobs.com/wday/cxs/jbhunt/Careers/jobs"
-    },
-    {
       "key": "smucker",
       "rank": 456,
       "company": "J.M. Smucker",
       "fortune_500": true,
-      "checked_at": "2026-12-27T14:42:58Z",
+      "checked_at": "2026-12-27T19:54:28Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
       "adapter": "discovery",
       "careers_url": null,
       "error": "Failed request: https://smucker.wd5.myworkdayjobs.com/wday/cxs/smucker/US_External_Careers/jobs: 429 Client Error: Too Many Requests for url: https://smucker.wd5.myworkdayjobs.com/wday/cxs/smucker/US_External_Careers/jobs"
-    },
-    {
-      "key": "jones-lang-lasalle",
-      "rank": 175,
-      "company": "Jones Lang LaSalle",
-      "fortune_500": true,
-      "checked_at": "2026-12-26T16:31:57Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs: 429 Client Error: Too Many Requests for url: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs"
     },
     {
       "key": "loews",
@@ -380,32 +328,6 @@
       "adapter": "discovery",
       "careers_url": "https://medline.wd5.myworkdayjobs.com/Medline",
       "error": "Failed request: https://medline.wd5.myworkdayjobs.com/wday/cxs/medline/Medline/jobs: 429 Client Error: Too Many Requests for url: https://medline.wd5.myworkdayjobs.com/wday/cxs/medline/Medline/jobs"
-    },
-    {
-      "key": "mosaic",
-      "rank": 366,
-      "company": "Mosaic",
-      "fortune_500": true,
-      "checked_at": "2026-12-26T16:31:57Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
-    {
-      "key": "motorola-solutions",
-      "rank": 378,
-      "company": "Motorola Solutions",
-      "fortune_500": true,
-      "checked_at": "2026-12-26T16:31:57Z",
-      "status": "error",
-      "issue_type": "Rate limited",
-      "eligible_jobs": 0,
-      "adapter": "discovery",
-      "careers_url": null,
-      "error": "Failed request: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs: 429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs"
     },
     {
       "key": "ovintiv",
@@ -473,11 +395,24 @@
       "error": "Failed request: https://qvc.wd5.myworkdayjobs.com/wday/cxs/qvc/QRG/jobs: 429 Client Error: Too Many Requests for url: https://qvc.wd5.myworkdayjobs.com/wday/cxs/qvc/QRG/jobs"
     },
     {
+      "key": "solventum",
+      "rank": 468,
+      "company": "Solventum",
+      "fortune_500": true,
+      "checked_at": "2026-12-27T19:54:28Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://healthcare.wd1.myworkdayjobs.com/wday/cxs/healthcare/Search/jobs: 429 Client Error: Too Many Requests for url: https://healthcare.wd1.myworkdayjobs.com/wday/cxs/healthcare/Search/jobs"
+    },
+    {
       "key": "somnigroup-international",
       "rank": 35,
       "company": "Somnigroup International",
       "fortune_500": true,
-      "checked_at": "2026-12-27T14:42:58Z",
+      "checked_at": "2026-12-27T19:54:28Z",
       "status": "error",
       "issue_type": "Rate limited",
       "eligible_jobs": 0,
@@ -525,6 +460,19 @@
       "error": "Failed request: https://vfc.wd5.myworkdayjobs.com/wday/cxs/vfc/vfc_careers/jobs: 429 Client Error: Too Many Requests for url: https://vfc.wd5.myworkdayjobs.com/wday/cxs/vfc/vfc_careers/jobs"
     },
     {
+      "key": "voya-financial",
+      "rank": 477,
+      "company": "Voya Financial",
+      "fortune_500": true,
+      "checked_at": "2026-12-27T19:54:28Z",
+      "status": "error",
+      "issue_type": "Rate limited",
+      "eligible_jobs": 0,
+      "adapter": "discovery",
+      "careers_url": null,
+      "error": "Failed request: https://godirect.wd5.myworkdayjobs.com/wday/cxs/godirect/voya_jobs/jobs: 429 Client Error: Too Many Requests for url: https://godirect.wd5.myworkdayjobs.com/wday/cxs/godirect/voya_jobs/jobs"
+    },
+    {
       "key": "xylem",
       "rank": 443,
       "company": "Xylem",
@@ -551,9 +499,9 @@
       "error": "Failed request: https://zoetis.wd5.myworkdayjobs.com/wday/cxs/zoetis/zoetis/jobs: 429 Client Error: Too Many Requests for url: https://zoetis.wd5.myworkdayjobs.com/wday/cxs/zoetis/zoetis/jobs"
     }
   ],
-  "companies_with_eligible_jobs": 18,
+  "companies_with_eligible_jobs": 17,
   "estimated_full_cycle_hours": 10.2,
-  "opportunity_count": 68,
+  "opportunity_count": 66,
   "opportunities": [
     {
       "id": "capital-one-financial-712b3c70464b",
@@ -1511,7 +1459,7 @@
       "deadline": null,
       "url": "https://www.mondelezinternational.com/news/careers-meet-olya-zinovieva/",
       "external_id": null,
-      "verified_at": "2026-12-27T14:38:58Z",
+      "verified_at": "2026-12-27T19:50:27Z",
       "match_score": 85
     },
     {
@@ -2072,54 +2020,33 @@
       "match_score": 85
     },
     {
-      "id": "firstenergy-8d1179ffac5f",
-      "source_key": "firstenergy",
-      "fortune_rank": 307,
+      "id": "expand-energy-ff8e5e9f1c9b",
+      "source_key": "expand-energy",
+      "fortune_rank": 362,
       "fortune_500": true,
-      "company": "FirstEnergy",
-      "title": "Co-op & Intern Program",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Co-op",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [],
-      "summary": "close It is taking longer than expected for this page to load. Also, please review our guide to the application process . All Rights Reserved FirstEnergyCorp.com Contact Us Careers Investors Newsroom Empower Retirees & Alumni Cookie Preferences Privacy Notice Legal Statement…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.firstenergycorp.com/careers/student_opportunities/co-op_intern.html",
-      "external_id": null,
-      "verified_at": "2026-12-25T23:00:24Z",
-      "match_score": 85
-    },
-    {
-      "id": "firstenergy-d8a28fc767d6",
-      "source_key": "firstenergy",
-      "fortune_rank": 307,
-      "fortune_500": true,
-      "company": "FirstEnergy",
-      "title": "Apprenticeship Program",
-      "location": "Location not listed",
+      "company": "Expand Energy",
+      "title": "Intern - Supply Chain",
+      "location": "Search by Location",
       "region": "Global",
       "opportunity_type": "Internship",
       "categories": [
+        "Operations analyst",
         "Asset-based lending"
       ],
-      "tags": [],
-      "summary": "close It is taking longer than expected for this page to load. During their apprenticeships, new hires learn foundational skills from veteran instructors taught in both a classroom and hands-on settings. The program also will offer opportunities for apprentices to develop…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": false,
+      "tags": [
+        "Operations",
+        "Risk"
+      ],
+      "summary": "We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept…",
+      "grad_status": "2029 eligible",
+      "grad_evidence": "alifications Previous industry experience, preferred Previous internship experience, preferred Must graduate on or after December 2027 Expand Energy takes necessary action…",
+      "freshman_friendly": true,
       "posted_date": null,
       "deadline": null,
-      "url": "https://www.firstenergycorp.com/careers/apprenticeship-program.html",
+      "url": "https://jobs.expandenergy.com/job/Oklahoma-City-Intern-Supply-Chain-OK-73118/1430442400/",
       "external_id": null,
-      "verified_at": "2026-12-25T23:00:25Z",
-      "match_score": 85
+      "verified_at": "2026-12-27T19:51:25Z",
+      "match_score": 90
     },
     {
       "id": "ey-1ff87bbc7ec2",
@@ -2334,31 +2261,6 @@
       "url": "https://jobs.chsinc.com/category/internship-jobs/34006/8429904/1",
       "external_id": null,
       "verified_at": "2026-12-27T07:19:25Z",
-      "match_score": 85
-    },
-    {
-      "id": "brightspring-health-services-8ab26e506f03",
-      "source_key": "brightspring-health-services",
-      "fortune_rank": 323,
-      "fortune_500": true,
-      "company": "BrightSpring Health Services",
-      "title": "Internship Opportunities - BrightSpring Health Services",
-      "location": "Location not listed",
-      "region": "Global",
-      "opportunity_type": "Internship",
-      "categories": [
-        "Asset-based lending"
-      ],
-      "tags": [],
-      "summary": "CAMPUS OPPORTUNITIES Internship Opportunities Home / Campus Opportunities / Internship Opportunities Build Your Future with Our Internship Program Our internship program offers the opportunity to engage in meaningful work that makes a positive impact on both your community and…",
-      "grad_status": "No graduation year listed",
-      "grad_evidence": "The posting does not state a graduation-year requirement.",
-      "freshman_friendly": true,
-      "posted_date": null,
-      "deadline": null,
-      "url": "https://www.brightspringhealth.com/campus-opportunities/internship-opportunities/",
-      "external_id": null,
-      "verified_at": "2026-12-26T03:05:05Z",
       "match_score": 85
     },
     {
